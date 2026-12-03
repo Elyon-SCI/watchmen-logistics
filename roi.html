@@ -54,6 +54,7 @@ body{background:var(--black);color:var(--white);font-family:'Inter',sans-serif;m
 /* CALC HEADER */
 .calc-header{display:flex;align-items:flex-start;justify-content:space-between;gap:32px;margin-bottom:36px;padding-bottom:32px;border-bottom:1px solid var(--border);}
 .calc-header-left{flex:1;}
+.calc-honest{max-width:760px;margin:18px auto 0;text-align:center;font-size:14px;line-height:1.6;color:var(--gray-lt);}
 .calc-eyebrow{font-family:'Montserrat',sans-serif;font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:12px;display:flex;align-items:center;gap:8px;}
 .calc-eyebrow::before{content:'';width:20px;height:2px;background:var(--gold);}
 .calc-header h2{font-family:'Montserrat',sans-serif;font-size:clamp(26px,4vw,44px);font-weight:900;letter-spacing:-1px;line-height:1.05;margin-bottom:12px;}
@@ -274,6 +275,7 @@ input[type="range"]:hover::-webkit-slider-thumb{transform:scale(1.25);box-shadow
         <span class="tab-sub">AI Orchestration Platform</span>
       </button>
     </div>
+    <p class="calc-honest">Every calculator starts from conservative example assumptions, not results Watchmen has measured. Move the sliders to your own numbers.</p>
 
     <!-- ===== TMS ===== -->
     <div class="tab-panel active" id="tab-tms">
@@ -318,10 +320,10 @@ input[type="range"]:hover::-webkit-slider-thumb{transform:scale(1.25);box-shadow
         </div>
         <div class="calc-card">
           <div class="calc-card-title">AI Improvement Benchmarks</div>
-          <div class="ig"><div class="il"><span id="l-freightReduc">Freight Cost Reduction</span><span class="iv" id="v-freightReduc">12%</span></div><input type="range" id="freightReduc" aria-labelledby="l-freightReduc" aria-describedby="v-freightReduc" min="3" max="25" step="1" value="12" oninput="calcTMS()"></div>
-          <div class="ig"><div class="il"><span id="l-laborGain">Labor Productivity Gain</span><span class="iv" id="v-laborGain">35%</span></div><input type="range" id="laborGain" aria-labelledby="l-laborGain" aria-describedby="v-laborGain" min="10" max="70" step="5" value="35" oninput="calcTMS()"></div>
-          <div class="ig"><div class="il"><span id="l-invoiceReduc">Invoice Error Reduction</span><span class="iv" id="v-invoiceReduc">75%</span></div><input type="range" id="invoiceReduc" aria-labelledby="l-invoiceReduc" aria-describedby="v-invoiceReduc" min="30" max="95" step="5" value="75" oninput="calcTMS()"></div>
-          <div class="ig"><div class="il"><span id="l-claimReduc">Claims Reduction</span><span class="iv" id="v-claimReduc">40%</span></div><input type="range" id="claimReduc" aria-labelledby="l-claimReduc" aria-describedby="v-claimReduc" min="10" max="80" step="5" value="40" oninput="calcTMS()"></div>
+          <div class="ig"><div class="il"><span id="l-freightReduc">Freight Cost Reduction</span><span class="iv" id="v-freightReduc">12%</span></div><input type="range" id="freightReduc" aria-labelledby="l-freightReduc" aria-describedby="v-freightReduc" min="3" max="25" step="1" value="3" oninput="calcTMS()"></div>
+          <div class="ig"><div class="il"><span id="l-laborGain">Labor Productivity Gain</span><span class="iv" id="v-laborGain">35%</span></div><input type="range" id="laborGain" aria-labelledby="l-laborGain" aria-describedby="v-laborGain" min="10" max="70" step="5" value="10" oninput="calcTMS()"></div>
+          <div class="ig"><div class="il"><span id="l-invoiceReduc">Invoice Error Reduction</span><span class="iv" id="v-invoiceReduc">75%</span></div><input type="range" id="invoiceReduc" aria-labelledby="l-invoiceReduc" aria-describedby="v-invoiceReduc" min="30" max="95" step="5" value="30" oninput="calcTMS()"></div>
+          <div class="ig"><div class="il"><span id="l-claimReduc">Claims Reduction</span><span class="iv" id="v-claimReduc">40%</span></div><input type="range" id="claimReduc" aria-labelledby="l-claimReduc" aria-describedby="v-claimReduc" min="10" max="80" step="5" value="10" oninput="calcTMS()"></div>
         </div>
       </div>
 
@@ -391,10 +393,10 @@ input[type="range"]:hover::-webkit-slider-thumb{transform:scale(1.25);box-shadow
         <div class="calc-card">
           <div class="calc-card-title"><span class="sn">4</span> AI Performance Benchmarks</div>
           <div class="ig"><div class="il"><span id="l-forecastImp">Forecast Accuracy Improvement</span><span class="iv" id="v-forecastImp">28%</span></div><input type="range" id="forecastImp" aria-labelledby="l-forecastImp" aria-describedby="v-forecastImp" min="5" max="50" step="1" value="28" oninput="calcIMS()"></div>
-          <div class="ig"><div class="il"><span id="l-invReduc">Inventory Reduction (working capital)</span><span class="iv" id="v-invReduc">22%</span></div><input type="range" id="invReduc" aria-labelledby="l-invReduc" aria-describedby="v-invReduc" min="5" max="45" step="1" value="22" oninput="calcIMS()"></div>
-          <div class="ig"><div class="il"><span id="l-stockoutReduc">Stockout Reduction</span><span class="iv" id="v-stockoutReduc">60%</span></div><input type="range" id="stockoutReduc" aria-labelledby="l-stockoutReduc" aria-describedby="v-stockoutReduc" min="20" max="90" step="5" value="60" oninput="calcIMS()"></div>
-          <div class="ig"><div class="il"><span id="l-shrinkReduc">Shrinkage / Obsolescence Reduction</span><span class="iv" id="v-shrinkReduc">45%</span></div><input type="range" id="shrinkReduc" aria-labelledby="l-shrinkReduc" aria-describedby="v-shrinkReduc" min="10" max="80" step="5" value="45" oninput="calcIMS()"></div>
-          <div class="ig"><div class="il"><span id="l-invLaborGain">Labor Productivity Gain</span><span class="iv" id="v-invLaborGain">40%</span></div><input type="range" id="invLaborGain" aria-labelledby="l-invLaborGain" aria-describedby="v-invLaborGain" min="10" max="70" step="5" value="40" oninput="calcIMS()"></div>
+          <div class="ig"><div class="il"><span id="l-invReduc">Inventory Reduction (working capital)</span><span class="iv" id="v-invReduc">22%</span></div><input type="range" id="invReduc" aria-labelledby="l-invReduc" aria-describedby="v-invReduc" min="5" max="45" step="1" value="8" oninput="calcIMS()"></div>
+          <div class="ig"><div class="il"><span id="l-stockoutReduc">Stockout Reduction</span><span class="iv" id="v-stockoutReduc">60%</span></div><input type="range" id="stockoutReduc" aria-labelledby="l-stockoutReduc" aria-describedby="v-stockoutReduc" min="20" max="90" step="5" value="25" oninput="calcIMS()"></div>
+          <div class="ig"><div class="il"><span id="l-shrinkReduc">Shrinkage / Obsolescence Reduction</span><span class="iv" id="v-shrinkReduc">45%</span></div><input type="range" id="shrinkReduc" aria-labelledby="l-shrinkReduc" aria-describedby="v-shrinkReduc" min="10" max="80" step="5" value="15" oninput="calcIMS()"></div>
+          <div class="ig"><div class="il"><span id="l-invLaborGain">Labor Productivity Gain</span><span class="iv" id="v-invLaborGain">40%</span></div><input type="range" id="invLaborGain" aria-labelledby="l-invLaborGain" aria-describedby="v-invLaborGain" min="10" max="70" step="5" value="15" oninput="calcIMS()"></div>
         </div>
       </div>
 
@@ -469,12 +471,12 @@ input[type="range"]:hover::-webkit-slider-thumb{transform:scale(1.25);box-shadow
         </div>
         <div class="calc-card">
           <div class="calc-card-title">AI Improvement Benchmarks</div>
-          <div class="ig"><div class="il"><span id="l-scReduc">Supply Chain Cost Reduction</span><span class="iv" id="v-scReduc">14%</span></div><input type="range" id="scReduc" aria-labelledby="l-scReduc" aria-describedby="v-scReduc" min="3" max="30" step="1" value="14" oninput="calc5PL()"></div>
-          <div class="ig"><div class="il"><span id="l-porImp">Perfect Order Rate Improvement</span><span class="iv" id="v-porImp">18%</span></div><input type="range" id="porImp" aria-labelledby="l-porImp" aria-describedby="v-porImp" min="5" max="40" step="1" value="18" oninput="calc5PL()"></div>
-          <div class="ig"><div class="il"><span id="l-disruptReduc">Disruption Resolution Speed-up</span><span class="iv" id="v-disruptReduc">65%</span></div><input type="range" id="disruptReduc" aria-labelledby="l-disruptReduc" aria-describedby="v-disruptReduc" min="20" max="90" step="5" value="65" oninput="calc5PL()"></div>
-          <div class="ig"><div class="il"><span id="l-dsoReduc">Working Capital Days Reduction</span><span class="iv" id="v-dsoReduc">20%</span></div><input type="range" id="dsoReduc" aria-labelledby="l-dsoReduc" aria-describedby="v-dsoReduc" min="5" max="50" step="5" value="20" oninput="calc5PL()"></div>
-          <div class="ig"><div class="il"><span id="l-scLaborGain">Labor Productivity Gain</span><span class="iv" id="v-scLaborGain">45%</span></div><input type="range" id="scLaborGain" aria-labelledby="l-scLaborGain" aria-describedby="v-scLaborGain" min="10" max="70" step="5" value="45" oninput="calc5PL()"></div>
-          <div class="ig"><div class="il"><span id="l-carbonReduc">Carbon / Compliance Risk Reduction</span><span class="iv" id="v-carbonReduc">55%</span></div><input type="range" id="carbonReduc" aria-labelledby="l-carbonReduc" aria-describedby="v-carbonReduc" min="10" max="85" step="5" value="55" oninput="calc5PL()"></div>
+          <div class="ig"><div class="il"><span id="l-scReduc">Supply Chain Cost Reduction</span><span class="iv" id="v-scReduc">14%</span></div><input type="range" id="scReduc" aria-labelledby="l-scReduc" aria-describedby="v-scReduc" min="3" max="30" step="1" value="4" oninput="calc5PL()"></div>
+          <div class="ig"><div class="il"><span id="l-porImp">Perfect Order Rate Improvement</span><span class="iv" id="v-porImp">18%</span></div><input type="range" id="porImp" aria-labelledby="l-porImp" aria-describedby="v-porImp" min="5" max="40" step="1" value="5" oninput="calc5PL()"></div>
+          <div class="ig"><div class="il"><span id="l-disruptReduc">Disruption Resolution Speed-up</span><span class="iv" id="v-disruptReduc">65%</span></div><input type="range" id="disruptReduc" aria-labelledby="l-disruptReduc" aria-describedby="v-disruptReduc" min="20" max="90" step="5" value="25" oninput="calc5PL()"></div>
+          <div class="ig"><div class="il"><span id="l-dsoReduc">Working Capital Days Reduction</span><span class="iv" id="v-dsoReduc">20%</span></div><input type="range" id="dsoReduc" aria-labelledby="l-dsoReduc" aria-describedby="v-dsoReduc" min="5" max="50" step="5" value="5" oninput="calc5PL()"></div>
+          <div class="ig"><div class="il"><span id="l-scLaborGain">Labor Productivity Gain</span><span class="iv" id="v-scLaborGain">45%</span></div><input type="range" id="scLaborGain" aria-labelledby="l-scLaborGain" aria-describedby="v-scLaborGain" min="10" max="70" step="5" value="15" oninput="calc5PL()"></div>
+          <div class="ig"><div class="il"><span id="l-carbonReduc">Carbon / Compliance Risk Reduction</span><span class="iv" id="v-carbonReduc">55%</span></div><input type="range" id="carbonReduc" aria-labelledby="l-carbonReduc" aria-describedby="v-carbonReduc" min="10" max="85" step="5" value="15" oninput="calc5PL()"></div>
         </div>
       </div>
 
@@ -524,7 +526,7 @@ input[type="range"]:hover::-webkit-slider-thumb{transform:scale(1.25);box-shadow
             <h3>Services</h3>
             <a href="/#services">3PL Solutions</a>
             <a href="/#services">4PL Orchestration</a>
-            <a href="/#fivepl">5PL Intelligence</a>
+            <a href="/#technology">5PL Intelligence</a>
             <a href="/#capabilities">Managed Solutions</a>
           </div>
           <div class="wm-footer-col">
@@ -580,7 +582,7 @@ function calcTMS(){
   sl('freightReduc',v=>v+'%');sl('laborGain',v=>v+'%');sl('invoiceReduc',v=>v+'%');sl('claimReduc',v=>v+'%');
   const savFreight=freightSpend*freightReduc,savLabor=(fte*fteCost)*laborGain;
   const savInvoice=(freightSpend*(invoiceError/100))*invoiceReduc,savClaims=claims*claimReduc;
-  const savBackhaul=freightSpend*(emptyMiles/100)*0.3;
+  const savBackhaul=freightSpend*(emptyMiles/100)*0.1; /* conservative: a tenth of empty-mile waste recovered (was 0.3, 2026-12-03) */
   const tot=savFreight+savLabor+savInvoice+savClaims+savBackhaul;
   const yr1C=implCost+training+license+support,yr2C=license+support,yr3C=license+support,totC=yr1C+yr2C+yr3C;
   const yr1S=tot*0.6,yr2S=tot*1.0,yr3S=tot*1.1,totS=yr1S+yr2S+yr3S;
