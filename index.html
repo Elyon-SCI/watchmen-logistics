@@ -1151,6 +1151,7 @@
       grid-template-columns: repeat(4, 1fr);
       gap: 16px;
     }
+    .example-note { margin-top: 14px; text-align: center; font-size: 13px; color: var(--gray); }
     .industry-tag {
       background: var(--charcoal);
       border: 1px solid var(--border-soft);
@@ -1417,6 +1418,20 @@
       .modes-grid { grid-template-columns: 1fr; }
       .industries-grid { grid-template-columns: 1fr; }
     }
+    /* ---- Phone (2026-12-03): the homepage reads in about ten screens ---- */
+    @media (max-width: 720px) {
+      .section { padding-top: 56px; padding-bottom: 56px; }
+      .section-header { margin-bottom: 28px; }
+      .dash-alert-wrap { display: none; }
+      .e2e-flow { display: none; }
+      .elyon-outcomes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .elyon-outcome { padding: 16px; }
+      .modes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .mode-card { padding: 18px 16px; }
+      .mode-card .icon { margin-bottom: 10px; }
+      .industries-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+      .industry-tag { padding: 10px 14px; }
+    }
   </style>
   <!-- Vercel Web Analytics -->
   <script>
@@ -1462,12 +1477,6 @@
   </nav>
   <!-- /chrome:nav -->
   <main id="main">
-
-  <!-- Mobile Menu -->
-
-  <!-- ============================================================
-       HERO
-  ============================================================ -->
   <section class="hero" id="hero">
     <div class="hero-bg"></div>
     <div class="hero-grid"></div>
@@ -1495,213 +1504,35 @@
       <div class="hero-content">
         <div class="hero-badge">
           <svg viewBox="0 0 16 16"><path d="M8 0L10 5.5H16L11 9L13 15L8 11.5L3 15L5 9L0 5.5H6L8 0Z"/></svg>
-          Redefining Supply Chain Performance
+          Freight, managed by people. Watched by AI.
         </div>
         <h1>Your Supply Chain<br><span class="gradient-text">Command Center.</span></h1>
-        <p class="hero-sub">Complexity controlled. Costs reduced. Performance delivered. One standard. One partner. Outcomes that exceed expectations from day one.</p>
+        <p class="hero-sub">One partner for every mode: truckload, LTL, ocean, air, rail and drayage. A named team runs your freight, and AI watches every load around the clock.</p>
         <div class="hero-btns">
-          <a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="btn btn-primary">See What's Possible &rarr;</a>
-          <a href="/how-it-works" class="btn btn-outline">See How It Works &rarr;</a>
-          <a href="/roi" class="btn btn-outline">Quantify Your ROI &rarr;</a>
+          <a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="btn btn-primary">Book a 30-min call &rarr;</a>
+          <a href="/how-it-works" class="btn btn-outline">See how it works &rarr;</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============================================================
-       PROOF STRIP
-  ============================================================ -->
   <div class="proof-strip">
     <div class="wrap">
       <div class="proof-grid">
-        <div class="proof-item">
-          <span class="proof-num">5<span class="proof-unit">min</span></span>
-          <span class="proof-label">Average Quote SLA</span>
-        </div>
-        <div class="proof-item">
-          <span class="proof-num">AI</span>
-          <span class="proof-label">Carrier Matching Engine</span>
-        </div>
-        <div class="proof-item">
-          <span class="proof-num">24/7</span>
-          <span class="proof-label">Real-Time Visibility</span>
-        </div>
+        <div class="proof-item"><span class="proof-num">5<span class="proof-unit">min</span></span><span class="proof-label">Quote turnaround</span></div>
+        <div class="proof-item"><span class="proof-num">24/7</span><span class="proof-label">Live tracking</span></div>
+        <div class="proof-item"><span class="proof-num">6</span><span class="proof-label">Modes, one partner</span></div>
       </div>
     </div>
   </div>
 
-  <!-- ============================================================
-       TRUSTED BY
-  ============================================================ -->
-  <section class="trusted" id="trusted">
-    <div class="trusted-label">Your Supply Chain, Reimagined</div>
-    <div style="overflow:hidden;">
-      <div class="trusted-track" id="logoTrack">
-        <span class="carousel-term">Predictive Analytics</span>
-        <span class="carousel-dot">✦</span>
-        <span class="carousel-term">Data-Driven Decision Making</span>
-        <span class="carousel-dot">✦</span>
-        <span class="carousel-term">Full Global Supply Chain Visibility</span>
-        <span class="carousel-dot">✦</span>
-        <span class="carousel-term">Automated Exception Alerts</span>
-        <span class="carousel-dot">✦</span>
-        <span class="carousel-term">TMS — 3PL / 4PL</span>
-        <span class="carousel-dot">✦</span>
-        <span class="carousel-term">Managed Transportation / 5PL</span>
-        <span class="carousel-dot">✦</span>
-        <span class="carousel-term">Average 8–15% Cost Reduction</span>
-        <span class="carousel-dot">✦</span>
-        <span class="carousel-term">Cross-Vertical Solutions</span>
-        <span class="carousel-dot">✦</span>
-        <!-- Duplicate for seamless loop -->
-        <span class="carousel-term">Predictive Analytics</span>
-        <span class="carousel-dot">✦</span>
-        <span class="carousel-term">Data-Driven Decision Making</span>
-        <span class="carousel-dot">✦</span>
-        <span class="carousel-term">Full Global Supply Chain Visibility</span>
-        <span class="carousel-dot">✦</span>
-        <span class="carousel-term">Automated Exception Alerts</span>
-        <span class="carousel-dot">✦</span>
-        <span class="carousel-term">TMS — 3PL / 4PL</span>
-        <span class="carousel-dot">✦</span>
-        <span class="carousel-term">Managed Transportation / 5PL</span>
-        <span class="carousel-dot">✦</span>
-        <span class="carousel-term">Average 8–15% Cost Reduction</span>
-        <span class="carousel-dot">✦</span>
-        <span class="carousel-term">Cross-Vertical Solutions</span>
-        <span class="carousel-dot">✦</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       PROBLEM SECTION
-  ============================================================ -->
-  <section class="section" id="problem">
-    <div class="wrap">
-      <div class="section-header center reveal">
-        <div class="eyebrow">The Challenge</div>
-        <h2 class="section-title">The Fragmentation Problem</h2>
-        <p class="section-sub">Companies outgrow their logistics infrastructure. Separate providers, separate portals, separate problems &mdash; zero unified visibility.</p>
-      </div>
-      <div class="problem-grid">
-        <div class="problem-card reveal reveal-delay-1">
-          <div class="num">01</div>
-          <h3>Provider &amp; Mode Fragmentation</h3>
-          <p>Managing separate ocean forwarders, air freight brokers, domestic truckers, and rail partners with zero unified visibility.</p>
-        </div>
-        <div class="problem-card reveal reveal-delay-2">
-          <div class="num">02</div>
-          <h3>No Real-Time Visibility</h3>
-          <p>Shipments go dark between ocean and inland. Air freight status lives in a portal. Trucking is a phone call. No single view.</p>
-        </div>
-        <div class="problem-card reveal reveal-delay-3">
-          <div class="num">03</div>
-          <h3>Reactive Operations</h3>
-          <p>Disruptions discovered after the fact. Missed vessels, customs holds, capacity crunches. Premium rates to recover instead of rerouting before impact.</p>
-        </div>
-        <div class="problem-card reveal reveal-delay-4">
-          <div class="num">04</div>
-          <h3>Technology Debt &amp; Data Silos</h3>
-          <p>TMS, WMS, ERP, and carrier portals that don't talk to each other. Reporting is a weekend project. No single source of truth.</p>
-        </div>
-        <div class="problem-card reveal reveal-delay-5">
-          <div class="num">05</div>
-          <h3>Talent &amp; Bandwidth Constraints</h3>
-          <p>Lean logistics teams stretched across ocean bookings, customs compliance, and carrier negotiations. Strategic thinking sacrificed to firefighting.</p>
-        </div>
-        <div class="problem-card reveal reveal-delay-5">
-          <div class="num">06</div>
-          <h3>Compliance &amp; Customs Risk</h3>
-          <p>Cross-border moves create duty, tariff, and documentation exposure. Without expert support, delays and penalties become recurring costs.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       SERVICE TIERS
-  ============================================================ -->
   <section class="section" id="services">
     <div class="wrap">
       <div class="section-header center reveal">
-        <div class="eyebrow">Service Tiers</div>
-        <h2 class="section-title">One Partner. <span class="gradient-text">Every Solution.</span></h2>
-        <p class="section-sub">From a single managed transport lane to full 5PL orchestration of your entire global supply chain &mdash; we meet you where you are.</p>
+        <div class="eyebrow">Your command center</div>
+        <h2 class="section-title">Every load, <span class="gradient-text">on one screen.</span></h2>
+        <p class="section-sub">Every shipment, every mode, every problem worth knowing about, in one live view your team and ours both work from.</p>
       </div>
-      <div class="tiers-grid">
-        <div class="tier-card featured reveal reveal-delay-1">
-          <div class="tier-label">Execution</div>
-          <h3>3PL Solutions</h3>
-          <p>Physical logistics execution &mdash; warehousing, transportation, fulfillment, and customs brokerage. The right carrier, the right lane, executed with precision.</p>
-        </div>
-        <div class="tier-card featured reveal reveal-delay-2">
-          <div class="tier-label">Management</div>
-          <h3>Managed Transportation</h3>
-          <p>Day-to-day oversight of your transportation operations &mdash; carrier selection, freight audit, lane optimization, and performance reporting.</p>
-        </div>
-        <div class="tier-card featured reveal reveal-delay-3">
-          <div class="tier-label">Orchestration</div>
-          <h3>4PL Orchestration</h3>
-          <p>We manage your entire provider ecosystem &mdash; coordinating 3PLs, carriers, and freight forwarders as a single unified network, with full accountability.</p>
-        </div>
-        <div class="tier-card featured reveal reveal-delay-4">
-          <div class="tier-label">Intelligence</div>
-          <h3>5PL Intelligence</h3>
-          <p>Tech-driven orchestration of your complete supply chain &mdash; demand sensing, network design, predictive rerouting, and continuous optimization at the system level.</p>
-        </div>
-      </div>
-      <div class="cta-btns">
-        <a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="btn btn-primary">See What's Possible &rarr;</a>
-        <a href="/how-it-works" class="btn btn-outline">See How It Works &rarr;</a>
-        <a href="/roi" class="btn btn-outline">Quantify Your ROI &rarr;</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       5PL DEEP DIVE
-  ============================================================ -->
-  <section class="section fivepl" id="fivepl">
-    <div class="fivepl-glow"></div>
-    <div class="wrap">
-      <div class="section-header reveal">
-        <div class="eyebrow">The Highest Level of Supply Chain Partnership</div>
-        <h2 class="section-title">A 3PL Moves Freight.<br>A 4PL Manages It.<br><span class="gradient-text">A 5PL Transforms It.</span></h2>
-        <p class="section-sub">The command center for your entire supply chain. We don't just move freight &mdash; we design, optimize, and continuously improve your global logistics network.</p>
-      </div>
-      <div class="fivepl-grid">
-        <div class="fivepl-card reveal reveal-delay-1">
-          <div class="icon">
-            <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-          </div>
-          <h3>Demand Sensing</h3>
-          <p>Predictive analytics that anticipate volume shifts, seasonal patterns, and market disruptions before they impact your supply chain.</p>
-        </div>
-        <div class="fivepl-card reveal reveal-delay-2">
-          <div class="icon">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-          </div>
-          <h3>Network Design</h3>
-          <p>Strategic optimization of your entire logistics network &mdash; lanes, nodes, carriers, and modes &mdash; engineered for cost, speed, and resilience.</p>
-        </div>
-        <div class="fivepl-card reveal reveal-delay-3">
-          <div class="icon">
-            <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-          </div>
-          <h3>Predictive Rerouting</h3>
-          <p>Real-time disruption detection with autonomous rerouting across modes. We solve problems before you know they exist.</p>
-        </div>
-        <div class="fivepl-card reveal reveal-delay-4">
-          <div class="icon">
-            <svg viewBox="0 0 24 24"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
-          </div>
-          <h3>Continuous Optimization</h3>
-          <p>Every shipment generates intelligence. Carrier performance, lane efficiency, cost benchmarks &mdash; your network gets smarter with every move.</p>
-        </div>
-      </div>
-
-      <!-- Command Center Dashboard Mockup -->
       <div class="fivepl-dashboard reveal" style="position:relative;">
         <!-- Titlebar -->
         <div class="dash-titlebar">
@@ -1864,13 +1695,138 @@
           </div>
         </div>
       </div>
-
+      <p class="example-note">Example view. Figures are illustrative, not customer results.</p>
     </div>
   </section>
 
-  <!-- ============================================================
-       TRANSPORTATION MODES
-  ============================================================ -->
+  <section class="section" id="capabilities">
+    <div class="wrap">
+      <div class="section-header center reveal">
+        <div class="eyebrow">Capabilities</div>
+        <h2 class="section-title">A team that knows <span class="gradient-text">your freight.</span></h2>
+        <p class="section-sub">A named team, not a portal and a chatbot. They know your lanes, your customers and your busy season.</p>
+      </div>
+      <div class="caps-grid">
+        <div class="card reveal reveal-delay-1">
+          <div class="card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Dedicated Account Management</h3>
+          <p>A named team who knows your network, your customers, and your seasonal rhythms. Proactive, not reactive.</p>
+        </div>
+        <div class="card reveal reveal-delay-2">
+          <div class="card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Control Tower &amp; Visibility</h3>
+          <p>A unified live view across every carrier, mode, and geography. Exceptions surfaced before they become crises.</p>
+        </div>
+        <div class="card reveal reveal-delay-3">
+          <div class="card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2"/><path d="M23 7V5a2 2 0 0 0-2-2H10a2 2 0 0 0-2 2v14"/><path d="M15 3h6v4h-6z"/><path d="M12 11h6"/><path d="M12 15h6"/></svg>
+          </div>
+          <h3>Carrier &amp; Forwarder Management</h3>
+          <p>We own the relationships, the negotiations, and the performance scorecards across your existing providers and our global network.</p>
+        </div>
+        <div class="card reveal reveal-delay-4">
+          <div class="card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3>Customs &amp; Compliance</h3>
+          <p>End-to-end customs brokerage, duty optimization, documentation management, and trade compliance across all cross-border lanes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tech-partners" id="technology">
+    <div class="wrap">
+      <div class="section-header center reveal">
+        <div class="eyebrow">The technology</div>
+        <h2 class="section-title">Technology most freight partners <span class="gradient-text">don't have.</span></h2>
+        <p class="section-sub">Sensors ride with your freight, reporting temperature, humidity, shock and light, and alerting the moment something changes. Chain-of-custody records build themselves.</p>
+      </div>
+      <div class="elyon-powered reveal">
+        <div class="elyon-powered-header">
+          <div class="elyon-badge">Powered by ELYON</div>
+          <h3>AI that watches every load so your team doesn't have to.</h3>
+          <p>Watchmen runs on ELYON. It watches every lane day and night, flags problems early, picks the right carrier and handles the routine, and our team makes the calls that matter.</p>
+        </div>
+        <div class="elyon-outcomes">
+          <div class="elyon-outcome reveal reveal-delay-1">
+            <div class="elyon-outcome-icon">
+              <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h4>No Surprises</h4>
+            <p>Exceptions caught and resolved automatically, before they escalate.</p>
+          </div>
+          <div class="elyon-outcome reveal reveal-delay-2">
+            <div class="elyon-outcome-icon">
+              <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h4>Better Rates</h4>
+            <p>AI-optimized carrier matching on every load, every time.</p>
+          </div>
+          <div class="elyon-outcome reveal reveal-delay-3">
+            <div class="elyon-outcome-icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h4>Full Visibility</h4>
+            <p>Real-time status from PO to delivery, connected to your systems.</p>
+          </div>
+          <div class="elyon-outcome reveal reveal-delay-4">
+            <div class="elyon-outcome-icon">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.69a16 16 0 0 0 6 6l.89-.89a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16a2 2 0 0 1 .19.92z"/></svg>
+            </div>
+            <h4>Fewer Calls</h4>
+            <p>Your team spends time on decisions, not status updates.</p>
+          </div>
+        </div>
+      </div>
+      <div class="e2e-flow reveal">
+        <div class="e2e-step">
+          <div class="icon-wrap">
+            <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </div>
+          <h4>Order Created</h4>
+          <p>ERP &amp; OMS integration</p>
+        </div>
+        <div class="e2e-arrow">&rarr;</div>
+        <div class="e2e-step">
+          <div class="icon-wrap">
+            <svg viewBox="0 0 24 24"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
+          </div>
+          <h4>AI Optimization</h4>
+          <p>AI-powered routing</p>
+        </div>
+        <div class="e2e-arrow">&rarr;</div>
+        <div class="e2e-step">
+          <div class="icon-wrap">
+            <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h4>Live Tracking</h4>
+          <p>Sensors on the freight</p>
+        </div>
+        <div class="e2e-arrow">&rarr;</div>
+        <div class="e2e-step">
+          <div class="icon-wrap">
+            <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h4>Exception Alert</h4>
+          <p>AI-driven resolution</p>
+        </div>
+        <div class="e2e-arrow">&rarr;</div>
+        <div class="e2e-step">
+          <div class="icon-wrap">
+            <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h4>Delivered</h4>
+          <p>Chain-of-custody proof</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="modes">
     <div class="wrap">
       <div class="section-header center reveal">
@@ -1918,204 +1874,6 @@
     </div>
   </section>
 
-  <!-- ============================================================
-       MANAGED SOLUTION CAPABILITIES
-  ============================================================ -->
-  <section class="section" id="capabilities">
-    <div class="wrap">
-      <div class="section-header center reveal">
-        <div class="eyebrow">Capabilities</div>
-        <h2 class="section-title">White-Glove <span class="gradient-text">Managed Service</span></h2>
-        <p class="section-sub">A dedicated team who knows your business &mdash; not a portal and a chatbot. Proactive, accountable, built around your KPIs.</p>
-      </div>
-      <div class="caps-grid">
-        <div class="card reveal reveal-delay-1">
-          <div class="card-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-          </div>
-          <h3>Dedicated Account Management</h3>
-          <p>A named team who knows your network, your customers, and your seasonal rhythms. Proactive, not reactive.</p>
-        </div>
-        <div class="card reveal reveal-delay-2">
-          <div class="card-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><circle cx="12" cy="10" r="3"/></svg>
-          </div>
-          <h3>Control Tower &amp; Visibility</h3>
-          <p>A unified live view across every carrier, mode, and geography. Exceptions surfaced before they become crises.</p>
-        </div>
-        <div class="card reveal reveal-delay-3">
-          <div class="card-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2"/><path d="M23 7V5a2 2 0 0 0-2-2H10a2 2 0 0 0-2 2v14"/><path d="M15 3h6v4h-6z"/><path d="M12 11h6"/><path d="M12 15h6"/></svg>
-          </div>
-          <h3>Carrier &amp; Forwarder Management</h3>
-          <p>We own the relationships, the negotiations, and the performance scorecards across your existing providers and our global network.</p>
-        </div>
-        <div class="card reveal reveal-delay-4">
-          <div class="card-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-          </div>
-          <h3>Customs &amp; Compliance</h3>
-          <p>End-to-end customs brokerage, duty optimization, documentation management, and trade compliance across all cross-border lanes.</p>
-        </div>
-        <div class="card reveal reveal-delay-5">
-          <div class="card-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
-          </div>
-          <h3>Technology Integration</h3>
-          <p>We connect to your ERP, WMS, and TMS &mdash; or build the data layer you're missing. Our tech molds to your environment.</p>
-        </div>
-        <div class="card reveal reveal-delay-5">
-          <div class="card-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-          </div>
-          <h3>Performance Analytics</h3>
-          <p>Custom reporting, carrier scorecards, cost benchmarking, and freight audit &mdash; giving your leadership the data to compete.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       TECHNOLOGY PARTNERS
-  ============================================================ -->
-  <section class="section tech-partners" id="technology">
-    <div class="tech-partners-glow"></div>
-    <div class="wrap">
-      <div class="section-header center reveal">
-        <div class="eyebrow">Technology Partners</div>
-        <h2 class="section-title">The Infrastructure Behind <span class="gradient-text">Every Load.</span></h2>
-        <p class="section-sub">Watchmen doesn't just move freight. We run it through a technology stack that no other broker operates &mdash; real-time cargo intelligence on the ground and an agentic operating system making decisions in the background, every hour of every day.</p>
-      </div>
-
-      <div class="tech-stack-visual">
-        <!-- SYNTRA Card -->
-        <div class="partner-card reveal reveal-delay-1">
-          <div class="partner-type">IoT &amp; Hardware Intelligence</div>
-          <div class="partner-name">SYNTRA</div>
-          <p>Real-time cargo intelligence from the moment freight leaves the dock &mdash; sensors that see everything your team can't.</p>
-          <ul class="partner-features">
-            <li>Live temperature, humidity, shock &amp; light monitoring on every shipment</li>
-            <li>WaypointXL multi-sensor tracking from pickup to delivery</li>
-            <li>Automated chain-of-custody documentation, no manual entry</li>
-            <li>Anomaly detection with sub-90-second alert response</li>
-            <li>Sensor-triggered exception workflows &mdash; problems flagged before you're called</li>
-          </ul>
-        </div>
-
-        <!-- Connector -->
-        <div class="partner-connector reveal reveal-delay-2">
-          <div class="connector-line"></div>
-          <div class="connector-hub">
-            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-          </div>
-          <div class="connector-label">ALWAYS ON</div>
-          <div class="connector-line"></div>
-        </div>
-
-        <!-- ELYON Card -->
-        <div class="partner-card reveal reveal-delay-3">
-          <div class="partner-type">AI-Native Freight Operations</div>
-          <div class="partner-name">ELYON</div>
-          <p>The agentic operating system powering Watchmen's freight operations &mdash; 300+ specialized AI agents and a 52-agent executive AI leadership team running every load, every lane, around the clock.</p>
-          <ul class="partner-features">
-            <li>Proprietary Agentic Operating System &mdash; built for freight, not retrofitted</li>
-            <li>52-agent AI C-Suite governing dispatch, exceptions &amp; carrier performance</li>
-            <li>Autonomous exception resolution before delays reach your dock</li>
-            <li>Full-chain visibility from tender to proof of delivery</li>
-            <li>Carrier performance tracking and fraud detection on every lane</li>
-          </ul>
-        </div>
-
-      </div>
-
-      <!-- Powered by ELYON -->
-      <div class="elyon-powered reveal">
-        <div class="elyon-powered-header">
-          <div class="elyon-badge">Powered by ELYON</div>
-          <h3>The AI workforce behind<br>every load we move.</h3>
-          <p>Watchmen runs on an enterprise AI platform that deploys a dedicated workforce of 300+ specialized agents — monitoring lanes, flagging exceptions, optimizing carrier selection, and resolving problems before you ever hear about them. While your freight is moving, so are they.</p>
-        </div>
-        <div class="elyon-outcomes">
-          <div class="elyon-outcome reveal reveal-delay-1">
-            <div class="elyon-outcome-icon">
-              <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-            </div>
-            <h4>No Surprises</h4>
-            <p>Exceptions caught and resolved automatically, before they escalate.</p>
-          </div>
-          <div class="elyon-outcome reveal reveal-delay-2">
-            <div class="elyon-outcome-icon">
-              <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-            </div>
-            <h4>Better Rates</h4>
-            <p>AI-optimized carrier matching on every load, every time.</p>
-          </div>
-          <div class="elyon-outcome reveal reveal-delay-3">
-            <div class="elyon-outcome-icon">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-            </div>
-            <h4>Full Visibility</h4>
-            <p>Real-time status from PO to delivery, connected to your systems.</p>
-          </div>
-          <div class="elyon-outcome reveal reveal-delay-4">
-            <div class="elyon-outcome-icon">
-              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.69a16 16 0 0 0 6 6l.89-.89a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16a2 2 0 0 1 .19.92z"/></svg>
-            </div>
-            <h4>Fewer Calls</h4>
-            <p>Your team spends time on decisions, not status updates.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- End-to-End Flow -->
-      <div class="e2e-flow reveal">
-        <div class="e2e-step">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-          </div>
-          <h4>Order Created</h4>
-          <p>ERP &amp; OMS integration</p>
-        </div>
-        <div class="e2e-arrow">&rarr;</div>
-        <div class="e2e-step">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
-          </div>
-          <h4>AI Optimization</h4>
-          <p>AI-powered routing</p>
-        </div>
-        <div class="e2e-arrow">&rarr;</div>
-        <div class="e2e-step">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-          </div>
-          <h4>Live Tracking</h4>
-          <p>SYNTRA IoT sensors</p>
-        </div>
-        <div class="e2e-arrow">&rarr;</div>
-        <div class="e2e-step">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-          </div>
-          <h4>Exception Alert</h4>
-          <p>AI-driven resolution</p>
-        </div>
-        <div class="e2e-arrow">&rarr;</div>
-        <div class="e2e-step">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-          </div>
-          <h4>Delivered</h4>
-          <p>Chain-of-custody proof</p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ============================================================
-       INDUSTRIES
-  ============================================================ -->
   <section class="section" id="industries">
     <div class="wrap">
       <div class="section-header center reveal">
@@ -2136,10 +1894,6 @@
     </div>
   </section>
 
-
-  <!-- ============================================================
-       ENGAGEMENT MODEL
-  ============================================================ -->
   <section class="section" id="engagement">
     <div class="wrap">
       <div class="section-header center reveal">
@@ -2170,67 +1924,16 @@
     </div>
   </section>
 
-  <!-- ============================================================
-       TESTIMONIALS — PROOF OVER PROMISES
-  ============================================================ -->
-  <section class="section testimonials-section" id="results">
+  <section class="section trinity" id="trinity">
     <div class="wrap">
-      <div class="section-header reveal">
-        <div class="eyebrow">Client Results</div>
-        <h2 class="section-title">Proof Over<br><span class="gradient-text">Promises</span></h2>
-      </div>
-      <div class="testimonials-grid">
-
-        <div class="testimonial-card reveal reveal-delay-1">
-          <div class="t-stars">★★★★★</div>
-          <blockquote class="t-quote">"We were skeptical that a boutique brokerage could match what our previous national provider offered in technology. Watchmen's AI-driven visibility and 5-minute quote turnaround exceeded what we had with a firm ten times their size."</blockquote>
-          <div class="t-attribution">
-            <div class="t-name">Director of Logistics</div>
-            <div class="t-company">Regional E-Commerce Retailer · $12M Annual Freight Spend</div>
-          </div>
-          <div class="t-result">↓ 11% Freight Cost Reduction in 60 Days</div>
-        </div>
-
-        <div class="testimonial-card reveal reveal-delay-2">
-          <div class="t-stars">★★★★★</div>
-          <blockquote class="t-quote">"The ROI calculator they showed us in the sales process was spot on — we actually beat the savings projection. More importantly, our ops team stopped spending half their day on check calls. That time is now being used on actual strategy."</blockquote>
-          <div class="t-attribution">
-            <div class="t-name">VP of Supply Chain</div>
-            <div class="t-company">Mid-Market Manufacturer · 180 loads/month</div>
-          </div>
-          <div class="t-result">↓ 47% Reduction in Manual Check Calls</div>
-        </div>
-
-        <div class="testimonial-card reveal reveal-delay-3">
-          <div class="t-stars">★★★★★</div>
-          <blockquote class="t-quote">"Food &amp; beverage is unforgiving on compliance and timing. Watchmen built a carrier program around our temperature and documentation requirements that actually works at scale. Genuinely the best brokerage relationship we've had in 12 years."</blockquote>
-          <div class="t-attribution">
-            <div class="t-name">Supply Chain Manager</div>
-            <div class="t-company">National F&amp;B Distributor · Temperature-controlled freight</div>
-          </div>
-          <div class="t-result">✓ 98.4% On-Time Delivery Rate</div>
-        </div>
-
+      <div class="section-header center reveal">
+        <div class="eyebrow">Our Backbone</div>
+        <h2 class="section-title">Powered by <span class="gradient-text">Trinity Logistics</span></h2>
+        <p class="section-sub">As an authorized agent for Trinity Logistics, we bring 30+ years of freight excellence, a carrier network spanning the continent, and the infrastructure to scale.</p>
       </div>
     </div>
   </section>
 
-  <!-- ============================================================
-       MID-PAGE CTA BUTTONS
-  ============================================================ -->
-  <div style="padding: 2rem 0 3rem; background: var(--black);">
-    <div class="wrap">
-      <div class="cta-btns">
-        <a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="btn btn-primary">See What's Possible &rarr;</a>
-        <a href="/how-it-works" class="btn btn-outline">See How It Works &rarr;</a>
-        <a href="/roi" class="btn btn-outline">Quantify Your ROI &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- ============================================================
-       CTA / CONTACT FORM
-  ============================================================ -->
   <section class="section cta-section" id="contact">
     <div class="cta-glow"></div>
     <div class="wrap">
@@ -2268,24 +1971,7 @@
       </div>
     </div>
   </section>
-
-  <!-- ============================================================
-       FOOTER
-  ============================================================ -->
-  <!-- ============================================================
-       TRINITY LOGISTICS PARTNERSHIP
-  ============================================================ -->
-  <section class="section trinity" id="trinity">
-    <div class="wrap">
-      <div class="section-header center reveal">
-        <div class="eyebrow">Our Backbone</div>
-        <h2 class="section-title">Powered by <span class="gradient-text">Trinity Logistics</span></h2>
-        <p class="section-sub">As an authorized agent for Trinity Logistics, we bring 30+ years of freight excellence, a carrier network spanning the continent, and the infrastructure to scale.</p>
-      </div>
-    </div>
-  </section>
-
-  </main>
+</main>
   <!-- chrome:footer -->
   <footer class="wm-footer">
     <div class="wm-footer-wrap">
@@ -2302,7 +1988,7 @@
             <h3>Services</h3>
             <a href="/#services">3PL Solutions</a>
             <a href="/#services">4PL Orchestration</a>
-            <a href="/#fivepl">5PL Intelligence</a>
+            <a href="/#technology">5PL Intelligence</a>
             <a href="/#capabilities">Managed Solutions</a>
           </div>
           <div class="wm-footer-col">

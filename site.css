@@ -232,3 +232,35 @@ html { scroll-padding-top: var(--nav-h); }
 @media (prefers-reduced-motion: reduce) {
   .wm-nav, .wm-menu, .wm-burger span, .wm-links a::after { transition: none; }
 }
+
+/* ---- Phone floor (2026-12-03) -------------------------------------------------
+   On a phone nothing reads under 12px, and a label (set in capitals, or a short
+   tag) nothing under 11px; every control is at least 44px to tap. site.css loads
+   after each page's own <style>, so a selector here at the same specificity as
+   the page's rule wins without !important. Measured by the phone check the
+   elyonsci.ai repo carries (scripts/qa/phone-check.mjs, --base this site). */
+@media (max-width: 720px) {
+  /* labels: 11px */
+  .wm-logo-text .sub { font-size: 11px; letter-spacing: 3px; }
+  .connector-label, .dash-live-badge, .dash-section-header, .dash-strong-badge,
+  .partner-card .partner-type, .tier-card .tier-label, .ai-badge, .alert-mode, .tag,
+  .proof-label, .t-result, .wm-footer-badge, .dash-table thead th,
+  .calc-eyebrow, .calc-card-title, .rm-label, .bd-title, .rh-title, .chart-label,
+  .roi-badge .small, .section-eyebrow
+  { font-size: 11px; }
+
+  /* small text: 12px */
+  .alert-ai, .alert-detail, .dash-sub, .e2e-step p, .legend-item, .rm-sub,
+  .bd-bar-val, .tab-btn .tab-sub, .carousel-dot, .toc-num
+  { font-size: 12px; }
+
+  /* tap targets: 44px */
+  .wm-logo { display: inline-flex; align-items: center; min-height: 44px; }
+  .wm-burger { width: 44px; height: 44px; }
+  .wm-cta { min-height: 44px; }
+  .toc-link { min-height: 44px; }
+  /* Footer links become full-height rows, two columns so the footer does not
+     grow to two phone screens. */
+  .wm-footer-col a { display: flex; align-items: center; min-height: 44px; margin-bottom: 0; }
+  .wm-footer-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 20px; }
+}
