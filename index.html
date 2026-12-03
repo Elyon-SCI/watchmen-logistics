@@ -1151,6 +1151,7 @@
       grid-template-columns: repeat(4, 1fr);
       gap: 16px;
     }
+    .dash-blank { color: var(--gray); }
     .example-note { margin-top: 14px; text-align: center; font-size: 13px; color: var(--gray); }
     .industry-tag {
       background: var(--charcoal);
@@ -1557,7 +1558,7 @@
           </div>
           <div class="dash-kpi">
             <div class="label">Freight Under Management</div>
-            <div class="dash-metric">$84<span>M</span></div>
+            <div class="dash-metric dash-blank" aria-label="Not shown">&ndash;</div>
             <div class="dash-sub">Active spend this period</div>
           </div>
           <div class="dash-kpi">
@@ -1590,7 +1591,7 @@
                 <tr>
                   <td><span class="mode-dot ocean"></span>Ocean</td>
                   <td>4,821</td>
-                  <td>$28.4M</td>
+                  <td class="dash-blank" aria-label="Not shown">&ndash;</td>
                   <td>18</td>
                   <td><span class="ai-badge">34 AI</span></td>
                   <td class="gold-text">7.4%</td>
@@ -1598,7 +1599,7 @@
                 <tr>
                   <td><span class="mode-dot air"></span>Air</td>
                   <td>1,204</td>
-                  <td>$12.1M</td>
+                  <td class="dash-blank" aria-label="Not shown">&ndash;</td>
                   <td>4</td>
                   <td><span class="ai-badge dim">0 AI</span></td>
                   <td class="gray-text">—</td>
@@ -1606,7 +1607,7 @@
                 <tr>
                   <td><span class="mode-dot ground"></span>Ground / FTL</td>
                   <td>61,204</td>
-                  <td>$32.6M</td>
+                  <td class="dash-blank" aria-label="Not shown">&ndash;</td>
                   <td>67</td>
                   <td><span class="ai-badge">89 AI</span></td>
                   <td class="gold-text">9.1%</td>
@@ -1614,7 +1615,7 @@
                 <tr>
                   <td><span class="mode-dot intermodal"></span>Intermodal</td>
                   <td>16,771</td>
-                  <td>$11.0M</td>
+                  <td class="dash-blank" aria-label="Not shown">&ndash;</td>
                   <td>12</td>
                   <td><span class="ai-badge">19 AI</span></td>
                   <td class="gold-text">5.8%</td>
@@ -1622,7 +1623,7 @@
                 <tr class="dash-table-total">
                   <td>Network</td>
                   <td>84K+</td>
-                  <td>$84M</td>
+                  <td class="dash-blank" aria-label="Not shown">&ndash;</td>
                   <td>101</td>
                   <td><span class="ai-badge">142 AI</span></td>
                   <td class="gold-text">8.2%</td>
@@ -1695,7 +1696,7 @@
           </div>
         </div>
       </div>
-      <p class="example-note">Example view. Figures are illustrative, not customer results.</p>
+      <p class="example-note">Example view. Figures are illustrative, not customer results; spend is left blank.</p>
     </div>
   </section>
 
