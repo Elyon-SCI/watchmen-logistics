@@ -42,6 +42,7 @@ main button:focus-visible,main a:focus-visible{outline:2px solid #b8941f;outline
 @media (prefers-reduced-motion:reduce){.sen i,.bob,.bob2,.rt,.load{animation:none}.cta,.gcta,.agent,.chip,.stp{transition:none}}
 
 .mode{background:#fff;border:1px solid #e6e2d9;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.mode.ind{flex-direction:row;align-items:center;gap:12px}.ind-grid{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr}@media(max-width:1000px){.ind-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px!important}}.mode.ind b{font-size:18px}@media(max-width:720px){.mode.ind{padding:16px 14px;gap:10px}.mode.ind b{font-size:15px}}.mode.ind::before{content:'';flex:none;width:8px;height:8px;border-radius:50%;background:#0e8fa3}
 .mode b{font-family:'Montserrat',sans-serif;font-weight:700;font-size:20px;letter-spacing:-.02em}.mode span{font-size:14px;line-height:1.5;color:#3a4658}
 .tick{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.45}.tick svg{flex:none;margin-top:2px;color:#0e8fa3}
 
