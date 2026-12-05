@@ -1,156 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>How It Works | Watchmen Logistics</title>
-<meta name="description" content="See how Watchmen Logistics transforms your supply chain with real-time visibility, intelligent data, and a single command center for every shipment.">
-<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="preload" href="/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="stylesheet" href="/fonts/fonts.css" />
-<link rel="canonical" href="https://watchmenlogistics.com/how-it-works" />
-<link rel="icon" href="/favicon.ico" sizes="any" />
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="Watchmen Logistics" />
-<meta property="og:title" content="How It Works | Watchmen Logistics" />
-<meta property="og:description" content="See how Watchmen Logistics transforms your supply chain with real-time visibility, intelligent data, and a single command center for every shipment." />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="How It Works | Watchmen Logistics" />
-<meta name="twitter:description" content="See how Watchmen Logistics transforms your supply chain with real-time visibility, intelligent data, and a single command center for every shipment." />
-<meta property="og:url" content="https://watchmenlogistics.com/how-it-works" />
-<meta property="og:image" content="https://watchmenlogistics.com/og/watchmen-og.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Watchmen Logistics" />
-<meta name="twitter:image" content="https://watchmenlogistics.com/og/watchmen-og.jpg" />
-<style>
-*{margin:0;padding:0;box-sizing:border-box;}
-html{scroll-behavior:smooth;}
-body{background:var(--black);color:var(--white);font-family:'Inter',sans-serif;overflow-x:hidden;}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How It Works | Watchmen Logistics</title>
+  <meta name="description" content="Four steps: we connect to what you already run, bring it into one picture, put the watch on it, and you see every shipment on one screen." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Watchmen Logistics" />
+  <meta name="theme-color" content="#f8f6f1" />
 
-/* ── NAV ── */
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="How It Works | Watchmen Logistics" />
+  <meta property="og:description" content="Four steps: we connect to what you already run, bring it into one picture, put the watch on it, and you see every shipment on one screen." />
+  <meta property="og:site_name" content="Watchmen Logistics" />
+  <meta property="og:url" content="https://watchmenlogistics.com/how-it-works" />
+  <meta property="og:image" content="https://watchmenlogistics.com/og/watchmen-og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Watchmen Logistics" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How It Works | Watchmen Logistics" />
+  <meta name="twitter:description" content="Four steps: we connect to what you already run, bring it into one picture, put the watch on it, and you see every shipment on one screen." />
+  <meta name="twitter:image" content="https://watchmenlogistics.com/og/watchmen-og.jpg" />
 
-/* ── HERO ── */
-.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;padding:120px 24px 80px;}
-.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 40%,rgba(212,175,55,0.07) 0%,transparent 70%);}
-.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(212,175,55,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(212,175,55,0.04) 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse at center,black 0%,transparent 70%);}
-.hero-content{position:relative;z-index:2;max-width:860px;margin:0 auto;}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:'Montserrat',sans-serif;font-size:11px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:28px;}
-.eyebrow::before,.eyebrow::after{content:'';width:32px;height:1px;background:var(--gold);opacity:0.5;}
-.hero h1{font-family:'Montserrat',sans-serif;font-size:clamp(40px,7vw,88px);font-weight:900;letter-spacing:-3px;line-height:0.95;margin-bottom:28px;}
-.hero h1 .gold{background:linear-gradient(135deg,var(--gold),#F0D060 50%,var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
-.hero-sub{font-size:clamp(16px,2vw,20px);color:var(--gray-lt);line-height:1.7;max-width:600px;margin:0 auto 48px;}
-.hero-scroll{display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--gray);font-size:11px;letter-spacing:2px;text-transform:uppercase;font-family:'Montserrat',sans-serif;font-weight:600;animation:bounce 2s infinite;}
-.hero-scroll .arrow{width:1px;height:48px;background:linear-gradient(to bottom,var(--gold),transparent);}
-@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(6px);}}
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/fonts/fonts.css" />
+  <link rel="canonical" href="https://watchmenlogistics.com/how-it-works" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
-/* ── CHAPTER SECTIONS ── */
-.chapter{padding:120px 0;border-top:1px solid var(--border);position:relative;}
-.chapter:nth-child(even){background:var(--charcoal);}
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px;}
-
-/* Chapter number */
-.ch-number{font-family:'Montserrat',sans-serif;font-size:11px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:var(--gold);opacity:0.75;margin-bottom:16px;}
-
-/* Split layout */
-.ch-split{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
-.ch-split.reverse{direction:rtl;}
-.ch-split.reverse > *{direction:ltr;}
-.ch-split.ch-solo{grid-template-columns:1fr;max-width:760px;}
-.ch-copy h2{font-family:'Montserrat',sans-serif;font-size:clamp(28px,4vw,52px);font-weight:900;letter-spacing:-2px;line-height:1.0;margin-bottom:20px;}
-.ch-copy h2 .gold{color:var(--gold);}
-.ch-copy p{color:var(--gray-lt);font-size:16px;line-height:1.8;margin-bottom:16px;}
-.ch-copy p:last-of-type{margin-bottom:32px;}
-.ch-pills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px;}
-.ch-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border:1px solid var(--gold-border);border-radius:100px;font-size:12px;font-weight:600;color:var(--gold);font-family:'Montserrat',sans-serif;letter-spacing:0.5px;background:var(--gold-dim);}
-.ch-pill::before{content:'';width:5px;height:5px;background:var(--gold);border-radius:50%;}
-
-/* Video box */
-.video-box{position:relative;border-radius:16px;overflow:hidden;background:#000;border:1px solid var(--border2);box-shadow:0 40px 80px rgba(0,0,0,0.6),0 0 0 1px rgba(212,175,55,0.1);}
-.video-box iframe{width:100%;height:100%;border:none;}
-.video-box video{width:100%;height:auto;object-fit:contain;display:block;background:#000;}
-.video-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:var(--surface);min-height:300px;}
-.video-placeholder .play-icon{width:64px;height:64px;border-radius:50%;background:var(--gold-dim);border:2px solid var(--gold-border);display:flex;align-items:center;justify-content:center;}
-.video-placeholder .play-icon svg{width:24px;height:24px;fill:var(--gold);margin-left:3px;}
-.video-placeholder p{font-size:13px;color:var(--gray);font-family:'Montserrat',sans-serif;font-weight:600;letter-spacing:1px;text-transform:uppercase;}
-
-/* Full width video */
-.video-full{max-width:960px;margin:60px auto 0;}
-
-/* ── STAT STRIP ── */
-.stat-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin:60px 0 0;}
-.stat{background:var(--charcoal);padding:40px 32px;text-align:center;}
-.stat-num{font-family:'Montserrat',sans-serif;font-size:48px;font-weight:900;color:var(--gold);line-height:1;margin-bottom:8px;}
-.stat-label{font-size:12px;color:var(--gray);text-transform:uppercase;letter-spacing:2px;font-family:'Montserrat',sans-serif;font-weight:600;}
-
-/* ── FEATURE LIST ── */
-.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px;}
-.feature-item{display:flex;gap:16px;padding:24px;background:var(--surface);border:1px solid var(--border);border-radius:12px;transition:border-color 0.2s;}
-.feature-item:hover{border-color:var(--gold-border);}
-.feature-icon{width:40px;height:40px;border-radius:8px;background:var(--gold-dim);border:1px solid var(--gold-border);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-.feature-icon svg{width:18px;height:18px;stroke:var(--gold);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;}
-.feature-text h3{font-family:'Montserrat',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.5px;margin-bottom:6px;}
-.feature-text p{font-size:13px;color:var(--gray);line-height:1.6;}
-
-/* ── TIMELINE ── */
-.timeline{position:relative;padding-left:40px;}
-.timeline::before{content:'';position:absolute;left:11px;top:8px;bottom:8px;width:1px;background:linear-gradient(to bottom,var(--gold),transparent);}
-.tl-item{position:relative;margin-bottom:40px;}
-.tl-item::before{content:'';position:absolute;left:-34px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px rgba(212,175,55,0.5);}
-.tl-item h3{font-family:'Montserrat',sans-serif;font-size:14px;font-weight:800;letter-spacing:0.5px;margin-bottom:6px;}
-.tl-item p{font-size:14px;color:var(--gray-lt);line-height:1.6;}
-
-/* ── CTA SECTION ── */
-.cta-section{padding:120px 24px;text-align:center;position:relative;overflow:hidden;}
-.cta-bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 50% 50%,rgba(212,175,55,0.06) 0%,transparent 70%);}
-.cta-section h2{font-family:'Montserrat',sans-serif;font-size:clamp(36px,5vw,72px);font-weight:900;letter-spacing:-2px;line-height:1.0;margin-bottom:20px;position:relative;z-index:1;}
-.cta-section h2 .gold{background:linear-gradient(135deg,var(--gold),#F0D060);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
-.cta-section p{font-size:18px;color:var(--gray-lt);max-width:560px;margin:0 auto 48px;line-height:1.7;position:relative;z-index:1;}
-.btn-gold{display:inline-flex;align-items:center;gap:10px;padding:18px 40px;background:var(--gold);color:#0A0A0A;font-family:'Montserrat',sans-serif;font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border-radius:8px;transition:opacity 0.2s,transform 0.2s;position:relative;z-index:1;}
-.btn-gold:hover{opacity:0.9;transform:translateY(-2px);}
-.btn-ghost{display:inline-flex;align-items:center;gap:10px;padding:18px 40px;border:1px solid var(--gold-border);color:var(--gold);font-family:'Montserrat',sans-serif;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border-radius:8px;transition:all 0.2s;position:relative;z-index:1;}
-.btn-ghost:hover{background:var(--gold-dim);border-color:var(--gold);}
-.cta-btns{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;}
-
-/* ── FOOTER ── */
-
-/* ── SCROLL REVEAL ── */
-.reveal{opacity:0;transform:translateY(32px);transition:opacity 0.7s ease,transform 0.7s ease;}
-.reveal.visible{opacity:1;transform:translateY(0);}
-.reveal-left{opacity:0;transform:translateX(-40px);transition:opacity 0.7s ease,transform 0.7s ease;}
-.reveal-left.visible{opacity:1;transform:translateX(0);}
-.reveal-right{opacity:0;transform:translateX(40px);transition:opacity 0.7s ease,transform 0.7s ease;}
-.reveal-right.visible{opacity:1;transform:translateX(0);}
-
-/* ── RESPONSIVE ── */
-@media(max-width:900px){
-  .ch-split{grid-template-columns:1fr;gap:48px;}
-  .ch-split.reverse{direction:ltr;}
-  .stat-strip{grid-template-columns:1fr;}
-  .feature-list{grid-template-columns:1fr;}
-}
-@media(max-width:600px){
-  .chapter{padding:80px 0;}
-  .hero{padding:100px 24px 60px;}
-  .cta-btns{flex-direction:column;}
-  /* Slide up, not in from the side: the 40px sideways start pushed the
-     timeline 16px past a phone's edge until it revealed. */
-  .reveal-left,.reveal-right{transform:translateY(32px);}
-  .reveal-left.visible,.reveal-right.visible{transform:none;}
-}
-</style>
   <!-- Vercel Web Analytics -->
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
   <link rel="stylesheet" href="/site.css" />
+  <link rel="stylesheet" href="/watch.css" />
 </head>
-<body>
+<body class="wl">
 
-<!-- ── NAV ── -->
   <!-- chrome:nav -->
   <header class="wm-nav" id="wmNav">
     <div class="wm-nav-inner">
@@ -180,198 +70,97 @@ body{background:var(--black);color:var(--white);font-family:'Inter',sans-serif;o
     <a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="wm-cta">Book a meeting</a>
   </nav>
   <!-- /chrome:nav -->
-  <main id="main">
 
-<!-- Mobile Menu -->
-
-<!-- ══════════════════════════════════════════
-     CHAPTER 0 — HERO
-══════════════════════════════════════════ -->
-<section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-grid"></div>
-  <div class="hero-content">
-    <div class="eyebrow">Transportation Control Tower</div>
-    <h1>
-      We Want You<br>to Meet the<br><span class="gold">Future.</span>
-    </h1>
-    <p class="hero-sub">One intelligent system. Every shipment, every carrier, every lane — visible, optimized, and under control in real time.</p>
-    <div class="hero-scroll">
-      <div class="arrow"></div>
-      Scroll to explore
-    </div>
-  </div>
+<main id="main">
+<section id="top" class="hw-hero">
+<span class="hw-chip"><span class="sen arg" aria-hidden="true" style="font-size: 2.8px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span>How it works</span>
+<h1 class="d">Four steps. <b>Then it just runs.</b></h1>
+<p class="hw-lead">No rip and replace. We connect to what you already use, put the watch on it, and you see every shipment on one calm screen.</p>
+<div class="hw-actions">
+<a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="cta hw-btn hw-btn-gold">Book a meeting <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a href="#steps" class="hw-btn hw-btn-plain">See the four steps</a>
+</div>
 </section>
 
-<!-- ══════════════════════════════════════════
-     CHAPTER 1 — HOW WE OPTIMIZE YOUR DATA
-══════════════════════════════════════════ -->
-<section class="chapter" id="data">
-  <div class="wrap">
-    <div class="ch-split reveal">
-      <div class="ch-copy reveal-left">
-        <div class="ch-number">Chapter 01</div>
-        <h2>Here is how we optimize<br>your <span class="gold">DATA.</span></h2>
-        <p>Most shippers are drowning in fragmented data — carrier portals, spreadsheets, emails, phone calls. Nothing talks to each other. Nothing is real-time.</p>
-        <p>Watchmen aggregates every data point across your supply chain into a single intelligent layer. We normalize it, enrich it, and turn it into decisions you can act on — before problems become costs.</p>
-        <div class="ch-pills">
-          <span class="ch-pill">Carrier Integration</span>
-          <span class="ch-pill">Real-Time Feeds</span>
-          <span class="ch-pill">AI Enrichment</span>
-          <span class="ch-pill">Exception Alerts</span>
-        </div>
-      </div>
-      <div class="reveal-right">
-        <div class="timeline">
-          <div class="tl-item">
-            <h3>Connect your carriers & systems</h3>
-            <p>We integrate with your existing TMS, ERPs, and carrier portals — no rip and replace.</p>
-          </div>
-          <div class="tl-item">
-            <h3>Normalize & enrich the data</h3>
-            <p>Every data point flows into one unified model. No more siloed spreadsheets.</p>
-          </div>
-          <div class="tl-item">
-            <h3>Surface insights that matter</h3>
-            <p>Exceptions, delays, cost overruns — flagged automatically before they escalate.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="stat-strip reveal">
-      <div class="stat">
-        <div class="stat-num">94%</div>
-        <div class="stat-label">Data accuracy improvement</div>
-      </div>
-      <div class="stat">
-        <div class="stat-num">3x</div>
-        <div class="stat-label">Faster exception resolution</div>
-      </div>
-      <div class="stat">
-        <div class="stat-num">100%</div>
-        <div class="stat-label">Carrier visibility coverage</div>
-      </div>
-    </div>
-  </div>
+<section id="steps" class="hw-pad">
+<div class="hw-panel">
+<ol class="hw-steps">
+<li class="hw-step">
+<div class="hw-step-mark"><span class="sen arg" aria-hidden="true" style="font-size: 7.2px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><span class="hw-step-num">01</span></div>
+<div class="hw-step-body"><span class="hw-step-tag">Connect</span><h2>We plug into what you already run.</h2><p>Your TMS, your ERP and your carrier portals, connected as they are. Nothing to rip out and nothing to replace.</p></div>
+</li>
+<li class="hw-step">
+<div class="hw-step-mark"><span class="sen led" aria-hidden="true" style="font-size: 7.2px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><span class="hw-step-num">02</span></div>
+<div class="hw-step-body"><span class="hw-step-tag">Combine</span><h2>Everything lands in one place.</h2><p>Portals, spreadsheets, emails and phone calls become one live record of every shipment, kept clean and up to date for you.</p></div>
+</li>
+<li class="hw-step">
+<div class="hw-step-mark"><span class="sen vig" aria-hidden="true" style="font-size: 7.2px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><span class="hw-step-num">03</span></div>
+<div class="hw-step-body"><span class="hw-step-tag">Watch</span><h2>Trouble is caught while it is still small.</h2><p>Delays, exceptions and cost overruns are flagged early. Most are handled before you hear about them. The rest come to you with the options laid out.</p></div>
+</li>
+<li class="hw-step">
+<div class="hw-step-mark"><span class="sen her" aria-hidden="true" style="font-size: 7.2px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><span class="hw-step-num">04</span></div>
+<div class="hw-step-body"><span class="hw-step-tag">Know</span><h2>You see what we see.</h2><p>One screen for every shipment, every mode and every partner. Nothing hidden, nothing a day late, and no one to call for an update.</p></div>
+</li>
+</ol>
+</div>
 </section>
 
-<!-- ══════════════════════════════════════════
-     CHAPTER 2 — ONE SCREEN. ZERO GUESSWORK.
-══════════════════════════════════════════ -->
-<section class="chapter" id="onescreen">
-  <div class="wrap">
-    <div style="text-align:center;max-width:760px;margin:0 auto 60px;" class="reveal">
-      <div class="ch-number">Chapter 02</div>
-      <h2 style="font-family:'Montserrat',sans-serif;font-size:clamp(32px,5vw,64px);font-weight:900;letter-spacing:-2px;line-height:1.0;margin-bottom:20px;">One Screen. Every Shipment.<br><span style="color:var(--gold);">Zero Guesswork.</span></h2>
-      <p style="font-size:17px;color:var(--gray-lt);line-height:1.8;">Your entire supply chain — every mode, every lane, every partner — visible in a single command center. No tab switching. No phone calls. No waiting on hold.</p>
-    </div>
-
-    <div class="feature-list reveal">
-      <div class="feature-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
-        </div>
-        <div class="feature-text">
-          <h3>Unified Dashboard</h3>
-          <p>Every shipment status, carrier update, and milestone in one live view.</p>
-        </div>
-      </div>
-      <div class="feature-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-        </div>
-        <div class="feature-text">
-          <h3>Instant Alerts</h3>
-          <p>Delays, exceptions, and ETA changes pushed to you the moment they happen.</p>
-        </div>
-      </div>
-      <div class="feature-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-        </div>
-        <div class="feature-text">
-          <h3>On-Time Performance Tracking</h3>
-          <p>Historical and real-time OTP metrics across every carrier and lane.</p>
-        </div>
-      </div>
-      <div class="feature-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-        </div>
-        <div class="feature-text">
-          <h3>Spend Analytics</h3>
-          <p>Freight cost visibility by lane, mode, carrier, and business unit.</p>
-        </div>
-      </div>
-    </div>
-  </div>
+<section id="onescreen" class="hw-band">
+<div class="hw-wrap">
+<div class="hw-head">
+<h2 class="d">One screen. Every shipment. <b>Zero guesswork.</b></h2>
+<p>Your whole supply chain in a single view. No switching tabs, no phone calls and no waiting on hold.</p>
+</div>
+<div class="hw-grid4">
+<div class="tile hw-feat"><span class="hw-feat-num">01</span><h3>Unified dashboard</h3><p>Every shipment status, carrier update and milestone in one live view.</p></div>
+<div class="tile hw-feat"><span class="hw-feat-num">02</span><h3>Instant alerts</h3><p>Delays, exceptions and arrival changes reach you the moment they happen.</p></div>
+<div class="tile hw-feat"><span class="hw-feat-num">03</span><h3>On-time performance</h3><p>Live and historical on-time numbers for every carrier and every lane.</p></div>
+<div class="tile hw-feat"><span class="hw-feat-num">04</span><h3>Spend analytics</h3><p>Freight cost by lane, mode, carrier and business unit.</p></div>
+</div>
+</div>
 </section>
 
-<!-- ══════════════════════════════════════════
-     CHAPTER 3 — WE KNOW WHERE YOUR CONTAINER IS
-══════════════════════════════════════════ -->
-<section class="chapter" id="tracking">
-  <div class="wrap">
-    <div class="ch-split ch-solo reveal">
-      <div class="ch-copy reveal-left">
-        <div class="ch-number">Chapter 03</div>
-        <h2>We know where<br>your container <span class="gold">is.</span></h2>
-        <p>Ocean. Air. Rail. Road. It doesn't matter how your freight moves — Watchmen tracks it across every mode, every border, every handoff. In real time.</p>
-        <p>No more calling your freight forwarder for an update. No more "it's on the water." Your team sees exactly what we see — nothing hidden, nothing delayed.</p>
-        <div class="ch-pills">
-          <span class="ch-pill">Ocean Tracking</span>
-          <span class="ch-pill">Air Cargo</span>
-          <span class="ch-pill">Intermodal</span>
-          <span class="ch-pill">Last Mile</span>
-          <span class="ch-pill">Port Status</span>
-        </div>
-      </div>
-    </div>
-  </div>
+<section id="tracking" class="hw-wrap hw-section">
+<div class="hw-grid2">
+<div class="hw-dark">
+<div class="hw-dark-top"><span class="sen arg" aria-hidden="true" style="font-size: 9.6px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><span class="hw-step-tag">Every mode, every handoff</span></div>
+<h2 class="d">We know where <b>your container is.</b></h2>
+<p>Ocean, air, rail or road. However your freight moves, the watch follows it across every border and every handoff, live. No more hearing that it is on the water.</p>
+<ul class="hw-pills"><li>Ocean</li><li>Air cargo</li><li>Intermodal</li><li>Last mile</li><li>Port status</li></ul>
+</div>
+<div class="hw-dark" id="intelligence">
+<div class="hw-dark-top"><span class="sen vig" aria-hidden="true" style="font-size: 9.6px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><span class="hw-step-tag">Thinking, not just tracking</span></div>
+<h2 class="d">More than <b>dots on a map.</b></h2>
+<p>Knowing where a load is only starts the job. Watchmen Intelligence predicts when it will arrive, scores the risk on every lane and suggests a better route before you need one.</p>
+<ul class="hw-pills"><li>Predicted arrivals</li><li>Risk scoring</li><li>Lane optimization</li><li>Carrier benchmarking</li></ul>
+</div>
+</div>
+<p class="hw-next">Want the numbers? <a href="/roi">Open the ROI tools</a>, or <a href="/intelligence">follow one load from start to finish</a>.</p>
 </section>
 
-<!-- ══════════════════════════════════════════
-     CHAPTER 4 — MORE THAN DOTS ON A MAP
-══════════════════════════════════════════ -->
-<section class="chapter" id="intelligence">
-  <div class="wrap">
-    <div class="ch-split ch-solo reveal">
-      <div class="ch-copy reveal-left">
-        <div class="ch-number">Chapter 04</div>
-        <h2>More than dots<br>on a <span class="gold">map.</span></h2>
-        <p>Tracking is table stakes. What separates Watchmen is what we do with that data — predictive ETAs, risk scoring, carrier performance benchmarking, and proactive re-routing recommendations.</p>
-        <p>This is the intelligence layer that turns your logistics operation from reactive to strategic.</p>
-        <div class="ch-pills">
-          <span class="ch-pill">Predictive ETA</span>
-          <span class="ch-pill">Risk Scoring</span>
-          <span class="ch-pill">Lane Optimization</span>
-          <span class="ch-pill">Carrier Benchmarking</span>
-        </div>
-      </div>
-    </div>
-  </div>
+<section id="book" style="padding: 0 clamp(16px, 4vw, 40px) clamp(16px, 4vw, 40px)">
+<div style="max-width: 1200px; margin: 0 auto; background: #0e1b2d; color: #ffffff; border-radius: clamp(24px, 3vw, 40px); padding: clamp(40px, 6vw, 88px) clamp(20px, 5vw, 72px); display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; align-items: center"><span class="sen arg" aria-hidden="true" style="font-size: 6.4px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><span class="sen vig" aria-hidden="true" style="font-size: 6.4px; margin-left: -14px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><span class="sen led" aria-hidden="true" style="font-size: 6.4px; margin-left: -14px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span></div>
+<h2 class="d" style="font-size: clamp(40px, 5.6vw, 80px)">See it on <b>your freight.</b></h2>
+<p style="margin: 0; max-width: 460px; font-size: 19px; line-height: 1.55; color: #c5cfdb">30 minutes. We put one of your real lanes on the live screen and you ask it anything you like. If it does not impress you, we will say thanks and go.</p>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; max-width: 480px; background: #ffffff; color: #0e1b2d; border-radius: 28px; padding: clamp(24px, 3vw, 36px); display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 24px; letter-spacing: -0.02em; line-height: 1.15">Pick a time. That is the whole form.</h3>
+<p style="margin: 0; font-size: 14px; color: #3a4658">30 minutes · straight onto our team's calendar</p>
+</div>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+<li class="tick"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>One of your real lanes, on the live screen</span></li>
+<li class="tick"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Ask it anything, in plain English</span></li>
+<li class="tick"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>No cost and no obligation</span></li>
+</ul>
+<a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="gcta" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; border-radius: 999px; background: #d4af37; color: #0e1b2d; font: 600 17px 'Inter', sans-serif">Pick a time <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</div>
 </section>
+</main>
 
-<!-- ══════════════════════════════════════════
-     CTA — CLOSE THE LOOP
-══════════════════════════════════════════ -->
-<section class="cta-section">
-  <div class="cta-bg"></div>
-  <div class="eyebrow reveal">Ready to See It Live</div>
-  <h2 class="reveal">Your Supply Chain.<br><span class="gold">Fully Visible.</span></h2>
-  <p class="reveal">Stop managing logistics by spreadsheet. Get a live demo of the Watchmen Control Tower built around your lanes, your carriers, your data.</p>
-  <div class="cta-btns reveal">
-    <a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" class="btn-gold" target="_blank">
-      See What's Possible
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-    </a>
-    <a href="/roi" class="btn-ghost">Calculate Your ROI</a>
-  </div>
-</section>
-
-<!-- ── FOOTER ── -->
-  </main>
   <!-- chrome:footer -->
   <footer class="wm-footer">
     <div class="wm-footer-wrap">
@@ -414,22 +203,6 @@ body{background:var(--black);color:var(--white);font-family:'Inter',sans-serif;o
     </div>
   </footer>
   <!-- /chrome:footer -->
-
-
-<script>
-
-// Scroll reveal
-const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-    }
-  });
-}, { threshold: 0.12 });
-reveals.forEach(el => observer.observe(el));
-
-</script>
 
   <script src="/site.js"></script>
 </body>
