@@ -11,38 +11,15 @@
 <link rel="icon" href="/favicon.ico" sizes="any" />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<style>
-*{margin:0;padding:0;box-sizing:border-box;}
-html{scroll-behavior:smooth;}
-body{background:var(--black);color:var(--white);font-family:'Inter',sans-serif;line-height:1.7;}
-.wrap{max-width:860px;margin:0 auto;padding:0 24px;}
-
-/* PAGE HERO */
-.page-hero{padding:120px 0 48px;border-bottom:1px solid var(--border);}
-.page-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;}
-.page-eyebrow::before{content:'';width:6px;height:6px;background:var(--gold);border-radius:50%;}
-.page-hero h1{font-family:'Montserrat',sans-serif;font-size:clamp(28px,4vw,48px);font-weight:900;letter-spacing:-1px;line-height:1.05;margin-bottom:16px;}
-.page-hero p{color:var(--gray-lt);font-size:15px;max-width:560px;line-height:1.7;}
-.last-updated{font-size:12px;color:var(--gray);margin-top:12px;font-family:'Montserrat',sans-serif;letter-spacing:1px;text-transform:uppercase;}
-
-/* TOC */
-.toc-section{padding:40px 0;border-bottom:1px solid var(--border);}
-.toc-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
-.toc-link{display:flex;align-items:center;gap:10px;padding:10px 0;color:var(--gray-lt);text-decoration:none;font-size:13px;transition:color 0.2s;border-bottom:1px solid rgba(255,255,255,0.04);}
-.toc-link:hover{color:var(--gold);}
-.toc-num{font-family:'Montserrat',sans-serif;font-size:10px;font-weight:700;color:var(--gold);width:20px;flex-shrink:0;}
-@media(max-width:600px){.toc-grid{grid-template-columns:1fr;}}
-
-.nf-actions{margin-top:28px;}
-</style>
   <!-- Vercel Web Analytics -->
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
   <link rel="stylesheet" href="/site.css" />
+  <link rel="stylesheet" href="/watch.css" />
 </head>
-<body>
+<body class="wl">
 
 <!-- NAV -->
   <!-- chrome:nav -->
@@ -75,28 +52,22 @@ body{background:var(--black);color:var(--white);font-family:'Inter',sans-serif;l
   </nav>
   <!-- /chrome:nav -->
   <main id="main">
-
-<section class="page-hero">
-  <div class="wrap">
-    <div class="page-eyebrow">404</div>
-    <h1>This page isn&rsquo;t on the map.</h1>
-    <p>The link may be old or mistyped. Pick up from one of the pages below, or talk to the team.</p>
-    <div class="nf-actions"><a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="wm-cta">See What&rsquo;s Possible &rarr;</a></div>
-  </div>
+<section id="top" class="hw-hero nf-hero">
+<span class="sen arg" aria-hidden="true" style="font-size: 14px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span>
+<span class="hw-chip nf-chip">Error 404</span>
+<h1 class="d">This page is <b>off the map.</b></h1>
+<p class="hw-lead">Argus looked everywhere and could not find it. The link may be old or mistyped. Your freight, on the other hand, is exactly where it should be.</p>
+<div class="hw-actions">
+<a href="/" class="hw-btn hw-btn-plain">Back to the homepage</a>
+<a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="cta hw-btn hw-btn-gold">Book a meeting</a>
+</div>
+<nav class="nf-links" aria-label="Pages">
+<a href="/intelligence">The technology</a>
+<a href="/how-it-works">How it works</a>
+<a href="/roi">ROI tools</a>
+<a href="/terms">Terms &amp; Privacy</a>
+</nav>
 </section>
-
-<section class="toc-section">
-  <div class="wrap">
-    <h2 class="page-eyebrow">Where to next</h2>
-    <nav class="toc-grid" aria-label="Pages">
-      <a href="/" class="toc-link"><span class="toc-num">01</span>Home</a>
-      <a href="/how-it-works" class="toc-link"><span class="toc-num">02</span>How It Works</a>
-      <a href="/roi" class="toc-link"><span class="toc-num">03</span>ROI Tools</a>
-      <a href="/#contact" class="toc-link"><span class="toc-num">04</span>Contact</a>
-    </nav>
-  </div>
-</section>
-
 </main>
   <!-- chrome:footer -->
   <footer class="wm-footer">
