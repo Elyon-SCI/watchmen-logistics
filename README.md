@@ -24,3 +24,13 @@ Every colour, border and spacing token is declared once, in the `:root` block
 at the top of `site.css`. Pages use `var(--name)`; they do not declare their
 own `:root`. Text greys are chosen to pass WCAG AA (4.5:1) on the dark
 backgrounds; measure before changing one.
+
+## The homepage and /intelligence
+
+`index.html` and `intelligence.html` share `watch.css` (their layout, the
+navy panels and the four Sentinels, which are drawn in CSS) and `watch.js`
+(the "ask it something" chips and the one-load stepper). Both demos show
+sample data and say so on the page; the first state of each is in the HTML,
+so the pages read the same with scripts off. Every "Book a meeting" button
+is a plain link to the booking page, so `site.js` counts it as
+`booking_click`.

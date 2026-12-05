@@ -5,27 +5,33 @@
 ============================================================ */
 :root {
   /* One token set for the whole site. Pages use var(--name) and declare no
-     :root of their own. Text greys are measured against --black/--charcoal:
-     --gray #888888 is 5.6:1 / 5.3:1, --gray-lt #AAAAAA is 8.5:1 / 8.1:1. */
-  --black:          #0A0A0A;
-  --charcoal:       #111111;
-  --surface:        #141414;
-  --surface2:       #1A1A1A;
-  --border:         #222222;
-  --border2:        #2A2A2A;
-  --border-soft:    rgba(255,255,255,0.08);
+     :root of their own. The dark ground is navy (2026-12 redesign); the names
+     are kept from the black palette so every page picks the change up.
+     Text greys are measured against --black/--charcoal:
+     --gray #8C9BAE is 6.5:1 / 6.0:1, --gray-lt #C5CFDB is 11.7:1 / 10.8:1. */
+  --black:          #091321;
+  --charcoal:       #0E1B2D;
+  --surface:        #13233A;
+  --surface2:       #16263B;
+  --border:         #24364D;
+  --border2:        #30455F;
+  --border-soft:    rgba(197,207,219,0.14);
   --border-gold:    rgba(212,175,55,0.25);
   --gold-border:    rgba(212,175,55,0.3);
   --white:          #FFFFFF;
-  --gray:           #888888;
-  --gray-lt:        #AAAAAA;
+  --gray:           #8C9BAE;
+  --gray-lt:        #C5CFDB;
   --red:            #EF4444;
   --gold:           #D4AF37;
-  --gold-bright:    #F1D27A;
+  --gold-bright:    #E6C75A;
   --gold-dim:       rgba(212,175,55,0.12);
   --gold-glow:      rgba(212,175,55,0.20);
   --grad:           linear-gradient(135deg, #D4AF37 0%, #A8892C 100%);
   --grad-text:      linear-gradient(90deg, #F1D27A 0%, #D4AF37 100%);
+  --ink:            #0E1B2D;   /* text and marks on a light surface */
+  --ink-soft:       #3A4658;
+  --paper-line:     #E6E2D9;
+  --signal:         #4DD4E8;
   --max-w:          1200px;
   --nav-h:          72px;
   --radius:         12px;
@@ -40,109 +46,106 @@ html { scroll-padding-top: var(--nav-h); }
 .wm-nav, .wm-menu, .wm-footer { line-height: 1.5; }
 .wm-nav *, .wm-menu *, .wm-footer * { box-sizing: border-box; }
 
-/* ---------- Header ---------- */
+/* ---------- Header ----------
+   A white pill that floats over every page, light or dark. Its outer edges
+   sit on the same 1200px column as the page content. */
 .wm-nav {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
-  height: var(--nav-h);
-  display: flex; align-items: center;
-  background: rgba(10,10,10,0.72);
-  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid transparent;
-  transition: background 0.3s ease, border-color 0.3s ease;
-}
-.wm-nav.scrolled,
-.wm-nav.menu-open {
-  background: rgba(10,10,10,0.96);
-  border-bottom-color: var(--border-soft);
+  position: fixed; top: 12px; left: 0; right: 0; z-index: 1000;
+  padding: 0 clamp(16px, 4vw, 40px);
+  pointer-events: none;
 }
 .wm-nav-inner {
-  width: 100%; max-width: 1280px; margin: 0 auto;
-  padding: 0 32px;
-  display: flex; align-items: center; gap: 32px;
+  pointer-events: auto;
+  max-width: 1200px; height: 60px; margin: 0 auto;
+  padding: 0 8px;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center; gap: 16px;
+  background: rgba(255,255,255,0.96);
+  border: 1px solid var(--paper-line); border-radius: 999px;
+  box-shadow: 0 4px 16px rgba(9,19,33,0.10);
+  transition: box-shadow 0.2s ease;
 }
+.wm-nav.scrolled .wm-nav-inner,
+.wm-nav.menu-open .wm-nav-inner { box-shadow: 0 8px 28px rgba(9,19,33,0.18); }
 
 .wm-logo {
-  display: flex; align-items: center; gap: 12px;
-  flex-shrink: 0; text-decoration: none;
+  display: flex; align-items: center; gap: 10px;
+  justify-self: start; text-decoration: none;
+  padding-left: 12px;
 }
-.wm-logo img { height: 40px; width: auto; display: block; }
+.wm-logo img { height: 36px; width: auto; display: block; }
 .wm-logo-text {
   display: flex; flex-direction: column; align-items: center;
   line-height: 1;
 }
 .wm-logo-text .brand {
   font-family: 'Montserrat', sans-serif;
-  font-size: 18px; font-weight: 800;
+  font-size: 16px; font-weight: 800;
   letter-spacing: 3px; text-transform: uppercase;
-  color: var(--white);
+  color: var(--ink);
 }
 .wm-logo-text .sub {
   font-family: 'Montserrat', sans-serif;
-  font-size: 8px; font-weight: 500;
+  font-size: 8px; font-weight: 600;
   letter-spacing: 4px; text-transform: uppercase;
-  color: var(--gray);
+  color: var(--ink-soft);
   margin-top: 4px;
 }
 
 .wm-links {
   display: flex; align-items: center; gap: 28px;
-  list-style: none; margin: 0 0 0 auto; padding: 0;
+  list-style: none; margin: 0; padding: 0;
 }
 .wm-links a {
-  position: relative;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 12px; font-weight: 600;
-  letter-spacing: 1.2px; text-transform: uppercase;
+  display: inline-flex; align-items: center; min-height: 44px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px; font-weight: 500;
   white-space: nowrap;
-  color: var(--gray-lt); text-decoration: none;
+  color: var(--ink); text-decoration: none;
   transition: color 0.2s ease;
 }
-.wm-links a::after {
-  content: ''; position: absolute; left: 0; bottom: -6px;
-  width: 0; height: 2px; background: var(--gold);
-  transition: width 0.25s ease;
-}
-.wm-links a:hover { color: var(--white); }
-.wm-links a:hover::after,
-.wm-links a[aria-current="page"]::after { width: 100%; }
-.wm-links a[aria-current="page"] { color: var(--white); }
+.wm-links a:hover { color: var(--ink-soft); }
+.wm-links a[aria-current="page"] { font-weight: 600; box-shadow: inset 0 -2px 0 var(--signal); }
 
 .wm-cta {
-  display: inline-flex; align-items: center;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 12px; font-weight: 700; line-height: 1;
+  display: inline-flex; align-items: center; justify-self: end;
+  min-height: 44px; padding: 0 22px; border-radius: 999px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px; font-weight: 600; line-height: 1;
   white-space: nowrap;
-  padding: 13px 20px; border-radius: 6px;
-  background: var(--gold); color: #0A0A0A; text-decoration: none;
-  transition: background 0.2s ease, box-shadow 0.2s ease;
+  background: var(--gold); color: var(--ink); text-decoration: none;
+  transition: background 0.2s ease, transform 0.14s ease;
 }
-.wm-cta:hover {
-  background: var(--gold-bright);
-  box-shadow: 0 0 20px var(--gold-glow);
-}
+.wm-cta:hover { background: var(--gold-bright); transform: translateY(-1px); }
 
 .wm-burger {
-  display: none; margin-left: auto;
-  flex-direction: column; justify-content: center; gap: 5px;
-  width: 40px; height: 40px; padding: 8px;
-  background: none; border: none; cursor: pointer;
+  display: none; justify-self: end;
+  flex-direction: column; justify-content: center; align-items: center; gap: 5px;
+  width: 44px; height: 44px; padding: 0;
+  background: none; border: none; border-radius: 999px; cursor: pointer;
 }
 .wm-burger span {
-  display: block; width: 24px; height: 2px; border-radius: 2px;
-  background: var(--white);
+  display: block; width: 22px; height: 2px; border-radius: 2px;
+  background: var(--ink);
   transition: transform 0.25s ease, opacity 0.25s ease;
 }
 .wm-burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
 .wm-burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 .wm-burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
+.wm-nav a:focus-visible, .wm-menu a:focus-visible, .wm-burger:focus-visible {
+  outline: 2px solid #B8941F; outline-offset: 3px;
+}
+
 /* ---------- Mobile menu ---------- */
 .wm-menu {
-  position: fixed; top: var(--nav-h); left: 0; right: 0; z-index: 999;
-  max-height: calc(100vh - var(--nav-h)); overflow-y: auto;
-  padding: 8px 24px 24px;
-  background: var(--black);
-  border-bottom: 1px solid var(--border-soft);
+  position: fixed; top: 80px; z-index: 999;
+  left: clamp(16px, 4vw, 40px); right: clamp(16px, 4vw, 40px);
+  max-height: calc(100vh - 96px); overflow-y: auto;
+  padding: 8px 20px 20px;
+  background: #FFFFFF;
+  border: 1px solid var(--paper-line); border-radius: 24px;
+  box-shadow: 0 16px 48px rgba(9,19,33,0.22);
   opacity: 0; transform: translateY(-8px); visibility: hidden;
   transition: opacity 0.25s ease, transform 0.25s ease, visibility 0s linear 0.25s;
 }
@@ -151,39 +154,39 @@ html { scroll-padding-top: var(--nav-h); }
   transition: opacity 0.25s ease, transform 0.25s ease;
 }
 .wm-menu a {
-  display: block; padding: 15px 0;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 13px; font-weight: 600;
-  letter-spacing: 1.2px; text-transform: uppercase;
-  color: var(--gray-lt); text-decoration: none;
-  border-bottom: 1px solid var(--border-soft);
+  display: flex; align-items: center; min-height: 52px;
+  font-family: 'Inter', sans-serif;
+  font-size: 17px; font-weight: 500;
+  color: var(--ink); text-decoration: none;
+  border-bottom: 1px solid var(--paper-line);
 }
-.wm-menu a:hover,
-.wm-menu a[aria-current="page"] { color: var(--white); }
+.wm-menu a[aria-current="page"] { font-weight: 600; }
 .wm-menu .wm-cta {
-  display: flex; justify-content: center;
-  margin-top: 16px; padding: 15px 20px;
-  font-size: 13px; letter-spacing: 0; text-transform: none;
-  color: #0A0A0A; border-bottom: none;
+  justify-content: center;
+  margin-top: 16px; min-height: 52px;
+  font-size: 17px; font-weight: 600;
+  border-bottom: none;
 }
 
 @media (max-width: 1080px) {
   .wm-links, .wm-nav-inner > .wm-cta { display: none; }
   .wm-burger { display: flex; }
-  .wm-nav-inner { padding: 0 20px; }
+  .wm-nav-inner { grid-template-columns: minmax(0, 1fr) auto; }
 }
 @media (min-width: 1081px) {
   .wm-menu { display: none; }
 }
 
 /* ---------- Footer ---------- */
+.wm-footer .wm-logo-text .brand { color: var(--white); }
+.wm-footer .wm-logo-text .sub { color: var(--gray-lt); }
 .wm-footer {
-  background: var(--black);
+  background: var(--black); color: var(--white);
   border-top: 1px solid var(--border-soft);
   padding: 64px 0 32px;
   font-family: 'Inter', sans-serif;
 }
-.wm-footer-wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+.wm-footer-wrap { max-width: 1280px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); }
 .wm-footer-top {
   display: flex; justify-content: space-between; align-items: flex-start;
   gap: 48px; flex-wrap: wrap;
@@ -224,7 +227,6 @@ html { scroll-padding-top: var(--nav-h); }
 .wm-footer-badge svg { width: 14px; height: 14px; stroke: var(--gold); fill: none; }
 
 @media (max-width: 768px) {
-  .wm-footer-wrap { padding: 0 24px; }
   .wm-footer-cols { gap: 32px 48px; }
   .wm-footer-bottom { flex-direction: column; align-items: flex-start; }
 }
@@ -256,7 +258,6 @@ html { scroll-padding-top: var(--nav-h); }
 
   /* tap targets: 44px */
   .wm-logo { display: inline-flex; align-items: center; min-height: 44px; }
-  .wm-burger { width: 44px; height: 44px; }
   .wm-cta { min-height: 44px; }
   .toc-link { min-height: 44px; }
   /* Footer links become full-height rows, two columns so the footer does not

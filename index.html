@@ -3,22 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Watchmen Logistics | Managed Logistics &amp; Supply Chain</title>
-  <meta name="description" content="Your supply chain command center, from 3PL execution to 5PL orchestration: every mode, every lane, one partner. Authorized Trinity Logistics Agent." />
-  <meta name="keywords" content="5PL logistics, 4PL orchestration, 3PL solutions, supply chain management, freight management, ocean freight, air freight, managed logistics, Trinity Logistics agent" />
+  <title>Watchmen Logistics | Freight that watches itself</title>
+  <meta name="description" content="We move your freight and Watchmen Intelligence watches every load, every minute. One calm screen, answers in seconds. Authorized Trinity Logistics agent." />
   <meta name="robots" content="index, follow" />
   <meta name="author" content="Watchmen Logistics" />
+  <meta name="theme-color" content="#f8f6f1" />
 
-  <!-- Open Graph -->
-  <meta property="og:type"        content="website" />
-  <meta property="og:title"       content="Watchmen Logistics | Managed Logistics &amp; Supply Chain" />
-  <meta property="og:description" content="Every ocean container, every air shipment, every truck and rail car — orchestrated as one intelligent system." />
-  <meta property="og:site_name"   content="Watchmen Logistics" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Watchmen Logistics | Freight that watches itself" />
+  <meta property="og:description" content="We move your freight and Watchmen Intelligence watches every load, every minute. One calm screen, answers in seconds. Authorized Trinity Logistics agent." />
+  <meta property="og:site_name" content="Watchmen Logistics" />
+  <meta property="og:url" content="https://watchmenlogistics.com/" />
+  <meta property="og:image" content="https://watchmenlogistics.com/og/watchmen-og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Watchmen Logistics" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Watchmen Logistics | Freight that watches itself" />
+  <meta name="twitter:description" content="We move your freight and Watchmen Intelligence watches every load, every minute. One calm screen, answers in seconds. Authorized Trinity Logistics agent." />
+  <meta name="twitter:image" content="https://watchmenlogistics.com/og/watchmen-og.jpg" />
 
-  <!-- Twitter / X Card -->
-  <meta name="twitter:card"        content="summary_large_image" />
-  <meta name="twitter:title"       content="Watchmen Logistics | Managed Logistics &amp; Supply Chain" />
-  <meta name="twitter:description" content="Every ocean container, every air shipment, every truck and rail car — orchestrated as one intelligent system." />
   <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/fonts/fonts.css" />
@@ -26,1985 +30,254 @@
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <meta property="og:url" content="https://watchmenlogistics.com/" />
-  <meta property="og:image" content="https://watchmenlogistics.com/og/watchmen-og.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Watchmen Logistics" />
-  <meta name="twitter:image" content="https://watchmenlogistics.com/og/watchmen-og.jpg" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://watchmenlogistics.com/#organization","name":"Watchmen Logistics","url":"https://watchmenlogistics.com/","logo":"https://watchmenlogistics.com/logos/watchmen-logo-full.png","image":"https://watchmenlogistics.com/og/watchmen-og.jpg","description":"Managed logistics and supply chain orchestration, from 3PL execution to 5PL, across ocean, air, truck and rail. Authorized Trinity Logistics agent.","email":"info@watchmen-logistics.com"},{"@type":"WebSite","@id":"https://watchmenlogistics.com/#website","name":"Watchmen Logistics","url":"https://watchmenlogistics.com/","publisher":{"@id":"https://watchmenlogistics.com/#organization"}}]}</script>
-
-  <style>
-
-    /* ============================================================
-       RESET
-    ============================================================ */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: var(--nav-h); }
-    body {
-      background: var(--black);
-      color: var(--white);
-      font-family: 'Inter', sans-serif;
-      font-size: 16px;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      overflow-x: hidden;
-    }
-    img { max-width: 100%; display: block; }
-    a { color: inherit; text-decoration: none; }
-
-    /* ============================================================
-       UTILITIES
-    ============================================================ */
-    .wrap { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
-    .section { padding: var(--section-pad) 0; }
-    .eyebrow {
-      display: inline-flex; align-items: center; gap: 8px;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 20px;
-    }
-    .eyebrow::before {
-      content: ''; width: 8px; height: 8px; border-radius: 50%;
-      background: var(--gold); box-shadow: 0 0 10px var(--gold-glow);
-    }
-    .section-title {
-      font-family: 'Montserrat', sans-serif;
-      font-size: clamp(32px, 5vw, 48px);
-      font-weight: 800; line-height: 1.15;
-      margin-bottom: 16px;
-    }
-    .section-sub {
-      font-size: clamp(16px, 2vw, 18px);
-      color: var(--gray-lt); line-height: 1.7;
-      max-width: 640px;
-    }
-    .section-header { margin-bottom: 56px; }
-    .section-header.center { text-align: center; }
-    .section-header.center .section-sub { margin: 0 auto; }
-    .gradient-text {
-      background: var(--grad-text);
-      -webkit-background-clip: text; background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .btn {
-      display: inline-flex; align-items: center; gap: 8px;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 14px; font-weight: 700;
-      padding: 14px 32px; border-radius: 8px;
-      cursor: pointer; border: none;
-      transition: all 0.3s ease;
-      text-decoration: none;
-    }
-    .btn-primary {
-      background: var(--gold); color: #0A0A0A;
-    }
-    .btn-primary:hover {
-      background: var(--gold-bright);
-      box-shadow: 0 0 30px var(--gold-glow);
-    }
-    .btn-outline {
-      background: rgba(255,255,255,0.06);
-      color: var(--white);
-      border: 1.5px solid rgba(255,255,255,0.5);
-    }
-    .btn-outline:hover {
-      background: rgba(212,175,55,0.1);
-      border-color: var(--gold);
-      color: var(--gold);
-    }
-    .card {
-      background: var(--charcoal);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius);
-      padding: 32px;
-      transition: border-color 0.3s ease, box-shadow 0.3s ease;
-    }
-    .card:hover {
-      border-color: rgba(212,175,55,0.15);
-    }
-    .card-icon {
-      width: 48px; height: 48px;
-      display: flex; align-items: center; justify-content: center;
-      border-radius: 10px;
-      background: var(--gold-dim);
-      color: var(--gold);
-      margin-bottom: 20px;
-      font-size: 22px;
-    }
-    .card h3 {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 18px; font-weight: 700;
-      margin-bottom: 10px;
-    }
-    .card p { color: var(--gray-lt); font-size: 15px; line-height: 1.7; }
-
-    /* Reveal animation */
-    .reveal {
-      opacity: 0; transform: translateY(30px);
-      transition: opacity 0.7s ease, transform 0.7s ease;
-    }
-    .reveal.visible {
-      opacity: 1; transform: translateY(0);
-    }
-    .reveal-delay-1 { transition-delay: 0.1s; }
-    .reveal-delay-2 { transition-delay: 0.2s; }
-    .reveal-delay-3 { transition-delay: 0.3s; }
-    .reveal-delay-4 { transition-delay: 0.4s; }
-    .reveal-delay-5 { transition-delay: 0.5s; }
-
-    /* ============================================================
-       HERO
-    ============================================================ */
-    .hero {
-      position: relative;
-      min-height: 100vh; display: flex; align-items: center;
-      padding-top: calc(var(--nav-h) + 40px);
-      padding-bottom: 40px;
-      overflow: hidden;
-    }
-    .hero-bg {
-      position: absolute; inset: 0; z-index: 0;
-      background:
-        radial-gradient(ellipse 60% 50% at 70% 30%, rgba(212,175,55,0.06) 0%, transparent 70%),
-        radial-gradient(ellipse 50% 60% at 20% 80%, rgba(212,175,55,0.04) 0%, transparent 70%),
-        var(--black);
-    }
-    .hero-grid {
-      position: absolute; inset: 0; z-index: 0;
-      background-image:
-        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
-      background-size: 60px 60px;
-      mask-image: radial-gradient(ellipse 70% 70% at 50% 40%, black 20%, transparent 70%);
-      -webkit-mask-image: radial-gradient(ellipse 70% 70% at 50% 40%, black 20%, transparent 70%);
-    }
-    /* Animated network visualization on right side of hero */
-    .hero-visual {
-      position: absolute; right: -5%; top: 50%; transform: translateY(-50%);
-      width: 550px; height: 550px; z-index: 0;
-      opacity: 0.35;
-    }
-    .hero-visual .ring {
-      position: absolute; border-radius: 50%;
-      border: 1px solid rgba(212,175,55,0.12);
-    }
-    .hero-visual .ring-1 {
-      width: 100%; height: 100%; top: 0; left: 0;
-      animation: ring-rotate 60s linear infinite;
-    }
-    .hero-visual .ring-2 {
-      width: 75%; height: 75%; top: 12.5%; left: 12.5%;
-      border-color: rgba(212,175,55,0.18);
-      animation: ring-rotate 45s linear infinite reverse;
-    }
-    .hero-visual .ring-3 {
-      width: 50%; height: 50%; top: 25%; left: 25%;
-      border-color: rgba(212,175,55,0.25);
-      animation: ring-rotate 30s linear infinite;
-    }
-    .hero-visual .ring-4 {
-      width: 25%; height: 25%; top: 37.5%; left: 37.5%;
-      border-color: rgba(212,175,55,0.3);
-      animation: ring-pulse 4s ease-in-out infinite;
-    }
-    .hero-visual .node {
-      position: absolute; width: 8px; height: 8px;
-      background: var(--gold); border-radius: 50%;
-      box-shadow: 0 0 12px var(--gold-glow), 0 0 4px var(--gold);
-    }
-    .hero-visual .node::after {
-      content: ''; position: absolute;
-      top: 50%; left: 50%; transform: translate(-50%,-50%);
-      width: 20px; height: 20px; border-radius: 50%;
-      border: 1px solid rgba(212,175,55,0.25);
-      animation: node-ping 3s ease-out infinite;
-    }
-    .hero-visual .node-1 { top: 0%; left: 50%; }
-    .hero-visual .node-2 { top: 25%; left: 93%; animation-delay: 0.5s; }
-    .hero-visual .node-3 { top: 75%; left: 93%; animation-delay: 1s; }
-    .hero-visual .node-4 { top: 100%; left: 50%; animation-delay: 1.5s; }
-    .hero-visual .node-5 { top: 75%; left: 7%; animation-delay: 2s; }
-    .hero-visual .node-6 { top: 25%; left: 7%; animation-delay: 2.5s; }
-    .hero-visual .node-1::after { animation-delay: 0s; }
-    .hero-visual .node-2::after { animation-delay: 0.8s; }
-    .hero-visual .node-3::after { animation-delay: 1.6s; }
-    .hero-visual .node-4::after { animation-delay: 2.4s; }
-    .hero-visual .node-5::after { animation-delay: 3.2s; }
-    .hero-visual .node-6::after { animation-delay: 4s; }
-    /* Center hub */
-    .hero-visual .hub {
-      position: absolute; top: 50%; left: 50%;
-      transform: translate(-50%,-50%);
-      width: 48px; height: 48px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(212,175,55,0.3) 0%, transparent 70%);
-      display: flex; align-items: center; justify-content: center;
-    }
-    .hero-visual .hub::before {
-      content: ''; width: 16px; height: 16px;
-      background: var(--gold); border-radius: 50%;
-      box-shadow: 0 0 20px var(--gold-glow), 0 0 40px rgba(212,175,55,0.15);
-      animation: hub-pulse 3s ease-in-out infinite;
-    }
-    /* Connection lines */
-    .hero-visual .line {
-      position: absolute; top: 50%; left: 50%;
-      width: 50%; height: 1px;
-      background: linear-gradient(90deg, rgba(212,175,55,0.3) 0%, rgba(212,175,55,0.05) 100%);
-      transform-origin: left center;
-    }
-    .hero-visual .line-1 { transform: rotate(0deg); }
-    .hero-visual .line-2 { transform: rotate(60deg); }
-    .hero-visual .line-3 { transform: rotate(120deg); }
-    .hero-visual .line-4 { transform: rotate(180deg); }
-    .hero-visual .line-5 { transform: rotate(240deg); }
-    .hero-visual .line-6 { transform: rotate(300deg); }
-    @keyframes ring-rotate { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
-    @keyframes ring-pulse { 0%,100% { opacity: 0.6; transform: scale(1); } 50% { opacity: 1; transform: scale(1.05); } }
-    @keyframes node-ping { 0% { transform: translate(-50%,-50%) scale(1); opacity: 1; } 100% { transform: translate(-50%,-50%) scale(3); opacity: 0; } }
-    @keyframes hub-pulse { 0%,100% { box-shadow: 0 0 20px var(--gold-glow), 0 0 40px rgba(212,175,55,0.15); } 50% { box-shadow: 0 0 30px var(--gold-glow), 0 0 60px rgba(212,175,55,0.25); } }
-    @media (max-width: 1024px) {
-      .hero-visual { width: 400px; height: 400px; right: -10%; opacity: 0.2; }
-    }
-    @media (max-width: 768px) {
-      .hero-visual { display: none; }
-    }
-    .hero-content {
-      position: relative; z-index: 1;
-      max-width: 720px;
-    }
-    .hero-badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 8px 16px; border-radius: 100px;
-      background: var(--gold-dim);
-      border: 1px solid rgba(212,175,55,0.20);
-      font-family: 'Montserrat', sans-serif;
-      font-size: 11px; font-weight: 700;
-      letter-spacing: 2px; text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 28px;
-    }
-    .hero-badge svg { width: 14px; height: 14px; fill: currentColor; }
-    .hero h1 {
-      font-family: 'Montserrat', sans-serif;
-      font-size: clamp(42px, 6vw, 72px);
-      font-weight: 900; line-height: 1.05;
-      margin-bottom: 24px;
-      letter-spacing: -1px;
-    }
-    .hero-sub {
-      font-size: clamp(17px, 2.2vw, 20px);
-      color: var(--gray-lt); line-height: 1.7;
-      margin-bottom: 36px;
-      max-width: 580px;
-    }
-    .hero-btns {
-      display: flex; flex-wrap: wrap; gap: 14px;
-      margin-bottom: 56px;
-    }
-    .cta-btns {
-      display: flex; flex-wrap: wrap; gap: 14px;
-      justify-content: center;
-      margin-top: 3rem;
-    }
-    @media (max-width: 768px) {
-      .cta-btns { flex-direction: column; align-items: stretch; }
-      .cta-btns .btn { width: 100%; justify-content: center; }
-    }
-    .hero-stats {
-      display: flex; flex-wrap: wrap; gap: 40px;
-      padding-top: 40px;
-      border-top: 1px solid var(--border-soft);
-    }
-    .hero-stat .num {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 32px; font-weight: 800;
-      color: var(--white);
-    }
-    .hero-stat .num span { color: var(--gold); }
-    .hero-stat .label {
-      font-size: 13px; color: var(--gray);
-      margin-top: 4px; letter-spacing: 0.5px;
-    }
-
-    /* ============================================================
-       TRUSTED BY
-    ============================================================ */
-    .trusted {
-      padding: 60px 0;
-      border-top: 1px solid var(--border-soft);
-      border-bottom: 1px solid var(--border-soft);
-      background: var(--charcoal);
-      overflow: hidden;
-    }
-    .trusted-label {
-      text-align: center;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 11px; font-weight: 700;
-      letter-spacing: 3px; text-transform: uppercase;
-      color: var(--gray);
-      margin-bottom: 32px;
-    }
-    .trusted-track {
-      display: flex;
-      align-items: center;
-      gap: 60px;
-      animation: scroll-logos 30s linear infinite;
-      width: max-content;
-    }
-    /* carousel never pauses */
-    .trusted-track img {
-      height: 48px;
-      width: auto;
-      max-width: 160px;
-      object-fit: contain;
-      opacity: 0.5;
-      transition: opacity 0.4s ease;
-      flex-shrink: 0;
-    }
-    .trusted-track img:hover { opacity: 0.85; }
-    .carousel-term {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      color: var(--gray-lt);
-      white-space: nowrap;
-      flex-shrink: 0;
-      transition: color 0.3s;
-    }
-    .carousel-term:hover { color: var(--gold); }
-    .carousel-dot {
-      color: var(--gold);
-      font-size: 10px;
-      flex-shrink: 0;
-      opacity: 0.6;
-    }
-    /* Placeholder logos before real ones are added */
-    .logo-placeholder {
-      height: 36px;
-      padding: 0 24px;
-      display: flex; align-items: center; justify-content: center;
-      border: 1px dashed rgba(255,255,255,0.12);
-      border-radius: 6px;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 13px; font-weight: 700;
-      letter-spacing: 1px;
-      color: rgba(255,255,255,0.15);
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-    @keyframes scroll-logos {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
-    }
-    @media (max-width: 768px) {
-      .trusted-track { gap: 40px; }
-      .trusted-track img { height: 32px; max-width: 120px; }
-    }
-
-    /* ============================================================
-       PROOF STRIP
-    ============================================================ */
-    .proof-strip {
-      background: #0d0d0d;
-      border-top: 1px solid var(--border-soft);
-      border-bottom: 1px solid var(--border-soft);
-      padding: 0.9rem 0;
-      margin: 2rem 0;
-    }
-    .proof-grid {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 3rem;
-    }
-    .proof-item {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      padding-left: 1rem;
-      border-left: 2px solid var(--gold);
-    }
-    .proof-num {
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 900;
-      font-size: 1.25rem;
-      color: var(--gold);
-      line-height: 1;
-      white-space: nowrap;
-    }
-    .proof-unit {
-      font-size: 0.65em;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      margin-left: 1px;
-    }
-    .proof-label {
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 600;
-      font-size: 0.65rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--gray-lt);
-    }
-    @media (max-width: 640px) {
-      .proof-grid { flex-direction: column; align-items: flex-start; gap: 1rem; padding: 0 1rem; }
-    }
-
-    /* ============================================================
-       PROBLEM SECTION
-    ============================================================ */
-    .problem-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-    .problem-card {
-      position: relative;
-      padding-left: 20px;
-    }
-    .problem-card::before {
-      content: '';
-      position: absolute; left: 0; top: 0; bottom: 0;
-      width: 3px; border-radius: 3px;
-      background: var(--grad);
-    }
-    .problem-card .num {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 13px; font-weight: 800;
-      color: var(--gold); margin-bottom: 8px;
-      letter-spacing: 1px;
-    }
-    .problem-card h3 {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 16px; font-weight: 700;
-      margin-bottom: 8px;
-    }
-    .problem-card p {
-      font-size: 14px; color: var(--gray-lt); line-height: 1.7;
-    }
-
-    /* ============================================================
-       SERVICE TIERS
-    ============================================================ */
-    .tiers-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 24px;
-    }
-    .tier-card {
-      background: var(--charcoal);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius);
-      padding: 40px 32px;
-      text-align: center;
-      transition: all 0.4s ease;
-      position: relative;
-      overflow: hidden;
-    }
-    .tier-card::before {
-      content: ''; position: absolute; top: 0; left: 0; right: 0;
-      height: 3px;
-      background: var(--border-soft);
-      transition: background 0.4s ease;
-    }
-    .tier-card .tier-label {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 10px; font-weight: 700;
-      letter-spacing: 3px; text-transform: uppercase;
-      color: var(--gray);
-      margin-bottom: 12px;
-    }
-    .tier-card h3 {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 24px; font-weight: 800;
-      margin-bottom: 16px;
-    }
-    .tier-card p {
-      font-size: 15px; color: var(--gray-lt); line-height: 1.7;
-    }
-    .tier-card.featured {
-      border-color: var(--border-gold);
-      background: linear-gradient(180deg, rgba(212,175,55,0.05) 0%, var(--charcoal) 40%);
-    }
-    .tier-card.featured::before {
-      background: var(--grad);
-    }
-    .tier-card.featured .tier-label {
-      color: var(--gold);
-    }
-    .tier-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
-    }
-
-    /* ============================================================
-       5PL DEEP DIVE
-    ============================================================ */
-    .fivepl {
-      position: relative;
-      background: var(--charcoal);
-      border-top: 1px solid var(--border-soft);
-      border-bottom: 1px solid var(--border-soft);
-    }
-    .fivepl-glow {
-      position: absolute; inset: 0;
-      background:
-        radial-gradient(ellipse 50% 40% at 50% 0%, rgba(212,175,55,0.08) 0%, transparent 70%);
-      pointer-events: none;
-    }
-    .fivepl-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
-      position: relative;
-    }
-    .fivepl-card {
-      background: var(--black);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius);
-      padding: 36px;
-      transition: border-color 0.3s ease;
-    }
-    .fivepl-card:hover {
-      border-color: var(--border-gold);
-    }
-    /* 5PL Dashboard mockup */
-    .fivepl-dashboard {
-      margin-top: 48px;
-      background: var(--black);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius);
-      overflow: hidden;
-      position: relative;
-    }
-    .dash-titlebar {
-      display: flex; align-items: center; gap: 8px;
-      padding: 12px 20px;
-      background: rgba(255,255,255,0.03);
-      border-bottom: 1px solid var(--border-soft);
-    }
-    .dash-dot { width: 8px; height: 8px; border-radius: 50%; }
-    .dash-dot.red { background: #ff5f57; }
-    .dash-dot.yellow { background: #ffbd2e; }
-    .dash-dot.green { background: #28c840; }
-    .dash-title {
-      margin-left: 12px;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 11px; font-weight: 600;
-      letter-spacing: 1px; text-transform: uppercase;
-      color: var(--gray);
-    }
-    .dash-body {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 1px;
-      background: var(--border-soft);
-    }
-    .dash-panel {
-      background: var(--black);
-      padding: 24px;
-    }
-    .dash-panel .label {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 10px; font-weight: 700;
-      letter-spacing: 2px; text-transform: uppercase;
-      color: var(--gray);
-      margin-bottom: 12px;
-    }
-    .dash-metric {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 28px; font-weight: 800;
-      color: var(--white);
-      margin-bottom: 4px;
-    }
-    .dash-metric span { color: var(--gold); font-size: 16px; }
-    .dash-change {
-      font-size: 12px; font-weight: 600;
-      color: #22C55E;
-    }
-    .dash-change.down { color: #ef4444; }
-    /* Mini chart bars */
-    .dash-bars {
-      display: flex; align-items: flex-end; gap: 3px;
-      height: 40px; margin-top: 12px;
-    }
-    .dash-bar {
-      flex: 1; background: var(--gold-dim);
-      border-radius: 2px 2px 0 0;
-      transition: background 0.3s ease;
-    }
-    .dash-bar:hover { background: var(--gold); }
-    /* Route lines */
-    .dash-routes {
-      display: flex; flex-direction: column; gap: 10px;
-      margin-top: 8px;
-    }
-    .dash-route {
-      display: flex; align-items: center; gap: 10px;
-      font-size: 12px;
-    }
-    .dash-route .from, .dash-route .to {
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 600; font-size: 11px;
-      letter-spacing: 1px;
-      color: var(--gray-lt);
-      min-width: 36px;
-    }
-    .dash-route .line-track {
-      flex: 1; height: 2px;
-      background: var(--border-soft);
-      border-radius: 2px;
-      position: relative;
-      overflow: hidden;
-    }
-    .dash-route .line-fill {
-      position: absolute; top: 0; left: 0;
-      height: 100%; border-radius: 2px;
-      background: var(--gold);
-      animation: route-move 3s ease-in-out infinite;
-    }
-    .dash-route .status {
-      font-size: 10px; font-weight: 700;
-      letter-spacing: 0.5px;
-      padding: 2px 8px;
-      border-radius: 100px;
-      background: rgba(34,197,94,0.15);
-      color: #22C55E;
-    }
-    .dash-route .status.transit {
-      background: rgba(212,175,55,0.15);
-      color: var(--gold);
-    }
-    @keyframes route-move {
-      0% { width: 0%; left: 0%; }
-      50% { width: 60%; left: 20%; }
-      100% { width: 0%; left: 100%; }
-    }
-    /* ── NEW DASHBOARD STYLES ── */
-    .dash-titlebar { justify-content: flex-start; }
-    .dash-live-badge {
-      margin-left: auto;
-      display: flex; align-items: center; gap: 6px;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 10px; font-weight: 700;
-      letter-spacing: 1.5px; text-transform: uppercase;
-      color: #22C55E;
-    }
-    .dash-live-dot {
-      width: 7px; height: 7px; border-radius: 50%;
-      background: #22C55E;
-      box-shadow: 0 0 6px #22C55E;
-      animation: pulse-green 2s infinite;
-    }
-    @keyframes pulse-green {
-      0%,100% { opacity: 1; } 50% { opacity: 0.4; }
-    }
-    .dash-kpi-row {
-      display: grid; grid-template-columns: repeat(4,1fr);
-      gap: 1px; background: var(--border-soft);
-      border-bottom: 1px solid var(--border-soft);
-    }
-    .dash-kpi {
-      background: var(--black); padding: 20px 24px;
-    }
-    .dash-metric.gold { color: var(--gold); }
-    .dash-metric.alert { color: #F97316; }
-    .dash-strong-badge {
-      display: inline-block;
-      background: rgba(212,175,55,0.2);
-      color: var(--gold);
-      font-family: 'Montserrat', sans-serif;
-      font-size: 10px; font-weight: 700;
-      letter-spacing: 1px; text-transform: uppercase;
-      padding: 3px 10px; border-radius: 4px;
-      margin-top: 6px;
-    }
-    .dash-sub { font-size: 11px; color: var(--gray); margin-top: 4px; }
-    .dash-bottom {
-      display: grid; grid-template-columns: 1fr 1fr;
-      gap: 1px; background: var(--border-soft);
-    }
-    .dash-table-wrap, .dash-alert-wrap {
-      background: var(--black); padding: 20px 24px;
-    }
-    .dash-section-header {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 10px; font-weight: 700;
-      letter-spacing: 2px; text-transform: uppercase;
-      color: var(--gray); margin-bottom: 16px;
-      display: flex; align-items: center; gap: 12px;
-    }
-    .dash-table {
-      width: 100%; border-collapse: collapse;
-      font-size: 12px;
-    }
-    .dash-table thead th {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 9px; font-weight: 700;
-      letter-spacing: 1.5px; text-transform: uppercase;
-      color: var(--gray); padding: 6px 8px;
-      border-bottom: 1px solid var(--border-soft);
-      text-align: left;
-    }
-    .dash-table tbody td {
-      padding: 8px 8px; color: var(--gray-lt);
-      border-bottom: 1px solid rgba(255,255,255,0.04);
-      vertical-align: middle;
-    }
-    .dash-table-total td {
-      color: var(--white) !important;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 700; font-size: 12px;
-      border-top: 1px solid var(--border-soft);
-      border-bottom: none !important;
-    }
-    .mode-dot {
-      display: inline-block; width: 7px; height: 7px;
-      border-radius: 50%; margin-right: 6px;
-    }
-    .mode-dot.ocean { background: #60A5FA; }
-    .mode-dot.air { background: #A78BFA; }
-    .mode-dot.ground { background: #22C55E; }
-    .mode-dot.intermodal { background: var(--gold); }
-    .ai-badge {
-      display: inline-block;
-      background: rgba(212,175,55,0.15);
-      color: var(--gold);
-      font-family: 'Montserrat', sans-serif;
-      font-size: 9px; font-weight: 700;
-      letter-spacing: 0.5px; text-transform: uppercase;
-      padding: 2px 8px; border-radius: 4px;
-    }
-    .ai-badge.dim { background: rgba(255,255,255,0.05); color: var(--gray); }
-    .gold-text { color: var(--gold); font-weight: 700; }
-    .gray-text { color: var(--gray); }
-    /* Alert Feed */
-    .alert-feed { display: flex; flex-direction: column; gap: 16px; }
-    .alert-item { padding-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,0.05); }
-    .alert-item:last-child { border-bottom: none; padding-bottom: 0; }
-    .alert-header { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
-    .alert-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
-    .alert-dot.red { background: #EF4444; box-shadow: 0 0 6px #EF4444; }
-    .alert-dot.yellow { background: #F59E0B; box-shadow: 0 0 6px #F59E0B; }
-    .alert-dot.green { background: #22C55E; box-shadow: 0 0 6px #22C55E; }
-    .alert-route {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 12px; font-weight: 700;
-      color: var(--white); letter-spacing: 0.5px;
-    }
-    .alert-mode {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 9px; font-weight: 700;
-      letter-spacing: 1px; text-transform: uppercase;
-      padding: 2px 8px; border-radius: 4px;
-    }
-    .ocean-tag { background: rgba(96,165,250,0.15); color: #60A5FA; }
-    .ground-tag { background: rgba(34,197,94,0.12); color: #22C55E; }
-    .air-tag { background: rgba(167,139,250,0.15); color: #A78BFA; }
-    .alert-msg { font-size: 12px; color: var(--gray-lt); margin-bottom: 6px; }
-    .alert-tags { display: flex; gap: 6px; margin-bottom: 6px; flex-wrap: wrap; }
-    .tag {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 9px; font-weight: 700;
-      letter-spacing: 1px; text-transform: uppercase;
-      padding: 2px 8px; border-radius: 4px;
-      background: rgba(255,255,255,0.07); color: var(--gray);
-    }
-    .gold-tag { background: rgba(212,175,55,0.15); color: var(--gold); }
-    .orange-tag { background: rgba(249,115,22,0.15); color: #F97316; }
-    .green-tag { background: rgba(34,197,94,0.12); color: #22C55E; }
-    .alert-detail { font-size: 11px; color: var(--gray); margin-bottom: 4px; }
-    .alert-ai { font-size: 11px; color: var(--gray); font-style: italic; opacity: 0.7; }
-    @media (max-width: 900px) {
-      .dash-kpi-row { grid-template-columns: 1fr 1fr; }
-      .dash-bottom { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 768px) {
-      .dash-body { grid-template-columns: 1fr; }
-      .dash-kpi-row { grid-template-columns: 1fr 1fr; }
-    }
-    .fivepl-card .icon {
-      width: 44px; height: 44px;
-      display: flex; align-items: center; justify-content: center;
-      border-radius: 10px;
-      background: var(--gold-dim);
-      margin-bottom: 18px;
-    }
-    .fivepl-card .icon svg {
-      width: 22px; height: 22px; stroke: var(--gold); fill: none;
-      stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
-    }
-    .fivepl-card h3 {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 18px; font-weight: 700;
-      margin-bottom: 10px;
-    }
-    .fivepl-card p { color: var(--gray-lt); font-size: 15px; line-height: 1.7; }
-
-    /* ============================================================
-       MODES
-    ============================================================ */
-    .modes-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 20px;
-    }
-    .mode-card {
-      background: var(--charcoal);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius);
-      padding: 32px 20px;
-      text-align: center;
-      transition: all 0.3s ease;
-    }
-    .mode-card:hover {
-      border-color: var(--border-gold);
-      transform: translateY(-3px);
-    }
-    .mode-card .icon {
-      width: 52px; height: 52px; margin: 0 auto 16px;
-      display: flex; align-items: center; justify-content: center;
-      border-radius: 12px;
-      background: var(--gold-dim);
-    }
-    .mode-card .icon svg {
-      width: 26px; height: 26px; stroke: var(--gold); fill: none;
-      stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
-    }
-    .mode-card h3 {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 15px; font-weight: 700;
-      margin-bottom: 8px;
-    }
-    .mode-card p { font-size: 13px; color: var(--gray); line-height: 1.6; }
-
-    /* ============================================================
-       CAPABILITIES
-    ============================================================ */
-    .caps-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    /* ============================================================
-       TECHNOLOGY PARTNERS
-    ============================================================ */
-    .tech-partners {
-      position: relative;
-      background: var(--charcoal);
-      border-top: 1px solid var(--border-soft);
-      border-bottom: 1px solid var(--border-soft);
-      overflow: hidden;
-    }
-    .tech-partners-glow {
-      position: absolute; inset: 0;
-      background: radial-gradient(ellipse 40% 50% at 50% 50%, rgba(212,175,55,0.05) 0%, transparent 70%);
-      pointer-events: none;
-    }
-    .tech-stack-visual {
-      display: grid;
-      grid-template-columns: 1fr auto 1fr;
-      gap: 0;
-      align-items: center;
-      margin-top: 48px;
-      position: relative;
-    }
-    .partner-card {
-      background: var(--black);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius);
-      padding: 40px;
-      position: relative;
-    }
-    .partner-card:hover { border-color: var(--border-gold); }
-    .partner-card .partner-logo {
-      height: 32px; margin-bottom: 20px;
-    }
-    .partner-card .partner-name {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 22px; font-weight: 800;
-      margin-bottom: 6px;
-    }
-    .partner-card .partner-type {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 10px; font-weight: 700;
-      letter-spacing: 2px; text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 16px;
-    }
-    .partner-card p { color: var(--gray-lt); font-size: 14px; line-height: 1.7; }
-    .partner-card .partner-features {
-      list-style: none; margin-top: 20px;
-      display: flex; flex-direction: column; gap: 8px;
-    }
-    .partner-card .partner-features li {
-      display: flex; align-items: center; gap: 10px;
-      font-size: 13px; color: var(--gray-lt);
-    }
-    .partner-card .partner-features li::before {
-      content: '';
-      width: 6px; height: 6px; border-radius: 50%;
-      background: var(--gold);
-      flex-shrink: 0;
-    }
-    /* Connector between partners */
-    .partner-connector {
-      display: flex; flex-direction: column;
-      align-items: center; justify-content: center;
-      padding: 0 32px;
-      position: relative;
-      min-height: 300px;
-    }
-    .connector-line {
-      width: 2px; flex: 1;
-      background: linear-gradient(180deg, transparent 0%, var(--gold) 30%, var(--gold) 70%, transparent 100%);
-      opacity: 0.3;
-    }
-    .connector-hub {
-      width: 72px; height: 72px;
-      border-radius: 50%;
-      background: var(--gold-dim);
-      border: 2px solid rgba(212,175,55,0.3);
-      display: flex; align-items: center; justify-content: center;
-      flex-shrink: 0;
-      position: relative;
-      z-index: 1;
-    }
-    .connector-hub::before {
-      content: '';
-      position: absolute; inset: -8px;
-      border-radius: 50%;
-      border: 1px solid rgba(212,175,55,0.12);
-      animation: hub-pulse 3s ease-in-out infinite;
-    }
-    .connector-hub svg {
-      width: 28px; height: 28px;
-      stroke: var(--gold); fill: none;
-      stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
-    }
-    .connector-label {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 9px; font-weight: 700;
-      letter-spacing: 2px; text-transform: uppercase;
-      color: var(--gold);
-      writing-mode: vertical-lr;
-      text-orientation: mixed;
-      margin: 16px 0;
-    }
-
-    /* End-to-end flow bar */
-    .e2e-flow {
-      margin-top: 48px;
-      background: var(--black);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius);
-      padding: 32px;
-      display: flex;
-      align-items: center;
-      gap: 0;
-      overflow: hidden;
-    }
-    .e2e-step {
-      flex: 1;
-      text-align: center;
-      position: relative;
-      padding: 0 12px;
-    }
-    .e2e-step .icon-wrap {
-      width: 44px; height: 44px;
-      margin: 0 auto 10px;
-      border-radius: 50%;
-      background: var(--gold-dim);
-      display: flex; align-items: center; justify-content: center;
-    }
-    .e2e-step .icon-wrap svg {
-      width: 20px; height: 20px; stroke: var(--gold); fill: none;
-      stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
-    }
-    .e2e-step h4 {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 12px; font-weight: 700;
-      margin-bottom: 4px;
-    }
-    .e2e-step p { font-size: 11px; color: var(--gray); line-height: 1.5; }
-    .e2e-arrow {
-      flex-shrink: 0;
-      width: 32px;
-      display: flex; align-items: center; justify-content: center;
-      color: var(--gold); opacity: 0.4;
-      font-size: 18px;
-    }
-    @media (max-width: 1024px) {
-      .tech-stack-visual { grid-template-columns: 1fr; gap: 0; }
-      .partner-connector {
-        flex-direction: row; min-height: auto;
-        padding: 16px 0;
-      }
-      .connector-line {
-        width: auto; height: 2px; flex: 1;
-        background: linear-gradient(90deg, transparent 0%, var(--gold) 30%, var(--gold) 70%, transparent 100%);
-      }
-      .connector-label { writing-mode: horizontal-tb; margin: 0 16px; }
-      .e2e-flow { flex-direction: column; gap: 20px; }
-      .e2e-arrow { transform: rotate(90deg); }
-    }
-
-    /* ============================================================
-       ELYON POWERED SECTION
-    ============================================================ */
-    .elyon-powered {
-      margin-top: 80px;
-      padding: 64px 48px;
-      background: var(--charcoal);
-      border: 1px solid var(--border-gold);
-      border-radius: 16px;
-      position: relative;
-      overflow: hidden;
-    }
-    .elyon-powered::before {
-      content: '';
-      position: absolute; inset: 0;
-      background: radial-gradient(ellipse at 50% 0%, rgba(212,175,55,0.08) 0%, transparent 70%);
-      pointer-events: none;
-    }
-    .elyon-powered-header {
-      text-align: center;
-      margin-bottom: 48px;
-    }
-    .elyon-badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: var(--gold-dim);
-      border: 1px solid var(--border-gold);
-      border-radius: 100px;
-      padding: 6px 16px;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 11px; font-weight: 700; letter-spacing: 2px;
-      text-transform: uppercase; color: var(--gold);
-      margin-bottom: 20px;
-    }
-    .elyon-powered-header h3 {
-      font-family: 'Montserrat', sans-serif;
-      font-size: clamp(24px, 3vw, 36px);
-      font-weight: 800; line-height: 1.2;
-      margin-bottom: 16px;
-    }
-    .elyon-powered-header p {
-      font-size: 16px; color: var(--gray-lt);
-      line-height: 1.8; max-width: 680px;
-      margin: 0 auto;
-    }
-    .elyon-outcomes {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-    }
-    .elyon-outcome {
-      background: var(--black);
-      border: 1px solid var(--border-soft);
-      border-radius: 12px;
-      padding: 28px 24px;
-      transition: border-color 0.3s ease;
-    }
-    .elyon-outcome:hover { border-color: var(--border-gold); }
-    .elyon-outcome-icon {
-      width: 40px; height: 40px;
-      background: var(--gold-dim);
-      border-radius: 10px;
-      display: flex; align-items: center; justify-content: center;
-      margin-bottom: 16px;
-    }
-    .elyon-outcome-icon svg {
-      width: 20px; height: 20px;
-      stroke: var(--gold); fill: none;
-      stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
-    }
-    .elyon-outcome h4 {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 15px; font-weight: 700;
-      margin-bottom: 8px; color: var(--white);
-    }
-    .elyon-outcome p {
-      font-size: 14px; color: var(--gray-lt); line-height: 1.6;
-    }
-    @media (max-width: 1024px) {
-      .elyon-outcomes { grid-template-columns: repeat(2, 1fr); }
-      .elyon-powered { padding: 48px 32px; }
-    }
-    @media (max-width: 640px) {
-      .elyon-outcomes { grid-template-columns: 1fr; }
-      .elyon-powered { padding: 36px 24px; }
-    }
-
-    /* ============================================================
-       INDUSTRIES
-    ============================================================ */
-    .industries-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-    }
-    .example-note { margin-top: 14px; text-align: center; font-size: 13px; color: var(--gray); }
-    .industry-tag {
-      background: var(--charcoal);
-      border: 1px solid var(--border-soft);
-      border-radius: 8px;
-      padding: 20px 24px;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 14px; font-weight: 600;
-      text-align: center;
-      transition: all 0.3s ease;
-    }
-    .industry-tag:hover {
-      border-color: var(--border-gold);
-      color: var(--gold);
-    }
-
-    /* ============================================================
-       TRINITY PARTNERSHIP
-    ============================================================ */
-    .trinity {
-      background: var(--charcoal);
-      border-top: 1px solid var(--border-soft);
-      border-bottom: 1px solid var(--border-soft);
-    }
-    .trinity-stats {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 24px;
-      margin-top: 48px;
-    }
-    .trinity-stat {
-      text-align: center;
-      padding: 28px 20px;
-      background: var(--black);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius);
-    }
-    .trinity-stat .num {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 36px; font-weight: 800;
-      color: var(--gold);
-      margin-bottom: 4px;
-    }
-    .trinity-stat .label {
-      font-size: 13px; color: var(--gray);
-      letter-spacing: 0.5px;
-    }
-
-    /* ============================================================
-       ENGAGEMENT MODEL
-    ============================================================ */
-    .engage-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      position: relative;
-    }
-    .engage-card {
-      background: var(--charcoal);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius);
-      padding: 36px 28px;
-      position: relative;
-      transition: all 0.3s ease;
-    }
-    .engage-card:hover { border-color: var(--border-gold); }
-    .engage-card .step {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 48px; font-weight: 900;
-      color: rgba(212,175,55,0.12);
-      line-height: 1;
-      margin-bottom: 16px;
-    }
-    .engage-card h3 {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 20px; font-weight: 700;
-      margin-bottom: 10px;
-    }
-    .engage-card p { color: var(--gray-lt); font-size: 15px; line-height: 1.7; }
-    .engage-card .tag {
-      display: inline-block; margin-top: 16px;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 11px; font-weight: 700;
-      letter-spacing: 1px; text-transform: uppercase;
-      color: var(--gold);
-      padding: 6px 14px;
-      border: 1px solid var(--border-gold);
-      border-radius: 100px;
-    }
-
-    /* ============================================================
-       TESTIMONIALS
-    ============================================================ */
-    .testimonials-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 2rem;
-      margin-top: 3rem;
-    }
-    .testimonial-card {
-      background: var(--charcoal);
-      border: 1px solid var(--border-gold);
-      border-radius: 12px;
-      padding: 2rem;
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-      background: linear-gradient(180deg, rgba(212,175,55,0.05) 0%, var(--charcoal) 40%);
-    }
-    .t-stars {
-      color: var(--gold);
-      font-size: 1.1rem;
-      letter-spacing: 2px;
-    }
-    .t-quote {
-      font-size: 0.95rem;
-      line-height: 1.75;
-      color: var(--gray-lt);
-      font-style: italic;
-      flex: 1;
-      margin: 0;
-    }
-    .t-attribution {
-      border-top: 1px solid var(--border-soft);
-      padding-top: 1rem;
-    }
-    .t-name {
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 700;
-      font-size: 0.75rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--white);
-    }
-    .t-company {
-      font-size: 0.78rem;
-      color: var(--gray);
-      margin-top: 0.2rem;
-    }
-    .t-result {
-      display: inline-block;
-      background: rgba(212,175,55,0.10);
-      border: 1px solid rgba(212,175,55,0.3);
-      color: var(--gold);
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 700;
-      font-size: 0.65rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      padding: 0.45rem 0.9rem;
-      border-radius: 4px;
-    }
-    @media (max-width: 1024px) {
-      .testimonials-grid { grid-template-columns: 1fr; gap: 1.5rem; }
-    }
-
-    /* ============================================================
-       CTA / CONTACT
-    ============================================================ */
-    .cta-section {
-      position: relative; overflow: hidden;
-    }
-    .cta-glow {
-      position: absolute; inset: 0;
-      background: radial-gradient(ellipse 60% 60% at 50% 50%, rgba(212,175,55,0.06) 0%, transparent 70%);
-      pointer-events: none;
-    }
-    .cta-inner {
-      position: relative;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 60px;
-      align-items: start;
-    }
-    .cta-text h2 {
-      font-family: 'Montserrat', sans-serif;
-      font-size: clamp(32px, 4vw, 44px);
-      font-weight: 800; line-height: 1.15;
-      margin-bottom: 20px;
-    }
-    .cta-text p {
-      color: var(--gray-lt); font-size: 17px; line-height: 1.7;
-      margin-bottom: 28px;
-    }
-    .cta-checklist {
-      list-style: none; margin-bottom: 32px;
-    }
-    .cta-checklist li {
-      display: flex; align-items: center; gap: 12px;
-      font-size: 15px; color: var(--gray-lt);
-      padding: 8px 0;
-    }
-    .cta-checklist li svg {
-      width: 18px; height: 18px; stroke: var(--gold); fill: none;
-      stroke-width: 2; flex-shrink: 0;
-    }
-    .contact-form {
-      background: var(--charcoal);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius);
-      padding: 40px;
-    }
-    .contact-form h3 {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 22px; font-weight: 700;
-      margin-bottom: 8px;
-    }
-    .contact-form .form-sub {
-      color: var(--gray); font-size: 14px;
-      margin-bottom: 28px;
-    }
-    .form-submit {
-      display: block; text-align: center; text-decoration: none;
-      width: 100%; padding: 14px;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 14px; font-weight: 700;
-      background: var(--gold); color: #0A0A0A;
-      border: none; border-radius: 8px;
-      cursor: pointer;
-      transition: all 0.3s ease;
-      margin-top: 8px;
-    }
-    .form-submit:hover {
-      background: var(--gold-bright);
-      box-shadow: 0 0 30px var(--gold-glow);
-    }
-
-    /* ============================================================
-       RESPONSIVE
-    ============================================================ */
-    @media (max-width: 1024px) {
-      .problem-grid { grid-template-columns: repeat(2, 1fr); }
-      .tiers-grid { grid-template-columns: repeat(2, 1fr); }
-      .modes-grid { grid-template-columns: repeat(3, 1fr); }
-      .caps-grid { grid-template-columns: repeat(2, 1fr); }
-      .trinity-stats { grid-template-columns: repeat(2, 1fr); }
-      .cta-inner { grid-template-columns: 1fr; gap: 40px; }
-    }
-    @media (max-width: 768px) {
-      .hero h1 { font-size: clamp(34px, 8vw, 48px); }
-      .hero-stats { gap: 24px; }
-      .hero-stat .num { font-size: 26px; }
-
-      .problem-grid { grid-template-columns: 1fr; }
-      .tiers-grid { grid-template-columns: 1fr; }
-      .fivepl-grid { grid-template-columns: 1fr; }
-      .modes-grid { grid-template-columns: repeat(2, 1fr); }
-      .caps-grid { grid-template-columns: 1fr; }
-      .industries-grid { grid-template-columns: repeat(2, 1fr); }
-      .trinity-stats { grid-template-columns: 1fr; }
-      .engage-grid { grid-template-columns: 1fr; }
-
-      /* All button groups stack full-width on mobile */
-      .hero-btns, .cta-btns { flex-direction: column; align-items: stretch; padding-bottom: 20px; }
-      .hero-btns .btn, .cta-btns .btn {
-        display: flex !important;
-        width: 100%;
-        justify-content: center;
-        text-align: center;
-        box-sizing: border-box;
-        min-height: 52px;
-      }
-    }
-    @media (max-width: 480px) {
-      .modes-grid { grid-template-columns: 1fr; }
-      .industries-grid { grid-template-columns: 1fr; }
-    }
-    /* ---- Phone (2026-12-03): the homepage reads in about ten screens ---- */
-    @media (max-width: 720px) {
-      .section { padding-top: 56px; padding-bottom: 56px; }
-      .section-header { margin-bottom: 28px; }
-      .dash-alert-wrap { display: none; }
-      .e2e-flow { display: none; }
-      .elyon-outcomes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-      .elyon-outcome { padding: 16px; }
-      .modes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-      .mode-card { padding: 18px 16px; }
-      .mode-card .icon { margin-bottom: 10px; }
-      .industries-grid { display: flex; flex-wrap: wrap; gap: 8px; }
-      .industry-tag { padding: 10px 14px; }
-    }
-  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://watchmenlogistics.com/#organization","name":"Watchmen Logistics","url":"https://watchmenlogistics.com/","logo":"https://watchmenlogistics.com/logos/watchmen-logo-full.png","image":"https://watchmenlogistics.com/og/watchmen-og.jpg","description":"Managed logistics across road, ocean, air, rail and drayage, with Watchmen Intelligence on every load. Authorized Trinity Logistics agent.","email":"info@watchmen-logistics.com"},{"@type":"WebSite","@id":"https://watchmenlogistics.com/#website","name":"Watchmen Logistics","url":"https://watchmenlogistics.com/","publisher":{"@id":"https://watchmenlogistics.com/#organization"}}]}</script>
   <!-- Vercel Web Analytics -->
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
   <link rel="stylesheet" href="/site.css" />
+  <link rel="stylesheet" href="/watch.css" />
 </head>
-<body>
+<body class="wl">
 
-  <!-- ============================================================
-       NAVIGATION
-  ============================================================ -->
   <!-- chrome:nav -->
   <header class="wm-nav" id="wmNav">
     <div class="wm-nav-inner">
       <a href="/" class="wm-logo" aria-label="Watchmen Logistics home">
-        <img src="/logos/watchmen-shield-nav.png" alt="" width="34" height="40" />
+        <img src="/logos/watchmen-shield-navy.png" alt="" width="34" height="40" />
         <span class="wm-logo-text"><span class="brand">Watchmen</span><span class="sub">Logistics</span></span>
       </a>
       <ul class="wm-links">
-        <li><a href="/#services">Services</a></li>
-        <li><a href="/how-it-works">How It Works</a></li>
-        <li><a href="/roi">ROI Tools</a></li>
-        <li><a href="/#industries">Industries</a></li>
-        <li><a href="/#trinity">About</a></li>
-        <li><a href="/#contact">Contact</a></li>
+        <li><a href="/#live">See it live</a></li>
+        <li><a href="/#watch">Meet the watch</a></li>
+        <li><a href="/intelligence">The technology</a></li>
+        <li><a href="/how-it-works">How it works</a></li>
+        <li><a href="/roi">ROI tools</a></li>
       </ul>
-      <a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="wm-cta">See What's Possible</a>
+      <a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="wm-cta">Book a meeting</a>
       <button class="wm-burger" id="wmBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="wmMenu">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
   <nav class="wm-menu" id="wmMenu" aria-label="Mobile">
-    <a href="/#services">Services</a>
-    <a href="/how-it-works">How It Works</a>
-    <a href="/roi">ROI Tools</a>
-    <a href="/#industries">Industries</a>
-    <a href="/#trinity">About</a>
-    <a href="/#contact">Contact</a>
-    <a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="wm-cta">See What's Possible &rarr;</a>
+    <a href="/#live">See it live</a>
+    <a href="/#watch">Meet the watch</a>
+    <a href="/intelligence">The technology</a>
+    <a href="/how-it-works">How it works</a>
+    <a href="/roi">ROI tools</a>
+    <a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="wm-cta">Book a meeting</a>
   </nav>
   <!-- /chrome:nav -->
-  <main id="main">
-  <section class="hero" id="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-grid"></div>
-    <!-- Animated network/command center visualization -->
-    <div class="hero-visual" aria-hidden="true">
-      <div class="ring ring-1"></div>
-      <div class="ring ring-2"></div>
-      <div class="ring ring-3"></div>
-      <div class="ring ring-4"></div>
-      <div class="line line-1"></div>
-      <div class="line line-2"></div>
-      <div class="line line-3"></div>
-      <div class="line line-4"></div>
-      <div class="line line-5"></div>
-      <div class="line line-6"></div>
-      <div class="node node-1"></div>
-      <div class="node node-2"></div>
-      <div class="node node-3"></div>
-      <div class="node node-4"></div>
-      <div class="node node-5"></div>
-      <div class="node node-6"></div>
-      <div class="hub"></div>
-    </div>
-    <div class="wrap">
-      <div class="hero-content">
-        <div class="hero-badge">
-          <svg viewBox="0 0 16 16"><path d="M8 0L10 5.5H16L11 9L13 15L8 11.5L3 15L5 9L0 5.5H6L8 0Z"/></svg>
-          Freight, managed by people. Watched by AI.
-        </div>
-        <h1>Your Supply Chain<br><span class="gradient-text">Command Center.</span></h1>
-        <p class="hero-sub">One partner for every mode: truckload, LTL, ocean, air, rail and drayage. A named team runs your freight, and AI watches every load around the clock.</p>
-        <div class="hero-btns">
-          <a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="btn btn-primary">Book a 30-min call &rarr;</a>
-          <a href="/how-it-works" class="btn btn-outline">See how it works &rarr;</a>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <div class="proof-strip">
-    <div class="wrap">
-      <div class="proof-grid">
-        <div class="proof-item"><span class="proof-num">5<span class="proof-unit">min</span></span><span class="proof-label">Quote turnaround</span></div>
-        <div class="proof-item"><span class="proof-num">24/7</span><span class="proof-label">Live tracking</span></div>
-        <div class="proof-item"><span class="proof-num">6</span><span class="proof-label">Modes, one partner</span></div>
-      </div>
-    </div>
-  </div>
+<main id="main">
+<section id="top" style="max-width: 1280px; margin: 0 auto; padding: clamp(56px, 7vw, 96px) clamp(16px, 4vw, 40px) 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px">
+<a href="#watch" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 18px 0 8px; border-radius: 999px; background: #ffffff; border: 1px solid #e6e2d9; font-size: 14px; font-weight: 600">
+<span class="sen arg" aria-hidden="true" style="font-size: 2.8px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span>
+300 sentinels are on watch right now
+</a>
+<h1 class="d" style="max-width: 1000px; font-size: clamp(48px, 8.4vw, 124px)">Freight that <b style="box-shadow: inset 0 -0.13em 0 #4dd4e8">watches itself.</b></h1>
+<p style="margin: 0; max-width: 620px; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.5; color: #3a4658">We move your freight. What makes us different is what watches it: Watchmen Intelligence, on every load. It tracks, thinks ahead and fixes things, so you get one calm screen and an answer to anything in seconds.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px">
+<a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="cta" style="display: inline-flex; align-items: center; gap: 10px; min-height: 60px; padding: 0 34px; border-radius: 999px; background: #d4af37; color: #0e1b2d; font-size: 18px; font-weight: 600">Book a meeting
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+<a href="#live" style="display: inline-flex; align-items: center; gap: 10px; min-height: 60px; padding: 0 26px; border-radius: 999px; background: #ffffff; border: 1px solid #d8d3c8; font-size: 18px; font-weight: 600">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="#0e1b2d"><path d="M7 4.5v15l13-7.5z"/></svg>
+Try it yourself</a>
+</div>
 
-  <section class="section" id="services">
-    <div class="wrap">
-      <div class="section-header center reveal">
-        <div class="eyebrow">Your command center</div>
-        <h2 class="section-title">Every load, <span class="gradient-text">on one screen.</span></h2>
-        <p class="section-sub">Every shipment, every mode, every problem worth knowing about, in one live view your team and ours both work from.</p>
-      </div>
-      <div class="fivepl-dashboard reveal" style="position:relative;">
-        <!-- Titlebar -->
-        <div class="dash-titlebar">
-          <div class="dash-dot red"></div>
-          <div class="dash-dot yellow"></div>
-          <div class="dash-dot green"></div>
-          <div class="dash-title">Watchmen Command Center &mdash; Network Overview</div>
-          <div class="dash-live-badge"><span class="dash-live-dot"></span>All Systems Live</div>
-        </div>
+<div id="live" style="position: relative; width: 100%; margin-top: 28px; background: #0e1b2d; color: #ffffff; border-radius: clamp(24px, 3vw, 40px); box-shadow: 0 24px 64px rgba(0,0,0,0.35); text-align: left; overflow: hidden">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 22px clamp(20px, 3vw, 36px) 0">
+<div style="display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: #c5cfdb"><span class="load" style="position: static; margin: 0; width: 8px; height: 8px"></span>LIVE VIEW · SAMPLE DATA</div>
+<div style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #c5cfdb">
+<span class="sen arg" aria-hidden="true" style="font-size: 2.4px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span>
+<span class="sen vig" aria-hidden="true" style="font-size: 2.4px; margin-left: -12px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span>
+<span class="sen led" aria-hidden="true" style="font-size: 2.4px; margin-left: -12px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span>
+12 loads moving · all watched
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; padding: 16px clamp(20px, 3vw, 36px) 28px">
+<div aria-hidden="true" style="flex: 3 1 520px; min-width: 0; position: relative; aspect-ratio: 1000 / 600; align-self: center">
+<svg viewBox="0 0 1000 600" style="position: absolute; inset: 0; width: 100%; height: 100%"><path class="land" d="M657,479L660,478L661,478L658,479ZM786,453L786,455L787,458L788,462L791,469L792,471L792,472L795,478L798,483L801,487L807,494L810,497L811,499L810,501L810,503L812,508L813,510L817,515L820,522L823,526L825,530L827,534L828,539L828,542L828,552L829,555L828,558L828,557L827,558L826,562L826,563L826,565L827,566L826,567L826,568L827,567L828,563L829,565L827,569L826,571L823,576L821,577L824,574L825,570L823,570L820,571L819,572L817,572L816,572L816,573L812,574L811,573L810,572L810,568L808,566L807,564L807,564L806,562L805,562L804,561L802,560L799,559L797,560L794,555L794,552L792,549L789,546L788,546L788,547L787,547L786,544L785,543L786,543L787,543L787,540L787,539L786,539L786,537L784,538L785,541L783,542L779,536L776,532L773,528L772,527L773,526L774,525L774,524L776,521L777,520L777,519L777,517L775,517L776,519L774,519L774,518L774,516L771,515L771,517L770,517L772,518L773,520L773,521L773,522L771,523L772,524L771,525L771,522L768,519L768,516L767,512L767,512L768,515L769,515L768,512L769,510L769,507L770,506L770,503L769,501L768,500L768,499L767,497L768,496L766,494L766,493L765,493L765,491L761,491L760,492L759,490L760,489L758,489L757,488L756,486L755,486L754,485L753,485L752,481L749,480L747,477L744,475L741,474L739,473L737,474L734,474L734,475L733,476L733,478L732,479L731,478L730,479L728,480L724,483L723,482L722,484L719,484L720,486L721,486L725,484L727,482L726,484L721,487L717,485L716,485L715,486L714,484L713,482L714,481L714,483L714,485L716,484L715,483L714,481L713,480L711,480L709,478L707,477L705,476L702,474L699,473L695,472L693,472L689,472L686,473L683,473L679,475L676,475L672,476L667,478L663,478L664,478L665,478L667,477L667,477L666,475L664,474L664,473L664,471L663,469L662,468L661,469L661,470L660,473L661,475L660,477L658,475L655,476L654,477L650,476L649,477L647,476L647,477L646,476L642,477L638,479L638,478L638,477L637,478L637,479L636,480L635,481L634,482L632,482L630,485L630,485L629,485L628,486L628,487L630,487L630,488L632,489L633,488L633,486L635,485L635,484L637,485L636,485L637,486L637,487L638,487L639,485L640,486L640,487L638,488L640,488L640,488L637,489L639,491L637,490L636,491L636,493L636,493L635,492L635,492L635,493L632,494L633,495L632,494L633,495L632,496L633,497L634,497L635,498L635,499L639,499L641,501L641,500L643,502L644,503L645,502L646,503L644,504L645,504L644,505L644,505L643,507L643,507L642,507L641,506L639,508L638,509L639,506L640,506L640,503L639,503L639,504L638,505L636,503L634,502L633,502L629,501L628,502L625,504L622,507L621,506L621,505L620,503L619,502L618,504L618,502L618,501L617,503L615,502L615,503L615,504L614,504L613,506L611,507L611,508L608,506L605,506L604,505L601,504L600,503L601,503L602,502L603,504L604,504L604,502L602,500L600,501L600,501L600,499L600,499L598,500L597,498L596,498L596,496L594,496L594,494L592,494L590,495L589,494L590,493L590,492L589,492L585,494L584,494L583,494L584,495L585,495L584,496L585,497L586,497L586,498L584,498L582,499L581,499L575,498L573,497L569,495L564,494L561,494L559,494L553,495L552,496L552,497L549,497L546,497L537,502L535,503L535,504L534,504L536,501L537,501L538,500L539,500L538,499L534,500L534,500L535,498L535,495L534,495L533,495L532,497L531,497L530,497L529,497L530,499L529,500L530,501L531,501L531,502L531,502L531,505L530,506L527,508L526,508L527,510L532,506L533,505L533,504L535,505L533,506L529,509L525,512L522,515L521,515L514,520L506,523L502,526L501,527L498,529L493,533L490,536L488,539L486,543L484,547L484,549L483,553L483,557L483,561L484,565L485,567L486,571L487,576L486,575L486,573L484,566L483,566L484,565L482,561L482,558L482,554L483,548L484,545L486,542L488,539L488,538L489,536L490,535L492,532L494,531L495,530L496,530L498,528L500,527L501,527L501,525L499,526L498,527L497,527L496,525L495,525L495,526L495,529L494,529L492,531L490,531L490,530L487,531L486,532L488,533L489,532L490,533L489,534L487,538L486,538L485,537L481,537L480,537L481,538L483,538L483,539L483,540L485,541L484,544L483,547L482,549L480,550L481,548L477,550L478,551L479,551L482,550L481,556L481,560L481,560L481,565L482,566L482,568L482,568L484,572L484,573L484,576L487,577L487,579L485,579L483,580L482,582L481,581L478,579L477,578L475,577L474,577L470,577L468,576L466,577L463,575L463,574L462,574L461,573L460,573L458,572L457,572L455,570L453,569L452,570L449,568L448,569L448,568L448,567L447,565L446,561L445,561L445,559L444,558L444,557L443,556L443,556L441,555L442,551L442,550L440,548L441,548L441,544L440,544L441,543L439,541L438,541L437,540L435,538L434,537L433,535L433,534L433,533L432,533L431,531L430,529L428,528L426,526L426,525L425,523L425,523L424,520L424,519L422,518L422,516L422,515L421,512L420,511L420,510L419,508L418,507L417,504L416,503L416,503L413,501L412,499L411,499L410,498L409,498L409,495L408,497L408,495L407,494L406,492L405,492L404,492L403,492L400,492L398,491L396,491L395,491L394,491L392,490L391,489L389,489L388,489L387,491L385,490L382,491L382,491L381,493L380,493L379,495L379,496L378,499L377,499L376,501L377,503L375,503L374,504L372,506L372,507L369,507L368,506L366,506L364,503L362,503L360,502L358,500L356,499L353,497L351,494L349,494L346,491L346,490L345,488L344,484L343,482L344,480L344,478L344,477L341,473L341,469L339,468L339,467L338,466L337,465L335,464L332,462L332,461L329,459L328,457L328,456L325,454L325,454L324,452L323,451L323,450L320,449L318,447L317,445L315,441L314,440L313,440L313,439L281,436L280,445L264,443L260,443L227,438L204,425L191,417L185,413L162,400L163,399L163,397L165,395L137,392L120,390L121,388L120,386L119,387L119,384L119,383L120,382L120,379L120,376L117,371L116,370L116,368L114,367L114,365L111,363L109,360L108,359L107,360L106,360L103,358L103,358L104,356L103,353L103,351L99,351L98,351L97,350L95,349L93,348L93,347L91,346L91,343L89,342L88,340L87,339L85,338L84,338L83,338L81,337L79,336L77,335L74,334L71,334L70,332L69,330L70,328L70,326L71,324L70,323L71,321L72,319L71,317L70,317L68,316L68,315L69,312L69,310L67,310L66,307L66,305L64,304L64,303L64,301L62,298L62,296L61,295L60,292L59,290L58,289L57,288L57,285L57,283L58,281L57,281L58,280L59,281L61,279L62,277L61,274L60,272L60,273L57,272L56,270L55,268L54,265L54,264L55,262L55,259L54,258L55,255L56,252L58,252L58,254L57,255L57,257L59,258L61,261L61,262L61,260L61,256L60,255L60,254L59,253L60,252L60,251L59,250L58,249L59,249L59,248L61,248L61,248L61,246L60,245L58,245L57,247L58,248L57,249L58,251L57,250L57,251L56,251L54,249L53,249L52,246L50,245L49,245L51,242L50,240L51,240L50,238L50,238L50,237L50,235L48,233L47,232L46,228L44,224L43,221L44,220L44,219L44,214L44,212L45,210L46,208L47,206L46,204L47,202L46,201L46,200L45,197L44,195L43,194L41,190L42,188L42,186L44,183L48,179L49,177L50,175L50,174L50,172L52,171L54,166L54,164L54,159L53,158L54,157L55,155L55,154L54,151L54,149L54,147L54,143L56,141L56,139L56,137L55,137L55,134L58,131L59,129L61,126L61,125L62,124L64,121L66,118L68,113L70,109L71,106L73,102L73,101L75,98L75,95L76,94L79,88L80,85L80,84L83,77L83,76L83,75L84,73L84,71L85,70L86,68L86,64L87,66L89,66L90,67L91,67L92,66L91,65L90,64L89,64L88,65L86,63L85,63L86,61L87,59L87,56L88,57L87,59L86,61L87,62L88,59L88,60L89,59L89,56L91,55L91,54L90,54L88,54L88,53L88,50L88,51L89,50L92,50L92,49L90,48L90,48L89,47L88,47L88,49L88,48L89,45L89,41L88,39L89,34L89,31L89,30L89,29L87,27L87,23L88,22L88,21L88,20L90,17L89,16L90,16L92,18L93,19L95,21L95,21L97,22L97,23L98,24L101,25L102,25L104,26L106,27L106,27L108,28L110,28L111,29L111,30L113,30L113,31L113,32L114,31L114,30L116,29L115,30L115,32L116,31L116,33L115,32L116,35L116,36L115,36L115,36L114,37L113,39L112,39L113,37L113,36L111,38L111,39L109,40L106,43L105,44L107,45L109,45L109,44L107,45L106,44L109,40L111,40L113,39L113,38L115,37L117,36L117,34L118,35L117,39L116,39L117,40L116,41L116,42L115,43L116,44L115,45L113,48L113,49L112,50L111,48L112,46L111,47L110,48L112,50L110,51L110,50L109,48L110,47L110,46L109,48L109,49L109,51L110,52L111,51L112,51L114,48L114,48L115,49L116,48L117,48L117,45L117,43L118,43L117,41L119,40L119,38L120,37L121,35L122,35L123,34L122,33L121,32L122,30L121,29L121,29L120,30L121,33L120,31L119,31L119,30L120,28L121,28L121,29L122,28L122,27L121,26L120,24L119,24L119,23L119,22L120,22L121,24L122,24L122,22L123,21L122,20L123,18L123,18L123,17L122,17L120,17L121,16L120,16L121,15L120,14L120,13L120,12L121,11L130,14L135,16L143,17L150,19L186,29L203,32L217,36L229,38L241,40L251,42L261,44L290,49L302,51L383,61L392,62L401,62L460,66L492,66L522,67L522,58L524,59L525,58L527,59L527,60L528,64L528,64L529,69L529,70L529,71L530,72L532,73L533,73L536,73L536,74L540,74L542,74L543,77L545,77L548,76L548,75L549,74L551,74L552,74L555,74L559,76L560,76L560,77L559,77L559,77L560,78L562,78L563,79L562,79L564,83L565,82L565,80L566,80L566,80L569,79L570,80L570,81L570,82L571,82L572,83L574,83L574,85L575,85L576,85L576,86L577,85L578,86L581,85L583,83L586,81L587,81L587,83L588,84L591,84L591,84L593,84L594,84L598,83L599,84L600,85L602,86L602,85L606,85L607,85L606,86L604,87L603,88L601,89L600,89L598,90L595,92L592,93L589,95L587,96L584,100L583,101L580,105L579,106L577,107L576,109L575,109L570,114L571,116L572,116L574,116L577,114L578,114L582,112L584,112L584,111L585,111L586,110L587,110L589,109L590,111L589,112L588,114L589,115L588,116L587,117L588,118L590,116L590,115L593,117L595,118L599,116L601,115L605,111L606,111L607,111L609,111L610,111L613,109L614,107L617,106L618,105L620,103L621,101L622,101L625,97L628,96L631,95L634,95L635,95L635,96L634,97L631,97L632,98L630,99L629,101L628,101L627,103L626,104L626,105L625,107L624,110L625,111L626,110L628,107L629,106L628,108L627,109L629,108L630,107L633,107L634,108L636,109L637,109L638,110L638,111L639,112L641,113L642,114L642,115L644,116L646,115L647,114L648,114L649,116L651,116L651,115L652,116L652,115L652,114L653,113L653,114L653,115L654,115L655,114L657,112L660,110L661,110L664,109L667,109L670,109L674,107L676,106L678,106L677,108L678,112L679,112L681,113L683,112L684,112L685,113L686,112L687,111L688,111L689,111L690,110L691,110L692,110L691,112L692,116L691,116L690,118L692,117L694,118L693,119L695,120L697,121L697,120L698,121L698,120L697,118L698,119L700,118L701,118L702,120L703,120L702,122L702,122L700,122L698,122L697,121L695,122L693,122L690,123L689,123L687,122L686,121L685,121L684,122L684,123L684,124L684,126L684,126L682,125L679,123L677,122L676,122L674,122L671,122L669,125L667,125L666,125L666,126L663,125L661,126L660,126L659,127L659,130L657,131L655,133L655,134L654,133L654,132L655,130L656,130L656,129L655,128L654,129L652,129L653,130L652,132L650,133L650,133L650,132L649,130L648,130L648,133L647,134L646,136L645,139L644,141L643,143L641,146L641,147L641,148L641,150L639,150L638,151L638,152L637,153L636,156L635,159L637,160L637,160L637,159L639,157L640,155L642,153L645,151L645,149L647,147L647,145L649,144L648,143L649,142L651,142L651,143L650,144L650,146L649,147L648,149L648,150L648,151L647,152L646,153L646,155L644,159L644,164L644,166L644,167L642,169L641,174L642,177L642,178L641,181L641,183L640,186L640,189L641,190L640,191L641,192L641,193L641,195L642,197L643,198L643,202L643,205L643,207L643,209L644,211L645,213L646,214L647,219L649,222L650,223L651,223L651,223L653,224L654,223L656,223L659,221L661,220L662,218L664,217L665,211L667,208L668,204L668,197L668,194L667,191L666,189L664,185L662,180L661,178L661,177L662,174L662,173L661,170L660,169L662,167L664,162L664,157L663,154L666,152L666,151L666,149L666,149L667,149L668,147L669,148L670,147L670,145L671,145L672,142L673,141L673,142L672,143L672,143L673,145L672,147L673,146L672,149L673,151L673,151L674,148L674,146L675,146L674,149L674,150L674,151L674,151L676,147L676,143L675,141L676,140L676,139L679,137L680,137L682,136L682,135L680,135L679,135L679,132L679,131L680,131L681,129L680,128L683,128L683,127L687,129L689,130L691,129L692,129L694,131L694,132L695,132L698,132L699,133L701,133L703,134L704,134L706,136L706,136L707,138L708,139L709,141L707,140L706,141L706,143L707,144L708,144L709,147L710,148L709,151L710,152L710,156L709,158L707,158L707,159L707,163L705,164L705,165L703,165L702,166L702,167L702,170L702,170L703,172L706,173L707,173L708,171L709,170L709,169L710,166L710,167L711,166L710,166L711,165L712,164L715,163L716,162L717,161L720,163L722,165L722,165L723,167L724,171L725,174L726,179L727,182L728,184L729,184L728,185L728,188L728,189L728,193L727,194L726,194L726,195L726,194L725,193L726,192L724,191L723,193L724,194L723,194L723,195L723,197L723,198L722,200L720,200L719,202L720,206L719,206L719,207L718,209L717,209L717,211L716,211L716,212L716,214L716,214L717,215L718,215L720,216L722,216L724,217L725,218L726,217L726,216L727,217L728,217L728,217L730,219L733,220L735,218L736,218L737,217L740,216L742,216L744,216L746,214L748,211L751,208L751,208L755,206L757,205L762,202L765,200L767,198L768,196L769,197L771,195L773,193L775,192L778,189L779,187L782,185L783,183L783,182L785,180L786,179L786,178L785,177L784,176L783,175L782,174L781,173L782,172L781,169L787,166L789,165L793,165L795,164L800,164L802,164L803,165L805,165L807,164L812,163L814,163L816,161L818,160L819,159L821,156L823,155L824,155L824,154L824,152L823,149L822,148L822,147L823,147L824,146L824,146L822,145L821,144L820,144L819,143L820,140L821,140L822,139L822,138L824,136L825,135L826,134L827,132L830,127L832,123L832,123L836,120L837,119L838,119L839,118L840,118L841,118L849,116L855,114L862,113L872,110L877,109L890,105L889,104L890,103L890,101L889,100L890,100L891,98L892,99L894,99L894,97L895,97L895,96L897,97L897,98L898,98L898,96L898,94L899,94L900,94L900,93L899,92L898,91L899,89L900,88L902,85L901,84L903,82L903,80L902,80L901,78L902,76L901,75L901,72L903,69L902,63L909,44L911,44L912,44L913,47L915,48L918,46L919,46L919,45L921,44L922,44L922,43L922,42L924,42L925,42L926,43L928,43L930,45L932,46L935,56L939,68L939,70L940,70L940,71L941,72L940,73L941,75L942,75L944,76L946,76L947,75L948,77L947,78L947,79L949,80L948,82L950,84L951,85L952,83L954,83L956,85L957,87L958,88L959,90L957,95L956,95L955,94L953,95L954,96L954,97L953,97L953,98L952,98L953,99L952,101L951,99L949,100L949,99L948,102L947,102L947,104L946,103L946,105L945,104L944,105L944,106L944,107L944,108L943,109L941,108L940,107L941,105L940,105L939,105L938,106L938,108L939,109L939,110L939,111L939,112L939,113L940,114L939,115L938,112L937,112L936,111L937,109L935,108L934,109L934,107L934,106L933,105L933,107L932,106L931,107L932,109L932,110L932,113L931,115L933,115L932,116L933,117L933,117L931,118L931,119L930,120L930,121L930,121L929,119L928,120L928,119L927,119L928,120L927,121L927,122L926,121L926,122L925,123L925,123L925,124L924,123L924,125L922,127L922,125L921,125L920,127L919,127L919,128L918,129L917,130L918,131L918,132L917,131L916,132L915,133L916,134L915,136L916,136L914,138L914,140L914,140L913,144L913,144L912,148L912,149L914,152L916,153L916,152L917,152L917,154L913,156L914,157L914,158L913,158L912,159L913,161L913,161L913,162L914,162L915,161L915,162L917,162L920,165L920,166L919,167L921,168L922,168L923,169L923,170L924,171L925,171L927,171L928,171L929,170L931,169L931,168L930,166L930,166L929,164L928,163L927,164L926,163L928,163L930,164L931,166L932,168L933,170L933,173L933,174L933,171L932,171L931,172L929,173L927,173L926,174L925,176L923,176L921,179L919,181L919,180L921,179L923,177L923,176L922,174L922,173L921,173L921,174L920,175L918,176L918,178L916,180L915,181L914,179L914,178L913,177L914,180L913,181L912,182L912,181L913,177L913,176L913,175L912,177L912,176L910,175L911,177L909,177L910,177L911,179L910,179L911,181L910,184L908,185L905,187L905,187L903,186L901,188L899,188L899,189L897,190L896,190L894,191L892,191L892,191L891,191L889,192L888,191L887,194L886,194L885,195L884,195L883,197L882,197L882,198L880,199L879,200L878,201L877,202L876,203L877,204L876,205L877,206L877,204L878,204L878,203L881,202L881,201L882,201L883,201L885,201L886,200L886,199L892,198L894,197L896,195L898,192L900,192L898,193L900,194L901,194L903,195L905,192L906,192L903,195L899,199L892,203L889,206L887,207L885,207L881,209L878,210L875,212L875,211L874,211L873,209L873,210L873,211L873,212L871,214L870,214L871,215L872,215L873,214L875,215L876,216L876,218L876,221L876,226L877,229L876,234L875,237L874,239L872,241L871,243L869,249L868,250L866,251L866,249L867,247L867,245L864,245L863,245L863,246L862,245L860,244L858,243L858,243L856,242L855,241L854,239L854,238L853,238L854,236L854,236L853,238L854,239L854,241L855,243L857,244L858,246L858,247L859,249L860,251L861,252L863,254L865,255L865,254L866,257L868,262L868,264L867,265L867,269L866,272L865,275L864,276L862,279L862,282L863,283L862,286L862,286L861,289L860,292L860,294L859,294L857,291L857,289L857,287L857,283L858,279L858,279L859,278L860,276L858,276L860,275L859,274L857,275L856,276L856,273L856,271L855,271L854,272L854,271L855,270L854,269L854,267L854,267L854,269L853,269L852,268L853,268L852,267L851,270L850,270L848,269L846,265L847,265L846,263L847,262L848,262L848,262L851,263L849,262L847,261L846,260L845,260L845,261L844,259L845,257L847,258L846,255L845,255L844,257L843,258L843,256L844,254L844,254L846,254L846,254L846,253L846,252L845,252L846,253L845,253L845,252L844,251L844,247L845,245L847,245L847,245L847,243L847,243L847,241L845,242L845,243L846,243L845,244L843,247L842,246L841,246L842,248L841,248L842,249L841,250L838,249L839,251L841,252L841,253L842,254L841,255L842,256L841,258L842,259L841,260L841,261L842,263L842,265L843,266L845,267L846,268L845,270L846,270L846,271L848,273L847,274L848,275L846,273L845,274L844,274L843,272L841,272L839,273L838,270L837,271L838,272L837,272L836,271L834,269L832,271L831,271L830,269L830,267L832,265L831,266L830,265L830,266L829,269L830,271L831,272L834,271L834,270L835,270L835,272L836,273L836,274L839,274L843,274L845,276L847,277L848,277L850,278L850,280L849,280L850,283L850,284L850,284L849,285L847,284L847,285L845,282L842,281L839,279L838,279L841,280L842,282L844,283L846,285L848,285L849,286L851,286L850,287L851,287L852,287L852,289L852,291L849,290L849,290L851,292L851,292L849,293L849,294L851,293L851,295L852,294L853,296L853,298L851,299L850,298L847,296L847,296L846,294L844,295L844,295L842,294L841,295L842,296L844,295L845,296L846,295L847,298L848,298L850,300L851,301L852,300L853,300L853,301L853,299L854,299L857,299L859,299L860,301L863,306L865,312L867,314L869,317L872,322L872,322L870,319L869,318L868,318L867,315L865,312L864,309L863,308L860,308L861,309L862,309L862,309L863,310L866,316L865,315L865,315L863,313L862,313L863,314L864,315L862,315L859,313L858,313L861,316L859,317L858,316L859,317L854,316L856,317L857,318L856,319L855,320L853,321L851,320L850,318L850,315L849,317L849,318L851,321L852,323L854,322L856,321L857,321L860,320L862,319L863,320L863,321L863,322L864,326L864,326L864,324L864,321L865,319L867,319L869,322L869,323L869,324L870,326L869,327L867,328L866,329L866,331L864,334L862,334L860,334L857,334L856,334L855,332L857,331L857,330L854,332L856,334L853,334L852,334L849,334L847,333L849,335L850,334L854,336L857,335L858,337L857,339L857,341L854,344L850,343L850,344L852,345L855,345L857,343L859,342L859,341L860,341L861,343L862,343L861,341L863,342L863,343L862,345L861,345L860,348L860,350L859,349L858,348L858,348L858,349L857,350L860,350L861,348L864,343L866,339L867,339L863,345L861,349L860,352L860,350L857,350L855,350L851,352L848,354L846,356L843,359L841,362L839,366L838,372L838,373L837,372L834,372L830,373L828,375L825,377L823,378L821,381L819,385L819,387L818,390L819,391L818,393L816,394L816,396L814,397L813,396L812,397L812,398L813,399L811,401L810,402L808,403L807,403L807,403L808,404L808,405L806,406L806,407L804,408L803,409L802,409L800,411L799,411L798,411L798,412L799,413L799,415L795,417L795,416L794,415L793,416L795,418L794,419L792,420L791,422L792,422L793,422L792,424L791,424L791,425L790,426L789,426L789,427L790,427L788,430L788,433L786,434L788,434L787,437L787,442L785,444L785,446L784,447L786,447L786,449L785,452ZM820,579L820,577L821,578ZM818,580L818,580L818,580ZM813,583L816,581L817,581L814,583ZM799,588L800,586L803,584L803,583L806,582L809,583L810,584L807,586L807,585L805,586L805,586L802,588L799,589ZM795,589L798,588L797,589L795,590ZM792,589L793,589L793,589ZM783,543L784,543L786,547L787,548L789,548L787,549L785,548L783,544ZM776,590L776,590L776,590ZM727,482L729,480L728,482ZM942,110L942,110L942,110ZM940,111L940,109L942,110L941,112ZM939,107L938,106L939,107ZM935,111L935,111L935,111ZM936,119L936,118L937,120ZM934,114L934,113L935,112L935,113L937,114L935,115L935,115L934,114ZM932,111L933,109L933,111ZM930,180L931,180L934,179L934,178L935,179L935,180L933,181L930,180ZM921,181L922,181L923,179L924,178L925,178L925,179L926,179L927,178L927,180L923,181L922,182ZM868,319L869,319L871,321L870,321L870,320ZM867,339L868,338L872,334L875,333L874,327L874,326L872,322L874,324L874,326L875,328L875,334L874,334L871,336ZM99,363L100,364L102,366L103,368L103,368L100,367L100,365L99,364ZM96,373L97,373L98,376L100,379L98,379L97,378ZM91,361L91,361L91,361ZM87,348L88,348L87,348ZM80,363L81,363L82,365L80,364ZM78,344L80,345L81,346L82,347L83,347L84,347L85,347L84,348L82,348L81,348L79,347L79,346ZM72,345L76,345L76,346L77,346L77,347L74,347L73,347ZM69,343L71,342L71,344ZM853,276L853,275L853,274L854,275L854,276L854,277ZM852,273L851,271L852,271L853,273ZM843,259L843,259L843,259ZM685,125L685,125L686,126L690,127L689,128L688,128ZM674,128L674,128L674,128ZM672,128L673,128L673,129L672,128ZM671,133L671,129L672,129L673,132L672,133ZM669,130L670,130L670,131ZM667,137L668,137L668,138ZM665,144L665,143L666,144L666,145L665,145ZM664,147L664,146L665,147ZM654,134L656,135L655,136L654,134ZM611,88L612,86L617,83L617,83L620,81L621,80L623,80L621,82L621,83L620,84L617,85L615,87L616,87L613,89L612,89ZM653,479L655,480L654,480ZM648,479L649,479L652,480ZM644,480L644,480L644,480ZM641,480L642,480L642,481ZM902,189L902,189L902,189ZM901,192L902,192L903,193ZM900,191L900,191L900,191ZM820,148L820,148L820,148ZM819,148L819,148L819,148ZM728,215L728,215L728,215ZM726,215L726,213L727,213ZM854,278L854,278L854,278ZM114,47L115,45L116,44L116,45L116,46L117,47L115,48ZM120,21L120,21L121,22ZM120,17L120,17L121,20ZM119,20L119,20L120,21L119,21ZM116,28L118,25L119,24L119,24L119,26L120,27L119,27L117,28L118,28L118,29L118,33L119,33L119,31L120,33L120,33L120,35L120,36L119,36L119,34L118,34L117,32L118,31L118,30L117,30ZM117,15L118,17L117,16ZM115,16L116,16L116,17ZM116,10L116,10L116,10ZM112,18L113,18L114,18L114,19L115,20L114,18L117,17L117,17L119,19L118,19L118,21L118,22L117,22L117,23L116,23L115,22L114,22L112,20ZM112,16L113,16L114,18ZM651,140L651,139L653,139L652,141ZM645,144L645,144L645,145ZM594,108L594,106L595,106L595,108ZM593,111L593,111L593,111ZM591,110L593,109L593,110ZM590,112L590,112L590,112ZM590,109L591,110L590,110ZM589,108L591,107L592,108L593,107L593,108L592,108L591,109ZM589,113L590,113L592,111L593,112L591,112L591,113L589,114ZM586,109L587,108L587,109ZM646,484L647,485L648,486L648,488L647,490L647,486ZM638,484L640,482L640,483L641,484L640,485L640,484L638,485ZM633,496L634,496L634,497ZM619,506L620,506L620,507L620,507ZM616,507L618,507L617,508ZM612,508L612,508L612,508ZM587,497L589,496L590,496L593,498L591,500L587,498ZM911,177L911,177L911,177ZM911,182L911,180L911,179L912,181ZM910,189L910,187L911,189Z"/><path class="bord" d="M655,476L654,465L651,442L651,423L651,419L652,397L652,394L652,382L652,375L651,374L650,373L650,372L664,371L674,371L693,369L697,369L699,375L701,383L710,415L710,416L711,417L712,419L714,422L714,423L715,424L715,426L717,427L716,429L715,430L714,431L714,433L714,435L713,437L714,441L715,442L716,444L715,450L716,452L717,453L718,456L713,456L701,458L689,459L680,460L669,461L669,461L669,464L671,465L671,466L673,468L674,469L673,471L673,472L675,473L673,474L673,476L672,476M165,395L165,395L167,395L169,395L169,394L170,393L170,392L170,389L167,389L167,387L167,386L168,383L167,382L168,381L168,380L169,380L171,378L173,375L173,375L173,372L174,371L174,369L176,368L176,366L178,366L179,365L182,364L182,361L181,361L179,359L178,358L179,357L178,352L177,351L177,350L176,348L176,346L177,344L177,343L178,343L178,341L178,338L178,336L179,332L178,331L179,328L180,326L179,326L179,324L179,323L179,321L183,321L184,321L186,321L187,323L187,323L188,325L189,325L192,321L193,317L194,312L195,304L241,312L257,314L257,314L282,318L274,373L273,384L264,443M718,456L719,458L720,461L721,462L731,461L749,460L772,458L772,461L773,463L776,462L776,458L775,456L775,453L776,453L776,452L778,452L779,452L781,453L784,453L786,453M697,369L720,366L733,364L732,364L742,363L742,364L740,366L738,368L738,369L738,370L741,372L742,372L743,373L745,374L747,374L748,376L749,377L750,378L751,381L752,381L754,383L755,385L755,385L757,386L759,387L761,388L762,391L763,391L765,392L767,393L768,394L768,396L770,398L770,398L771,399L772,400L775,401L777,402L777,404L779,406L779,409L780,410L780,411L781,412L783,412L784,414L784,414L786,417L786,418L787,419L787,421L789,422L789,421L792,422M661,220L677,218L693,216L694,218L694,222L697,249L698,257L699,265L700,275L699,277L700,278L700,280L701,280L701,281L701,282L698,283L696,285L694,285L694,284L691,285L690,285L692,289L690,291L689,292L688,295L687,296L685,296L684,298L684,301L682,302L682,303L681,302L680,302L678,301L678,300L676,298L677,299L676,300L675,300L675,302L674,302L674,305L673,305L673,306L672,306L672,305L671,306L670,305L669,304L668,304L667,305L666,306L665,306L665,308L664,309L663,308L662,308L659,306L658,306L657,307L655,305L655,307L656,308L654,309L654,307L651,308L651,307L650,308L650,309L650,310L648,310L647,308L648,306L648,304L649,302L648,301L649,299L650,299L651,297L652,295L652,294L653,293L653,292L654,290L655,290L656,288L654,286L655,283L654,283L654,281L653,280L652,279L653,278L653,277L653,275L654,275L652,260L652,250L650,227L649,222M408,263L446,265L472,266L522,266L523,269L526,269L527,269L528,269L528,269L529,270L528,272L528,272L527,273L526,274L526,275L525,276L525,277L526,278L527,279L528,280L529,280L529,281L529,282L530,283L530,284L531,285L532,285L533,285L534,285L534,286L534,297L534,310L534,311L534,326L534,333L519,334L469,333L446,332L436,332L404,330M913,144L911,143L910,141L907,139L907,138L906,135L906,134L899,111L894,97M913,175L911,174L910,172L909,172L908,169L902,171L902,171L887,175L886,176L886,175L875,177L874,176L874,169L875,161L887,158L906,154L906,153L907,153L907,152L908,151L909,151L909,150L911,149L912,149M916,180L914,176L913,176M571,116L570,115L568,116L568,116L568,117L567,117L567,130L566,131L565,131L564,132L564,132L563,133L562,133L561,134L560,137L559,138L558,141L560,141L562,144L562,145L561,147L561,148L561,150L561,152L560,153L561,153L561,155L561,156L561,158L560,159L564,163L565,163L567,164L568,164L569,165L570,166L572,167L574,168L575,171L578,173L578,173L580,175L583,175L585,179L586,180L585,182L586,184L586,184L587,186L555,188L503,188L503,148L502,147L500,146L499,146L498,143L497,141L497,140L500,139L501,137L501,134L501,132L501,131L501,128L501,125L500,125L499,123L499,120L498,118L498,117L498,114L498,112L498,111L498,108L497,104L497,103L497,101L497,97L497,97L496,94L496,93L495,90L494,90L494,87L493,85L493,83L493,82L493,81L493,78L493,76L494,73L493,72L493,69L492,67L492,66M854,236L855,233L856,232L858,231L859,230L859,229L862,226L863,225L863,224L865,223L863,222L862,221L862,221L860,220L859,219L858,219L857,216L856,215L855,216L854,213L854,211L855,211L856,209L854,207L856,204L856,203L857,201L857,199L858,197L859,197L865,199L874,202L874,202L874,206L873,209M873,210L871,211L871,212L870,214M854,238L853,238M720,366L720,360L721,359L721,360L723,360L724,358L724,357L724,356L726,353L727,353L728,352L733,351L734,350L736,349L737,347L738,347L738,346L740,345L741,345L743,343L742,342L743,341L744,342L745,340L747,338L748,339L747,340L748,340L750,339L751,337L754,335L755,335L755,336L757,335L759,331L760,329L762,329L761,328L762,327L761,325L762,324L767,323L777,322L779,322L786,321L800,319L817,316L822,315L845,310L847,310L863,306M828,375L820,370L812,364L810,362L803,358L783,361L783,358L780,355L778,356L778,354L774,354L756,356L754,357L754,356L753,357L751,358L748,360L747,360L742,363M501,134L490,134L473,134L438,132L386,129L390,75L390,75L392,62M534,333L534,345L535,351L537,362L538,369L538,388L538,396L538,409L537,409L536,408L534,408L532,406L531,406L529,405L529,404L527,404L526,402L524,402L523,404L518,403L518,402L517,402L516,403L514,403L515,404L513,404L511,403L511,404L509,404L507,404L507,406L505,406L504,408L503,407L502,406L501,406L500,405L499,404L499,403L498,403L497,404L496,405L496,404L494,404L493,402L492,402L492,403L491,405L490,405L490,406L489,407L488,405L489,404L488,403L487,404L486,403L485,405L484,405L483,403L483,402L482,403L481,402L479,401L476,404L476,404L474,403L474,401L472,400L471,399L472,397L470,398L467,397L466,398L465,399L463,397L462,396L461,397L460,397L457,396L456,395L455,395L452,395L452,392L449,389L448,391L448,391L446,390L445,390L445,391L443,391L439,386L438,387L439,343L386,340L387,329M773,193L775,199L789,197L793,196L803,194L817,191L823,190L829,189L845,185L847,186L847,188L848,187L850,188L851,189L850,189L851,189L852,192L852,193L854,195L855,196L858,195L859,197M855,233L853,233L852,233L850,235L849,236L820,242L806,245L788,248L771,251L767,231L762,202M503,188L500,188L500,189L502,191L502,193L501,193L501,194L502,194L502,196L503,197L503,198L502,198L502,200L501,201L501,203L501,203L500,204L500,206L502,208L502,209L502,210L503,211L501,210L500,210L500,209L498,208L499,207L497,207L497,206L495,205L495,206L494,205L492,204L490,203L490,203L489,202L487,202L487,203L484,202L483,203L480,202L479,204L477,204L476,203L470,200L470,199L444,198L419,197L416,196L380,194L381,187L384,152L384,150L384,150L386,133L386,129M538,409L538,410L540,410L540,411L541,410L543,410L543,410L544,410L546,410L546,410L546,411L546,422L547,445L548,447L549,447L550,449L551,450L551,452L551,454L552,455L553,456L552,457L553,457L554,459L554,460L555,461L555,463L557,463L556,465L557,467L556,468L557,469L556,470L556,471L555,473L555,474L554,475L554,476L553,477L554,480L553,481L553,482L554,483L554,485L554,486L553,488L554,488L552,490L551,493L550,494L552,496M313,439L311,438L311,437L311,436L312,434L366,440L378,440L380,417L380,412L381,402L381,397L384,368L384,360L385,344L386,340L386,340M380,194L376,238M294,229L317,232L337,234L341,235L363,237L376,238L410,241L408,263L407,282L406,307L405,310L404,330L393,330L387,329L364,327L350,326L320,323L320,323L282,318L284,306L285,292L286,290L287,280L288,276L292,240L294,229L278,227L275,227L261,224L263,212L265,202L267,189L267,186L271,166L271,165L273,148L275,139L275,136L279,137L281,137L288,138L290,138L295,139L305,141L306,141L336,145L337,145L355,147L356,147L384,150M902,171L904,177L905,184L905,184L905,186L905,187M878,201L878,200L876,199L879,195L878,194L875,177M522,266L520,265L520,264L519,262L519,261L517,261L518,260L516,259L515,256L515,255L514,255L514,253L534,253L543,253L554,253L566,252L575,252L581,251L582,252L583,253L583,253L585,254L585,255L587,256L586,256L585,259L585,261L586,264L587,266L587,268L588,269L588,271L591,273L592,273L592,275L593,275L594,276L595,277L599,279L600,281L601,284L600,285L601,288L603,289L604,288L604,287L606,287L607,288L608,288L611,289L611,290L609,292L610,294L609,296L608,298L607,301L607,304L609,304L610,306L612,307L614,309L615,309L614,310L615,311L616,311L617,310L618,311L619,311L620,312L620,313L623,314L623,315L624,317L623,317L623,318L625,321L625,322L624,322L623,323L624,324L624,325L626,328L626,329L628,330L628,329L627,328L628,328L630,330L630,330L631,330L631,333L630,334L631,334L630,335L630,336L630,337L630,339L629,339L628,338L627,338L626,341L626,342L625,341L625,339L624,339L624,341L624,343L625,344L625,344L623,345L623,345L624,346L624,347L622,347L622,347L623,348L624,350L622,350L622,352L621,352L610,353L611,351L612,350L613,348L615,347L615,344L614,343L613,342L591,343L534,345M788,248L790,260L790,260L792,257L793,257L793,256L795,254L795,253L798,253L800,249L801,250L802,250L806,250L806,249L806,248L806,248L807,247L808,247L810,245L811,245L813,247L814,246L816,246L816,247L815,247L816,248L817,249L818,250L818,252L819,252L818,253L818,256L808,251L808,252L808,253L807,255L807,257L808,257L806,261L806,261L806,263L805,262L804,264L804,263L803,265L802,268L799,266L798,269L799,271L798,272L797,275L796,277L793,276L791,274L789,274L789,276L789,278L788,281L788,281L786,284L787,285L786,288L783,292L782,296L783,297L782,299L782,300L780,302L779,301L775,304L773,303L773,304L773,305L772,306L769,307L767,308L765,306L764,308L763,309L762,310L760,310L758,309L756,309L755,307L754,306L753,305L754,304L754,304L751,303L750,302L748,301L746,299L745,298L745,297L743,296L744,295L743,295L742,293L740,292L741,291L740,290L741,289L740,287L740,286L741,286L745,284L745,281L747,280L746,278L745,276L746,275L746,274L747,272L748,271L749,271L750,273L750,273L751,274L752,272L752,272L752,270L751,269L752,268L752,267L753,265L753,264L755,264L755,263L756,261L757,261L757,262L759,261L760,261L761,259L764,255L765,255L765,253L765,252L765,252L766,249L765,248L766,248L766,246L766,244L766,240L767,238L767,237L767,235L765,233L765,232L767,231M587,256L587,256L587,253L587,252L587,251L589,250L590,250L591,249L592,246L594,244L594,242L594,240L593,238L592,238L591,237L591,235L592,233L594,232L595,232L597,232L598,231L599,230L601,230L603,228L603,227L603,225L606,223L606,221L606,220L606,219L605,218L605,216L605,215L602,214L601,213L601,212L598,209L597,209L597,208L613,207L627,206L638,205L643,205M648,310L648,311L646,313L647,315L648,316L648,317L644,318L643,319L642,319L641,320L641,322L642,324L643,325L642,327L640,327L639,326L637,325L636,325L634,324L633,324L631,325L630,328L630,329L630,330M621,352L623,354L623,355L621,354L621,355L622,356L621,357L620,358L619,358L618,359L618,360L620,360L620,361L618,362L619,363L617,362L616,364L617,365L616,366L616,364L614,366L616,367L616,368L615,369L615,369L616,370L616,371L617,372L615,373L614,375L613,374L613,375L614,376L614,377L611,379L610,378L610,378L610,381L609,382L609,380L608,381L609,382L610,382L609,384L608,383L608,384L609,386L608,387L609,388L607,390L605,390L606,391L604,392L604,394L603,393L602,393L603,394L604,394L604,395L603,395L602,395L603,397L603,398L601,398L600,399L601,400L600,402L601,403L602,403L601,404L599,403L599,405L600,405L601,406L600,406L599,405L597,406L599,407L599,407L598,408L598,410L598,411L599,411L599,410L600,410L599,411L598,412L599,412L600,412L600,411L601,411L599,413L599,414L600,416L601,418L599,418L599,418L600,420L599,421L585,421L564,422L546,422M55,154L64,156L69,158L72,158L73,159L82,161L105,168L121,172L121,173L114,199L114,200L111,214L109,222L106,232L105,237L111,247L119,259L133,280L139,289L154,312L166,329L176,346M868,262L861,263L857,264L856,262L849,238L849,236M587,186L586,187L587,188L587,190L589,190L589,192L588,194L588,197L588,200L589,200L590,203L592,204L596,205L597,207L597,208M514,253L514,252L512,250L513,249L513,247L513,246L513,245L512,244L512,240L513,240L511,240L511,238L512,237L511,236L511,236L511,234L510,233L510,232L509,233L509,232L509,231L508,230L508,230L508,229L509,228L508,227L509,226L507,224L508,222L506,221L506,219L504,218L505,217L504,215L503,214L504,211L503,211M700,275L701,274L704,276L705,275L707,274L707,276L709,276L711,279L711,281L714,281L716,281L718,281L719,282L719,283L721,283L722,282L723,281L724,282L726,282L727,283L728,283L730,282L730,281L732,280L734,279L735,282L736,283L737,283L740,285L740,286M754,304L748,311L746,312L742,315L742,316L740,318L740,320L738,321L737,321L736,323L736,324L735,324L731,327L729,327L727,328L727,329L721,329L712,331L706,331L703,331L698,331L695,332L689,333L680,333L676,333L666,334L653,336L653,335L650,335L650,338L650,339L642,340L634,340L628,341L626,341M625,341L624,341M854,276L853,276M866,272L860,274L860,275M832,265L832,264L833,263L833,261M831,258L832,257L834,259L833,261L832,259L831,258L830,258L828,258L828,257L826,256L824,256L823,256L823,254L824,253L822,253L822,252L819,252M716,214L701,217L694,218M641,147L640,147L639,145L640,142L639,141L638,142L637,142L637,142L636,141L637,140L637,138L638,136L637,135L637,134L636,133L634,133L634,132L633,132L632,132L632,131L632,129L630,129L629,129L627,128L627,128L626,128L624,128L624,128L622,128L621,128L616,126L600,122L600,122L599,119L596,118L596,118L595,118M613,375L627,375L650,373M634,482L633,482L632,481L632,478L631,477L630,476L629,475L628,473L628,472L627,471L628,465L628,464L608,465L593,466L594,465L594,464L593,463L593,462L592,461L592,460L595,460L595,459L593,457L594,456L595,458L595,457L594,455L594,454L596,453L596,452L595,453L595,451L597,452L596,450L597,449L599,449L597,448L597,447L599,447L600,445L600,444L602,443L602,442L603,441L603,439L602,439L602,440L600,440L600,439L602,438L603,438L604,438L604,436L604,436L605,435L603,435L603,433L603,433L601,432L601,431L603,432L603,432L601,431L603,429L601,430L600,429L602,427L600,426L600,424L601,423L601,421L600,421L600,423L599,423L599,421M273,148L272,147L272,146L271,145L271,144L270,142L269,141L269,142L267,142L268,142L266,144L267,145L265,144L264,144L261,145L261,144L258,144L257,144L255,142L253,143L252,145L251,144L248,143L248,143L246,143L245,144L246,145L245,146L245,145L243,143L243,141L242,140L243,139L242,136L241,134L239,135L239,134L238,133L237,131L238,131L238,129L237,127L237,125L236,124L235,122L235,121L235,119L235,118L234,117L235,116L233,113L230,116L228,116L228,117L226,117L225,115L224,114L224,113L225,112L225,111L224,110L226,108L227,108L228,108L227,107L228,106L227,105L227,104L227,103L227,102L227,101L228,101L228,99L229,99L229,97L230,96L230,94L231,94L232,92L231,91L230,91L227,91L228,89L227,88L225,89L226,88L224,86L223,85L224,84L223,82L222,82L222,81L221,78L220,77L219,75L218,75L217,74L217,73L214,70L215,70L216,70L215,69L215,68L215,68L216,67L215,66L216,65L214,63L214,61L214,61L212,57L217,36M887,158L886,158L885,156L885,154L886,152L886,151L886,151L885,150L885,147L885,146L885,145L885,142L884,140L885,139L885,137L886,135L885,133L886,131L886,130L887,127L885,125L885,124L885,122L888,121L888,120L890,119L890,117L891,117L891,116L891,115L891,114L890,113L889,112L890,110L890,109L890,108L889,106L890,105M862,113L862,115L862,116L863,117L863,118L863,121L863,122L865,123L865,125L865,126L866,128L865,130L865,134L866,134L866,136L867,137L867,138L868,139L868,141L868,144L868,144L868,143L869,142L870,143L871,144L872,150L874,158L874,160L875,161M92,66L94,66L94,67L94,68L94,69L96,70L98,69L98,69L101,73L101,76L101,78L101,79L101,81L100,82L102,84L104,85L106,86L107,87L108,86L110,87L113,86L115,85L116,86L119,86L121,87L122,87L124,88L124,90L124,90L126,89L128,90L128,90L129,90L132,90L133,89L134,90L135,91L139,91L140,91L143,90L148,91L150,89L151,90L154,90L156,91L159,90L168,92L190,97L190,100L191,102L192,102L193,103L194,103L194,104L194,105L195,107L193,109L190,113L189,117L186,119L186,121L184,124L182,124L181,126L179,128L178,129L178,130L177,131L178,132L177,133L177,134L179,134L179,135L180,135L180,136L181,137L180,138L180,139L180,140L179,142L178,143L178,143L177,144L169,184L143,178L142,178L121,172M727,328L734,328L748,326L757,324L757,324L762,323L762,324M195,304L201,273L202,267L208,235L209,233L211,221L212,216L216,194L220,195L235,197L246,199L247,199L265,202M203,32L200,46L198,51L195,64L195,65L190,88L189,89L190,92L190,93L191,94L189,95L190,97M216,194L208,192L204,191L201,191L179,186L169,184"/><path class="rt" d="M108 352 Q315 320 495 428"/><path class="rt" d="M722 393 Q602 370 495 428"/><path class="rt" d="M722 393 Q763 274 871 209"/><path class="rt" d="M647 218 Q604 290 617 372"/><path class="rt" d="M358 265 Q494 189 647 218"/><path class="rt" d="M119 43 Q278 111 358 265"/><path class="rt" d="M722 393 Q805 456 828 557"/><path class="rt q" d="M617 372 Q546 378 495 428"/><path class="rt q" d="M647 218 Q757 173 871 209"/></svg>
+<span class="node" style="left: 72.2%; top: 65.5%"></span><span class="city" style="left: 72.2%; top: 65.5%">ATLANTA</span><span class="node" style="left: 49.5%; top: 71.3%"></span><span class="city" style="left: 49.5%; top: 71.3%">DALLAS</span><span class="node" style="left: 64.7%; top: 36.3%"></span><span class="city" style="left: 64.7%; top: 36.3%">CHICAGO</span><span class="node" style="left: 10.8%; top: 58.7%"></span><span class="city" style="left: 10.8%; top: 58.7%">LOS ANGELES</span><span class="node" style="left: 35.8%; top: 44.2%"></span><span class="city" style="left: 35.8%; top: 44.2%">DENVER</span><span class="node" style="left: 61.7%; top: 62.0%"></span><span class="city" style="left: 61.7%; top: 62.0%">MEMPHIS</span><span class="node" style="left: 87.1%; top: 34.8%"></span><span class="city" style="left: 87.1%; top: 34.8%">NEWARK</span><span class="node" style="left: 11.9%; top: 7.2%"></span><span class="city" style="left: 11.9%; top: 7.2%">SEATTLE</span><span class="node" style="left: 82.8%; top: 92.8%"></span><span class="city" style="left: 82.8%; top: 92.8%">MIAMI</span><span class="load" style="left: 28.9%; top: 58.6%; animation-delay: 0s"></span><span class="load" style="left: 56.5%; top: 66.5%; animation-delay: 0.3s"></span><span class="load" style="left: 75.3%; top: 54.4%; animation-delay: 0.6s"></span><span class="load" style="left: 61.7%; top: 50.0%; animation-delay: 0.9s"></span><span class="load" style="left: 57.2%; top: 35.0%; animation-delay: 1.2s"></span><span class="load" style="left: 23.4%; top: 18.5%; animation-delay: 1.5s"></span><span class="load" style="left: 79.0%; top: 77.6%; animation-delay: 1.8s"></span>
+<div style="position: absolute; left: 56.5%; top: 66.5%; width: 0; height: 0"><div class="bob co" style="position: absolute; left: 14px; top: 14px; width: 220px; background: #ffffff; color: #0e1b2d; border-radius: 16px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; box-shadow: 0 24px 64px rgba(0,0,0,0.55)">
+<span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; color: #6b7280">WL-2041 · ATLANTA TO DALLAS</span>
+<span style="display: flex; justify-content: space-between; align-items: baseline"><b style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 20px; font-variant-numeric: tabular-nums">6:10 a.m.</b><span style="font-size: 12px; font-weight: 600; color: #3f8f6b">40 min early</span></span>
+</div></div>
+</div>
+<div style="flex: 1 1 280px; min-width: 0; background: #16263b; border: 1px solid #24364d; border-radius: 20px; padding: 18px 20px 6px; display: flex; flex-direction: column">
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 16px; padding-bottom: 12px">The watch, right now</span>
+<div style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 0; border-top: 1px solid #24364d"><span class="sen arg" aria-hidden="true" style="font-size: 4px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><div style="display: flex; flex-direction: column; gap: 3px; min-width: 0"><span style="font-size: 12px; color: #8c9bae"><b style="font-weight: 600; color: #ffffff">Argus</b> · now</span><span style="font-size: 14px; line-height: 1.45; color: #c5cfdb">Found a faster route for WL-2041. Arrival moved up 40 minutes.</span></div></div>
+<div style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 0; border-top: 1px solid #24364d"><span class="sen vig" aria-hidden="true" style="font-size: 4px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><div style="display: flex; flex-direction: column; gap: 3px; min-width: 0"><span style="font-size: 12px; color: #8c9bae"><b style="font-weight: 600; color: #ffffff">Vigil</b> · 2 min ago</span><span style="font-size: 14px; line-height: 1.45; color: #c5cfdb">Storm over Denver on Thursday. Backup is lined up.</span></div></div>
+<div style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 0; border-top: 1px solid #24364d"><span class="sen her" aria-hidden="true" style="font-size: 4px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><div style="display: flex; flex-direction: column; gap: 3px; min-width: 0"><span style="font-size: 12px; color: #8c9bae"><b style="font-weight: 600; color: #ffffff">Herald</b> · 5 min ago</span><span style="font-size: 14px; line-height: 1.45; color: #c5cfdb">Told the Dallas receiver about the early arrival. Dock confirmed.</span></div></div>
+<div style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 0; border-top: 1px solid #24364d"><span class="sen led" aria-hidden="true" style="font-size: 4px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><div style="display: flex; flex-direction: column; gap: 3px; min-width: 0"><span style="font-size: 12px; color: #8c9bae"><b style="font-weight: 600; color: #ffffff">Ledger</b> · 12 min ago</span><span style="font-size: 14px; line-height: 1.45; color: #c5cfdb">WL-2038 delivered. Paperwork filed, invoice sent.</span></div></div>
+</div>
+</div>
+<div style="padding: 20px clamp(20px, 3vw, 36px) clamp(24px, 3vw, 36px); border-top: 1px solid #24364d; display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 18px">Go ahead, ask it something.</span>
+<div role="group" aria-label="Sample questions" style="display: flex; flex-wrap: wrap; gap: 10px">
+<button type="button" class="chip on" data-ask aria-pressed="true">Where is my freight?</button>
+<button type="button" class="chip" data-ask aria-pressed="false">Anything I should worry about?</button>
+<button type="button" class="chip" data-ask aria-pressed="false">When does the Dallas load land?</button>
+<button type="button" class="chip" data-ask aria-pressed="false">Send my boss a summary</button>
+</div>
+<div aria-live="polite" style="display: flex; gap: 14px; align-items: flex-start; background: #16263b; border: 1px solid #24364d; border-radius: 20px; padding: 18px 20px">
+<span id="askSen" class="sen arg" aria-hidden="true" style="font-size: 4.4px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span>
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #4dd4e8" id="askWho">Argus · answered in 2 seconds</span>
+<span style="font-size: clamp(17px, 1.5vw, 21px); line-height: 1.45; font-weight: 500" id="askText">All 12 loads are moving. 11 are on time. One is running 20 minutes behind and already has a new dock time.</span>
+</div>
+</div>
+</div>
+</div>
+</section>
 
-        <!-- KPI Row -->
-        <div class="dash-kpi-row">
-          <div class="dash-kpi">
-            <div class="label">Global Shipment Volume</div>
-            <div class="dash-metric">84K<span>+</span></div>
-            <div class="dash-change">&#9650; 12% vs last month</div>
-          </div>
-          <div class="dash-kpi">
-            <div class="label">Supply Chain Health</div>
-            <div class="dash-metric gold">91.4</div>
-            <div class="dash-strong-badge">Strong</div>
-          </div>
-          <div class="dash-kpi">
-            <div class="label">Freight Under Management</div>
-            <div class="dash-metric">$84<span>M</span></div>
-            <div class="dash-sub">Active spend this period</div>
-          </div>
-          <div class="dash-kpi">
-            <div class="label">Active Predictive Alerts</div>
-            <div class="dash-metric alert">142</div>
-            <div class="dash-sub">AI-monitored across network</div>
-          </div>
-        </div>
+<section aria-label="What goes away" style="max-width: 1280px; margin: 0 auto; padding: 40px clamp(16px, 4vw, 40px) 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 12px">
+<span style="padding: 12px 22px; border-radius: 999px; background: #ffffff; border: 1px solid #e6e2d9; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 16px; text-decoration: line-through; text-decoration-color: #4dd4e8; text-decoration-thickness: 3px">Check calls</span>
+<span style="padding: 12px 22px; border-radius: 999px; background: #ffffff; border: 1px solid #e6e2d9; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 16px; text-decoration: line-through; text-decoration-color: #4dd4e8; text-decoration-thickness: 3px">Portals to learn</span>
+<span style="padding: 12px 22px; border-radius: 999px; background: #ffffff; border: 1px solid #e6e2d9; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 16px; text-decoration: line-through; text-decoration-color: #4dd4e8; text-decoration-thickness: 3px">Voicemail after 5</span>
+<span style="padding: 12px 22px; border-radius: 999px; background: #ffffff; border: 1px solid #e6e2d9; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 16px; text-decoration: line-through; text-decoration-color: #4dd4e8; text-decoration-thickness: 3px">Surprises</span>
+<span style="padding: 12px 22px; border-radius: 999px; background: #0e1b2d; color: #ffffff; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 16px">Just answers</span>
+</section>
 
-        <!-- Bottom: Table + Alert Feed -->
-        <div class="dash-bottom">
-          <!-- Shipments by Mode -->
-          <div class="dash-table-wrap">
-            <div class="dash-section-header">
-              Active Shipments by Mode
-              <span class="dash-live-badge"><span class="dash-live-dot"></span>Live</span>
-            </div>
-            <table class="dash-table">
-              <thead>
-                <tr>
-                  <th>Mode</th>
-                  <th>Active</th>
-                  <th>Spend</th>
-                  <th>Exceptions</th>
-                  <th>Pred. Alerts</th>
-                  <th>Cost Avoided</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td><span class="mode-dot ocean"></span>Ocean</td>
-                  <td>4,821</td>
-                  <td>$28.4M</td>
-                  <td>18</td>
-                  <td><span class="ai-badge">34 AI</span></td>
-                  <td class="gold-text">7.4%</td>
-                </tr>
-                <tr>
-                  <td><span class="mode-dot air"></span>Air</td>
-                  <td>1,204</td>
-                  <td>$12.1M</td>
-                  <td>4</td>
-                  <td><span class="ai-badge dim">0 AI</span></td>
-                  <td class="gray-text">—</td>
-                </tr>
-                <tr>
-                  <td><span class="mode-dot ground"></span>Ground / FTL</td>
-                  <td>61,204</td>
-                  <td>$32.6M</td>
-                  <td>67</td>
-                  <td><span class="ai-badge">89 AI</span></td>
-                  <td class="gold-text">9.1%</td>
-                </tr>
-                <tr>
-                  <td><span class="mode-dot intermodal"></span>Intermodal</td>
-                  <td>16,771</td>
-                  <td>$11.0M</td>
-                  <td>12</td>
-                  <td><span class="ai-badge">19 AI</span></td>
-                  <td class="gold-text">5.8%</td>
-                </tr>
-                <tr class="dash-table-total">
-                  <td>Network</td>
-                  <td>84K+</td>
-                  <td>$84M</td>
-                  <td>101</td>
-                  <td><span class="ai-badge">142 AI</span></td>
-                  <td class="gold-text">8.2%</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
+<section id="watch" style="max-width: 1280px; margin: 0 auto; padding: clamp(80px, 10vw, 140px) clamp(16px, 4vw, 40px); display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
+<h2 class="d" style="max-width: 820px; font-size: clamp(36px, 5.2vw, 72px)">Meet <b>the watch.</b></h2>
+<p style="margin: 0; max-width: 560px; font-size: 19px; line-height: 1.55; color: #3a4658">Watchmen Intelligence is 300 sentinels working behind the scenes. You will get to know four of them. Here is each one doing what it does best.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 20px">
+<div style="background: #0e1b2d; color: #ffffff; border: 1px solid #0e1b2d; border-radius: 28px; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 24px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 18px"><span class="sen arg" aria-hidden="true" style="font-size: 9.6px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 30px; letter-spacing: -0.02em">Argus</h3><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #8c9bae">Sees everything</span></div></div>
+<div style="background: #16263b; border: 1px solid #24364d; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; font-size: 13px; color: #c5cfdb"><span>Atlanta</span><span>Dallas</span></div>
+<div style="position: relative; height: 8px; border-radius: 999px; background: #24364d"><div style="width: 68%; height: 100%; border-radius: 999px; background: #ffffff"></div><span class="load" style="left: 68%; top: 4px"></span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 26px; font-variant-numeric: tabular-nums">6:10 a.m.</span><span style="font-size: 13px; font-weight: 600; color: #7fc8a4">40 min early</span></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px"><h4 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.01em">One link. No login.</h4><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #c5cfdb">Argus knows where every load is and where it will be next. Tap one link and see it live. Forward it and your customer sees it too.</p></div>
+</div>
+<div style="background: #0e1b2d; color: #ffffff; border: 1px solid #0e1b2d; border-radius: 28px; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 24px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 18px"><span class="sen vig" aria-hidden="true" style="font-size: 9.6px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 30px; letter-spacing: -0.02em">Vigil</h3><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #8c9bae">Thinks ahead</span></div></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><div role="img" aria-label="A week view with Thursday flagged for a storm" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px"><div style="height: 88px; border-radius: 14px; background: #16263b; border: 1px solid #24364d; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 10px; font-size: 13px; color: #c5cfdb">Mon</div><div style="height: 88px; border-radius: 14px; background: #16263b; border: 1px solid #24364d; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 10px; font-size: 13px; color: #c5cfdb">Tue</div><div style="height: 88px; border-radius: 14px; background: #16263b; border: 1px solid #24364d; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 10px; font-size: 13px; color: #c5cfdb">Wed</div><div style="height: 88px; border-radius: 14px; background: #4dd4e8; color: #0e1b2d; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 12px 0 10px; font-size: 13px; font-weight: 600"><span style="font-size: 11px; letter-spacing: 0.06em">STORM</span>Thu</div><div style="height: 88px; border-radius: 14px; background: #16263b; border: 1px solid #24364d; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 10px; font-size: 13px; color: #c5cfdb">Fri</div></div><span style="font-size: 14px; color: #c5cfdb">Backup lined up on Monday. Nothing for you to do.</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><h4 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.01em">Trouble, handled days out.</h4><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #c5cfdb">Vigil reads weather, traffic and the clock, and has the backup ready before a problem ever reaches you.</p></div>
+</div>
+<div style="background: #0e1b2d; color: #ffffff; border: 1px solid #0e1b2d; border-radius: 28px; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 24px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 18px"><span class="sen her" aria-hidden="true" style="font-size: 9.6px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 30px; letter-spacing: -0.02em">Herald</h3><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #8c9bae">Tells you first</span></div></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><div style="background: #16263b; border: 1px solid #24364d; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; font-weight: 600; color: #8c9bae">To you · 5:02 a.m.</span><span style="font-size: 15px; line-height: 1.45">Your Dallas load lands 40 minutes early. Nothing needed.</span></div><div style="background: #16263b; border: 1px solid #24364d; border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; margin-left: 28px"><span style="font-size: 12px; font-weight: 600; color: #8c9bae">To your receiver · 5:02 a.m.</span><span style="font-size: 15px; line-height: 1.45">Arriving 6:10 a.m. Dock 4 is confirmed.</span></div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><h4 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.01em">You never have to ask.</h4><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #c5cfdb">Herald keeps you and your customers in the loop in plain English, by text, email or voice. The news and the fix arrive together.</p></div>
+</div>
+<div style="background: #0e1b2d; color: #ffffff; border: 1px solid #0e1b2d; border-radius: 28px; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 24px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 18px"><span class="sen led" aria-hidden="true" style="font-size: 9.6px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 30px; letter-spacing: -0.02em">Ledger</h3><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #8c9bae">Closes the loop</span></div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; background: #16263b; border: 1px solid #24364d; border-radius: 14px; font-size: 15px"><span>Proof of delivery</span><span style="display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: #4dd4e8; font-weight: 600"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Done</span></div><div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; background: #16263b; border: 1px solid #24364d; border-radius: 14px; font-size: 15px"><span>Sensor record</span><span style="display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: #4dd4e8; font-weight: 600"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Done</span></div><div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; background: #16263b; border: 1px solid #24364d; border-radius: 14px; font-size: 15px"><span>Invoice sent</span><span style="display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: #4dd4e8; font-weight: 600"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Done</span></div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><h4 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.01em">Nothing left to chase.</h4><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #c5cfdb">The moment a load lands, Ledger files every document and sends the invoice. Your books are done before you look.</p></div>
+</div>
+</div>
+</section>
 
-          <!-- Alert Feed -->
-          <div class="dash-alert-wrap">
-            <div class="dash-section-header">Disruption &amp; Alert Feed</div>
-            <div class="alert-feed">
-              <div class="alert-item">
-                <div class="alert-header">
-                  <span class="alert-dot red"></span>
-                  <span class="alert-route">SHN &rarr; LAX</span>
-                  <span class="alert-mode ocean-tag">Ocean</span>
-                </div>
-                <div class="alert-msg">Port congestion — ETA pushed 18hrs.</div>
-                <div class="alert-tags">
-                  <span class="tag">Playbook</span>
-                  <span class="tag gold-tag">Command Center</span>
-                </div>
-                <div class="alert-detail">Carrier Relations coordinating emergency reroute.</div>
-                <div class="alert-ai">&#x2022; AI &nbsp; Alternate routing surfaced — awaiting authorization.</div>
-              </div>
-              <div class="alert-item">
-                <div class="alert-header">
-                  <span class="alert-dot yellow"></span>
-                  <span class="alert-route">MIA &rarr; ORD</span>
-                  <span class="alert-mode ground-tag">Ground</span>
-                </div>
-                <div class="alert-msg">Carrier capacity exception detected.</div>
-                <div class="alert-tags">
-                  <span class="tag">Playbook</span>
-                  <span class="tag orange-tag">Rapid Response</span>
-                </div>
-                <div class="alert-detail">Network Ops sourcing backup carrier.</div>
-                <div class="alert-ai">&#x2022; AI &nbsp; 3 qualified carriers identified.</div>
-              </div>
-              <div class="alert-item">
-                <div class="alert-header">
-                  <span class="alert-dot yellow"></span>
-                  <span class="alert-route">HOU &rarr; ATL</span>
-                  <span class="alert-mode ground-tag">Ground</span>
-                </div>
-                <div class="alert-msg">Weather advisory active along I-85.</div>
-                <div class="alert-tags">
-                  <span class="tag">Playbook</span>
-                  <span class="tag green-tag">Resolution Team</span>
-                </div>
-                <div class="alert-detail">Risk Desk monitoring — contingency routing on standby.</div>
-                <div class="alert-ai">&#x2022; AI &nbsp; Lane risk elevated — threshold not reached.</div>
-              </div>
-              <div class="alert-item">
-                <div class="alert-header">
-                  <span class="alert-dot green"></span>
-                  <span class="alert-route">SEA &rarr; LAX</span>
-                  <span class="alert-mode air-tag">Air</span>
-                </div>
-                <div class="alert-msg">On schedule. No active exceptions.</div>
-                <div class="alert-tags">
-                  <span class="tag">Playbook</span>
-                  <span class="tag green-tag">Resolution Team</span>
-                </div>
-                <div class="alert-detail">Standing by — no intervention required.</div>
-                <div class="alert-ai">&#x2022; AI &nbsp; Continuous monitoring active. All nominal.</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <p class="example-note">Example view. Figures are illustrative, not customer results.</p>
-    </div>
-  </section>
+<section id="experience" style="background: #ffffff; border-top: 1px solid #e6e2d9; border-bottom: 1px solid #e6e2d9">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(80px, 10vw, 140px) clamp(16px, 4vw, 40px); display: flex; flex-direction: column; gap: 56px">
+<h2 class="d" style="max-width: 900px; align-self: center; text-align: center; font-size: clamp(36px, 5.2vw, 72px)">It feels less like logistics. <b>More like magic.</b></h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
 
-  <section class="section" id="capabilities">
-    <div class="wrap">
-      <div class="section-header center reveal">
-        <div class="eyebrow">Capabilities</div>
-        <h2 class="section-title">A team that knows <span class="gradient-text">your freight.</span></h2>
-        <p class="section-sub">A named team, not a portal and a chatbot. They know your lanes, your customers and your busy season.</p>
-      </div>
-      <div class="caps-grid">
-        <div class="card reveal reveal-delay-1">
-          <div class="card-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-          </div>
-          <h3>Dedicated Account Management</h3>
-          <p>A named team who knows your network, your customers, and your seasonal rhythms. Proactive, not reactive.</p>
-        </div>
-        <div class="card reveal reveal-delay-2">
-          <div class="card-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><circle cx="12" cy="10" r="3"/></svg>
-          </div>
-          <h3>Control Tower &amp; Visibility</h3>
-          <p>A unified live view across every carrier, mode, and geography. Exceptions surfaced before they become crises.</p>
-        </div>
-        <div class="card reveal reveal-delay-3">
-          <div class="card-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2"/><path d="M23 7V5a2 2 0 0 0-2-2H10a2 2 0 0 0-2 2v14"/><path d="M15 3h6v4h-6z"/><path d="M12 11h6"/><path d="M12 15h6"/></svg>
-          </div>
-          <h3>Carrier &amp; Forwarder Management</h3>
-          <p>We own the relationships, the negotiations, and the performance scorecards across your existing providers and our global network.</p>
-        </div>
-        <div class="card reveal reveal-delay-4">
-          <div class="card-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-          </div>
-          <h3>Customs &amp; Compliance</h3>
-          <p>End-to-end customs brokerage, duty optimization, documentation management, and trade compliance across all cross-border lanes.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<div class="tile" style="grid-column: 1 / -1; background: #0e1b2d; color: #ffffff; border-color: #0e1b2d; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 40px; padding: clamp(32px, 4vw, 56px)">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: #8c9bae">Every morning, 7:00 a.m.</span>
+<h3 class="d" style="font-size: clamp(30px, 3.6vw, 48px)">Your whole operation, <b>in one glance.</b></h3>
+<p style="margin: 0; max-width: 440px; font-size: 17px; line-height: 1.55; color: #c5cfdb">A short brief lands before your coffee does. What moved, what the watch handled overnight, and what needs you.</p>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; font-variant-numeric: tabular-nums">
+<div style="background: #16263b; border: 1px solid #24364d; border-radius: 20px; padding: 22px 16px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: clamp(40px, 5vw, 68px); line-height: 1">12</span><span style="font-size: 14px; color: #c5cfdb">loads moving</span></div>
+<div style="background: #16263b; border: 1px solid #24364d; border-radius: 20px; padding: 22px 16px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: clamp(40px, 5vw, 68px); line-height: 1">3</span><span style="font-size: 14px; color: #c5cfdb">handled overnight</span></div>
+<div style="background: #16263b; border: 1px solid rgba(77,212,232,0.4); border-radius: 20px; padding: 22px 16px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: clamp(40px, 5vw, 68px); line-height: 1; color: #4dd4e8">0</span><span style="font-size: 14px; color: #c5cfdb">things need you</span></div>
+</div>
+</div>
 
-  <section class="section tech-partners" id="technology">
-    <div class="wrap">
-      <div class="section-header center reveal">
-        <div class="eyebrow">The technology</div>
-        <h2 class="section-title">Technology most freight partners <span class="gradient-text">don't have.</span></h2>
-        <p class="section-sub">Sensors ride with your freight, reporting temperature, humidity, shock and light, and alerting the moment something changes. Chain-of-custody records build themselves.</p>
-      </div>
-      <div class="elyon-powered reveal">
-        <div class="elyon-powered-header">
-          <div class="elyon-badge">Powered by ELYON</div>
-          <h3>AI that watches every load so your team doesn't have to.</h3>
-          <p>Watchmen runs on ELYON. It watches every lane day and night, flags problems early, picks the right carrier and handles the routine, and our team makes the calls that matter.</p>
-        </div>
-        <div class="elyon-outcomes">
-          <div class="elyon-outcome reveal reveal-delay-1">
-            <div class="elyon-outcome-icon">
-              <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-            </div>
-            <h4>No Surprises</h4>
-            <p>Exceptions caught and resolved automatically, before they escalate.</p>
-          </div>
-          <div class="elyon-outcome reveal reveal-delay-2">
-            <div class="elyon-outcome-icon">
-              <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-            </div>
-            <h4>Better Rates</h4>
-            <p>AI-optimized carrier matching on every load, every time.</p>
-          </div>
-          <div class="elyon-outcome reveal reveal-delay-3">
-            <div class="elyon-outcome-icon">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-            </div>
-            <h4>Full Visibility</h4>
-            <p>Real-time status from PO to delivery, connected to your systems.</p>
-          </div>
-          <div class="elyon-outcome reveal reveal-delay-4">
-            <div class="elyon-outcome-icon">
-              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.69a16 16 0 0 0 6 6l.89-.89a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16a2 2 0 0 1 .19.92z"/></svg>
-            </div>
-            <h4>Fewer Calls</h4>
-            <p>Your team spends time on decisions, not status updates.</p>
-          </div>
-        </div>
-      </div>
-      <div class="e2e-flow reveal">
-        <div class="e2e-step">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-          </div>
-          <h4>Order Created</h4>
-          <p>ERP &amp; OMS integration</p>
-        </div>
-        <div class="e2e-arrow">&rarr;</div>
-        <div class="e2e-step">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
-          </div>
-          <h4>AI Optimization</h4>
-          <p>AI-powered routing</p>
-        </div>
-        <div class="e2e-arrow">&rarr;</div>
-        <div class="e2e-step">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-          </div>
-          <h4>Live Tracking</h4>
-          <p>Sensors on the freight</p>
-        </div>
-        <div class="e2e-arrow">&rarr;</div>
-        <div class="e2e-step">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-          </div>
-          <h4>Exception Alert</h4>
-          <p>AI-driven resolution</p>
-        </div>
-        <div class="e2e-arrow">&rarr;</div>
-        <div class="e2e-step">
-          <div class="icon-wrap">
-            <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-          </div>
-          <h4>Delivered</h4>
-          <p>Chain-of-custody proof</p>
-        </div>
-      </div>
-    </div>
-  </section>
+</div>
+</div>
+</section>
 
-  <section class="section" id="modes">
-    <div class="wrap">
-      <div class="section-header center reveal">
-        <div class="eyebrow">Global Coverage</div>
-        <h2 class="section-title">Every Mode. <span class="gradient-text">One Partner.</span></h2>
-        <p class="section-sub">Your customers don't care which mode it moves on &mdash; they care that it arrives. We cover every lane, every mode, so you never have to say "that's not something we handle."</p>
-      </div>
-      <div class="modes-grid">
-        <div class="mode-card reveal reveal-delay-1">
-          <div class="icon">
-            <svg viewBox="0 0 24 24"><rect x="1" y="6" width="22" height="12" rx="2"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/><path d="M1 12h22"/></svg>
-          </div>
-          <h3>Road</h3>
-          <p>FTL / LTL &bull; Door-to-Door &bull; Last-Mile</p>
-        </div>
-        <div class="mode-card reveal reveal-delay-2">
-          <div class="icon">
-            <svg viewBox="0 0 24 24"><path d="M2 20l2-2h4l2-4h8l2 4h2l2 2"/><path d="M6 14V8c0-1 1-2 2-2h8c1 0 2 1 2 2v6"/><path d="M10 6V4h4v2"/></svg>
-          </div>
-          <h3>Ocean</h3>
-          <p>FCL / LCL &bull; Bulk Cargo &bull; Breakbulk</p>
-        </div>
-        <div class="mode-card reveal reveal-delay-3">
-          <div class="icon">
-            <svg viewBox="0 0 24 24"><path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.4-.1.9.3 1.1l5.6 3.2-3 3-2 .5c-.4.1-.6.4-.6.8l.8 1.5 3-1.5 1.5 3 1.5.8c.4 0 .7-.2.8-.6l.5-2 3-3 3.2 5.6c.2.4.7.5 1.1.3l.5-.3c.4-.2.6-.6.5-1.1z"/></svg>
-          </div>
-          <h3>Air</h3>
-          <p>Express &bull; Charter</p>
-        </div>
-        <div class="mode-card reveal reveal-delay-4">
-          <div class="icon">
-            <svg viewBox="0 0 24 24"><path d="M4 15h16M4 15l-2 5h20l-2-5M8 15V7c0-1 1-2 2-2h4c1 0 2 1 2 2v8"/><circle cx="7" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></svg>
-          </div>
-          <h3>Rail</h3>
-          <p>Intermodal &bull; Bulk Rail &bull; Container</p>
-        </div>
-        <div class="mode-card reveal reveal-delay-5">
-          <div class="icon">
-            <svg viewBox="0 0 24 24"><path d="M5 17H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v3"/><rect x="9" y="11" width="14" height="10" rx="1"/><circle cx="12" cy="21" r="1"/><circle cx="20" cy="21" r="1"/></svg>
-          </div>
-          <h3>Drayage</h3>
-          <p>Port Drayage &bull; Rail Drayage &bull; Transload</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<section style="max-width: 1280px; margin: 0 auto; padding: clamp(80px, 10vw, 140px) clamp(16px, 4vw, 40px); display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span class="d" style="font-size: clamp(110px, 17vw, 240px); font-weight: 800; line-height: 0.9; letter-spacing: -0.05em; font-variant-numeric: tabular-nums">300<span style="color: #0e8fa3">+</span></span>
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 20px">sentinels on every single load</span>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<h2 class="d" style="font-size: clamp(32px, 4vw, 56px)">One job: <b>your freight, on time.</b></h2>
+<p style="margin: 0; max-width: 520px; font-size: 19px; line-height: 1.55; color: #3a4658">No team of people can watch every load, every minute, all night. Ours can, because it is not only people. Our experts make the calls that matter. The watch does everything else, instantly.</p>
+<p style="margin: 0; font-size: 14px; color: #6b7280">Powered by ELYON, the intelligence platform behind every Watchmen load.</p>
 
-  <section class="section" id="industries">
-    <div class="wrap">
-      <div class="section-header center reveal">
-        <div class="eyebrow">Industries</div>
-        <h2 class="section-title">Built for Complexity</h2>
-        <p class="section-sub">We serve industries where logistics isn't a cost center &mdash; it's a competitive weapon.</p>
-      </div>
-      <div class="industries-grid">
-        <div class="industry-tag reveal reveal-delay-1">Manufacturing</div>
-        <div class="industry-tag reveal reveal-delay-1">Industrial Distribution</div>
-        <div class="industry-tag reveal reveal-delay-2">E-Commerce &amp; Retail</div>
-        <div class="industry-tag reveal reveal-delay-2">Healthcare &amp; Med-Device</div>
-        <div class="industry-tag reveal reveal-delay-3">Food &amp; Beverage</div>
-        <div class="industry-tag reveal reveal-delay-3">Automotive Aftermarket</div>
-        <div class="industry-tag reveal reveal-delay-4">High-Tech Electronics</div>
-        <div class="industry-tag reveal reveal-delay-4">Energy &amp; Resources</div>
-      </div>
-    </div>
-  </section>
+</div>
+</section>
 
-  <section class="section" id="engagement">
-    <div class="wrap">
-      <div class="section-header center reveal">
-        <div class="eyebrow">How We Work</div>
-        <h2 class="section-title">Start Where You Are</h2>
-        <p class="section-sub">We don't ask you to rip and replace. Pick your biggest pain, prove value in 90 days, and grow from there.</p>
-      </div>
-      <div class="engage-grid">
-        <div class="engage-card reveal reveal-delay-1">
-          <div class="step">01</div>
-          <h3>Pain Point Entry</h3>
-          <p>Start focused &mdash; one mode, one lane, one problem. We prove value in 90 days with zero disruption to your current operations.</p>
-          <div class="tag">Low Risk &middot; Fast to Value</div>
-        </div>
-        <div class="engage-card reveal reveal-delay-2">
-          <div class="step">02</div>
-          <h3>Network Orchestration</h3>
-          <p>Watchmen takes command of your full carrier and provider ecosystem &mdash; unified management, continuous optimization, complete accountability.</p>
-          <div class="tag">4PL Model &middot; Most Common</div>
-        </div>
-        <div class="engage-card reveal reveal-delay-3">
-          <div class="step">03</div>
-          <h3>Full Supply Chain</h3>
-          <p>End-to-end strategic partnership &mdash; design, manage, and optimize your entire supply chain globally. Your logistics function, elevated.</p>
-          <div class="tag">5PL Model &middot; Strategic</div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="modes" style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px) clamp(80px, 10vw, 140px); display: flex; flex-direction: column; gap: 40px">
+<div style="max-width: 1200px; width: 100%; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px">
+<h2 class="d" style="font-size: clamp(32px, 4vw, 56px)">Every mode. <b>One partner.</b></h2>
+<p style="margin: 0; max-width: 480px; font-size: 18px; line-height: 1.55; color: #3a4658">However it moves, the same watch is on it and the same named team answers for it.</p>
+</div>
+<div style="max-width: 1200px; width: 100%; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 16px">
+<div class="mode"><b>Road</b><span>Truckload, LTL, door to door and last mile</span></div>
+<div class="mode"><b>Ocean</b><span>Full and shared containers, bulk and breakbulk</span></div>
+<div class="mode"><b>Air</b><span>Express and charter</span></div>
+<div class="mode"><b>Rail</b><span>Intermodal, bulk rail and container</span></div>
+<div class="mode"><b>Drayage</b><span>Port, rail and transload</span></div>
+</div>
+<p id="trinity" style="max-width: 1200px; width: 100%; margin: 0 auto; font-size: 15px; line-height: 1.6; color: #3a4658">Watchmen Logistics is an authorized agent for Trinity Logistics, with 30+ years of freight experience and a carrier network that spans the continent behind every load.</p>
+</section>
 
-  <section class="section trinity" id="trinity">
-    <div class="wrap">
-      <div class="section-header center reveal">
-        <div class="eyebrow">Our Backbone</div>
-        <h2 class="section-title">Powered by <span class="gradient-text">Trinity Logistics</span></h2>
-        <p class="section-sub">As an authorized agent for Trinity Logistics, we bring 30+ years of freight excellence, a carrier network spanning the continent, and the infrastructure to scale.</p>
-      </div>
-    </div>
-  </section>
 
-  <section class="section cta-section" id="contact">
-    <div class="cta-glow"></div>
-    <div class="wrap">
-      <div class="cta-inner">
-        <div class="cta-text reveal">
-          <div class="eyebrow">Get Started</div>
-          <h2>Put a Watchman on Your <span class="gradient-text">Supply Chain</span></h2>
-          <p>Give us 30 minutes and we'll deliver a no-cost network assessment &mdash; every mode, every lane &mdash; and show you exactly where cost and service are being left on the table.</p>
-          <ul class="cta-checklist">
-            <li>
-              <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              No-cost network assessment
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              Custom freight spend analysis
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              Mode-by-mode optimization roadmap
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              Zero obligation, zero disruption
-            </li>
-          </ul>
-        </div>
-        <div class="reveal reveal-delay-2">
-          <div class="contact-form" id="contactForm">
-            <h3>Book Your Assessment</h3>
-            <p class="form-sub">Pick a 30-minute time that works for you, straight on our team's calendar.</p>
-            <a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="form-submit">Pick a Time &rarr;</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="book" style="padding: 0 clamp(16px, 4vw, 40px) clamp(16px, 4vw, 40px)">
+<span id="contact"></span>
+<div style="max-width: 1200px; margin: 0 auto; background: #0e1b2d; color: #ffffff; border-radius: clamp(24px, 3vw, 40px); padding: clamp(40px, 6vw, 88px) clamp(20px, 5vw, 72px); display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; align-items: center"><span class="sen arg" aria-hidden="true" style="font-size: 6.4px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><span class="sen vig" aria-hidden="true" style="font-size: 6.4px; margin-left: -14px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span><span class="sen led" aria-hidden="true" style="font-size: 6.4px; margin-left: -14px"><i class="p"></i><i class="q"></i><i class="h"></i><i class="e l"></i><i class="e r"></i><i class="m m1"></i><i class="m m2"></i><i class="m m3"></i></span></div>
+<h2 class="d" style="font-size: clamp(40px, 5.6vw, 80px)">See it on <b>your freight.</b></h2>
+<p style="margin: 0; max-width: 460px; font-size: 19px; line-height: 1.55; color: #c5cfdb">30 minutes. We put one of your real lanes on the live screen and you ask it anything you like. If it does not impress you, we will say thanks and go.</p>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; max-width: 480px; background: #ffffff; color: #0e1b2d; border-radius: 28px; padding: clamp(24px, 3vw, 36px); display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 24px; letter-spacing: -0.02em; line-height: 1.15">Pick a time. That is the whole form.</h3>
+<p style="margin: 0; font-size: 14px; color: #3a4658">30 minutes · straight onto our team's calendar</p>
+</div>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+<li class="tick"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>One of your real lanes, on the live screen</span></li>
+<li class="tick"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Ask it anything, in plain English</span></li>
+<li class="tick"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>No cost and no obligation</span></li>
+</ul>
+<a href="https://watchmenhq.elyonsci.ai/book/watchmen-team" target="_blank" rel="noopener" class="gcta" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; border-radius: 999px; background: #d4af37; color: #0e1b2d; font: 600 17px 'Inter', sans-serif">Pick a time <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</div>
+</section>
 </main>
+
   <!-- chrome:footer -->
   <footer class="wm-footer">
     <div class="wm-footer-wrap">
       <div class="wm-footer-top">
         <div class="wm-footer-brand">
           <a href="/" class="wm-logo" aria-label="Watchmen Logistics home">
-            <img src="/logos/watchmen-shield-nav.png" alt="" width="34" height="40" />
+            <img src="/logos/watchmen-shield-navy.png" alt="" width="34" height="40" />
             <span class="wm-logo-text"><span class="brand">Watchmen</span><span class="sub">Logistics</span></span>
           </a>
-          <p>Your supply chain command center. From 3PL execution to full 5PL orchestration &mdash; every mode, every lane, one partner.</p>
+          <p>Freight that watches itself. Every mode, every lane, one partner, with Watchmen Intelligence on every load.</p>
         </div>
         <div class="wm-footer-cols">
           <div class="wm-footer-col">
-            <h3>Services</h3>
-            <a href="/#services">3PL Solutions</a>
-            <a href="/#services">4PL Orchestration</a>
-            <a href="/#technology">5PL Intelligence</a>
-            <a href="/#capabilities">Managed Solutions</a>
+            <h3>The watch</h3>
+            <a href="/#live">See it live</a>
+            <a href="/#watch">Meet the watch</a>
+            <a href="/intelligence">The technology</a>
           </div>
           <div class="wm-footer-col">
-            <h3>Transport</h3>
-            <a href="/#modes">Ocean Freight</a>
-            <a href="/#modes">Air Freight</a>
-            <a href="/#modes">Road Freight</a>
-            <a href="/#modes">Rail &amp; Multimodal</a>
+            <h3>Freight</h3>
+            <a href="/#modes">Every mode</a>
+            <a href="/how-it-works">How it works</a>
+            <a href="/roi">ROI tools</a>
           </div>
           <div class="wm-footer-col">
             <h3>Company</h3>
             <a href="/#trinity">About</a>
-            <a href="/how-it-works">How It Works</a>
-            <a href="/roi">ROI Tools</a>
-            <a href="/#industries">Industries</a>
-            <a href="/#contact">Contact</a>
+            <a href="/#book">Book a meeting</a>
             <a href="/terms">Terms &amp; Privacy</a>
           </div>
         </div>
@@ -2013,70 +286,14 @@
         <p>&copy; 2026 Watchmen Logistics. An authorized Trinity Logistics agent.</p>
         <div class="wm-footer-badge">
           <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          Always Watching. Always Delivering.
+          We watch what matters
         </div>
       </div>
     </div>
   </footer>
   <!-- /chrome:footer -->
 
-  <!-- ============================================================
-       JAVASCRIPT
-  ============================================================ -->
-  <script>
-    /* ---- Scroll reveal ---- */
-    const revealEls = document.querySelectorAll('.reveal');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
-    revealEls.forEach(el => observer.observe(el));
-
-    /* ---- Animated counters ---- */
-    function animateCounter(el, target, suffix = '', duration = 2000) {
-      const isDecimal = String(target).includes('-');
-      if (isDecimal) {
-        el.innerHTML = target + '<span style="color:var(--gold)">' + suffix + '</span>';
-        return;
-      }
-      const num = parseInt(target);
-      if (isNaN(num)) {
-        el.innerHTML = target + '<span style="color:var(--gold)">' + suffix + '</span>';
-        return;
-      }
-      let start = 0;
-      const step = Math.ceil(num / (duration / 16));
-      const timer = setInterval(() => {
-        start += step;
-        if (start >= num) {
-          start = num;
-          clearInterval(timer);
-        }
-        el.innerHTML = start.toLocaleString() + '<span style="color:var(--gold)">' + suffix + '</span>';
-      }, 16);
-    }
-
-    const statObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const el = entry.target.querySelector('.num');
-          const text = el.textContent.trim();
-          // Parse number and suffix
-          const match = text.match(/^([\d,.-]+)(.*)$/);
-          if (match) {
-            animateCounter(el, match[1].replace(/,/g, ''), match[2]);
-          }
-          statObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.5 });
-    document.querySelectorAll('.hero-stat, .trinity-stat').forEach(s => statObserver.observe(s));
-  </script>
-
   <script src="/site.js"></script>
+  <script src="/watch.js"></script>
 </body>
 </html>
