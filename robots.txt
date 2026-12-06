@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://watchmenlogistics.com/sitemap.xml
+
+# Plain-text site summary for AI assistants: https://watchmenlogistics.com/llms.txt
