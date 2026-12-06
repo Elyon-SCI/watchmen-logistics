@@ -134,6 +134,15 @@ html { scroll-padding-top: var(--nav-h); }
 .wm-burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 .wm-burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
+.wm-skip {
+  position: fixed; top: 12px; left: 12px; z-index: 1000;
+  padding: 12px 18px; border-radius: 999px;
+  background: var(--ink); color: var(--white);
+  font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 15px; text-decoration: none;
+  transform: translateY(-160%); transition: transform 0.15s ease-out;
+}
+.wm-skip:focus { transform: none; outline: 2px solid var(--gold); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .wm-skip { transition: none; } }
 .wm-nav a:focus-visible, .wm-menu a:focus-visible, .wm-burger:focus-visible {
   outline: 2px solid #B8941F; outline-offset: 3px;
 }
