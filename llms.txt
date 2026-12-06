@@ -1,0 +1,28 @@
+# Watchmen Logistics
+
+> Watchmen Logistics moves freight by road, ocean, air and rail, and watches every load with Watchmen Intelligence: tracking, early warning and fixes around the clock, with one screen for the customer and a named team answering for every shipment. Watchmen Logistics is an authorized agent for Trinity Logistics.
+
+## Services
+
+- Road freight: truckload, LTL, door to door and last mile
+- Ocean freight: full and shared containers, bulk and breakbulk
+- Air freight: express and charter
+- Rail freight: intermodal, bulk rail and container
+- Drayage: port, rail and transload
+
+## Industries served
+
+Manufacturing, industrial distribution, e-commerce and retail, healthcare and med-device, food and beverage, automotive aftermarket, high-tech electronics, energy and resources.
+
+## Pages
+
+- [Home](https://watchmenlogistics.com/): what Watchmen does, the live shipment view, services, industries and ways to start
+- [The technology](https://watchmenlogistics.com/intelligence): Watchmen Intelligence, following one load from booking to closed paperwork
+- [How it works](https://watchmenlogistics.com/how-it-works): connect, unify, watch and see, in four steps
+- [ROI tools](https://watchmenlogistics.com/roi): three-year return calculators for transportation, inventory and full orchestration
+- [Terms and privacy](https://watchmenlogistics.com/terms)
+
+## Contact
+
+- Book a 30-minute call: https://watchmenhq.elyonsci.ai/book/watchmen-team
+- Email: info@watchmen-logistics.com
