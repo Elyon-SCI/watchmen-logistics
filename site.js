@@ -22,7 +22,7 @@
     a.addEventListener('click', function () { setOpen(false); });
   });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
-  window.matchMedia('(min-width: 1081px)').addEventListener('change', function (e) {
+  window.matchMedia('(min-width: 1181px)').addEventListener('change', function (e) {
     if (e.matches) setOpen(false);
   });
 })();
