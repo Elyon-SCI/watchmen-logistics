@@ -52,7 +52,7 @@ main button:focus-visible,main a:focus-visible{outline:2px solid #b8941f;outline
 .db-kpi{display:flex;flex-direction:column;gap:6px}
 .db-kpi span{font-size:13px;color:#c5cfdb}
 .db-kpi b{font-family:'Montserrat',sans-serif;font-weight:800;font-size:clamp(30px,3.4vw,44px);line-height:1;letter-spacing:-.03em}
-.db-kpi b.c{color:#4dd4e8}
+.db-kpi b.c{color:#4dd4e8}.db-kpi b.db-blank,.db-t .db-blank{color:#8c9bae}
 .db-kpi small{font-size:13px;color:#8c9bae}
 .db-main{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px}
 .db-panel{display:flex;flex-direction:column;gap:14px}
