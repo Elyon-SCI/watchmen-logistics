@@ -168,12 +168,12 @@ html { scroll-padding-top: var(--nav-h); }
   border-bottom: none;
 }
 
-@media (max-width: 1080px) {
+@media (max-width: 1180px) {
   .wm-links, .wm-nav-inner > .wm-cta { display: none; }
   .wm-burger { display: flex; }
   .wm-nav-inner { grid-template-columns: minmax(0, 1fr) auto; }
 }
-@media (min-width: 1081px) {
+@media (min-width: 1181px) {
   .wm-menu { display: none; }
 }
 
